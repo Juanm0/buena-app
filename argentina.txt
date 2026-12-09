@@ -1,0 +1,291 @@
+#EXTM3U
+# Lista dinámica de canales de Argentina para Xuper TV.
+# Los canales con #XUPER-PENDING todavía no tienen un enlace de reproducción.
+#EXTINF:-1 tvg-id="argentina-telefe" tvg-name="Telefe" tvg-logo="https://bestleague.pl/img/telefe.png" group-title="Argentina",Telefe
+http://181.224.255.210:8001/play/a0q5
+#EXTINF:-1 tvg-id="argentina-el-trece-latin" tvg-name="El Trece Latino America" tvg-logo="https://i.imgur.com/TrgBAdA.png" group-title="Argentina",El Trece Latino America
+http://190.108.83.69:8000/play/a01d/index.m3u8
+#EXTINF:-1 tvg-id="argentina-el-trece" tvg-name="El Trece" tvg-logo="https://i.imgur.com/TrgBAdA.png" group-title="Argentina",El Trece
+https://livetrx01.vodgc.net/eltrecetv/index.m3u8
+#EXTINF:-1 tvg-id="argentina-el-nueve" tvg-name="El Nueve" tvg-logo="https://i.imgur.com/cJHP7bU.png" group-title="Argentina",El Nueve
+http://15.204.246.24:8080/elnueveHD/index.m3u8
+#EXTINF:-1 tvg-id="argentina-tv-publica" tvg-name="TV Pública" tvg-logo="https://i.imgur.com/XGrkzN3.png" group-title="Argentina",TV Pública
+http://190.128.214.97:64333/play/a008/index.m3u8
+#EXTINF:-1 tvg-id="argentina-america-tv" tvg-name="América TV" tvg-logo="https://bestleague.pl/img/america.webp" group-title="Argentina",América TV
+https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
+#EXTINF:-1 tvg-id="argentina-cronica-tv" tvg-name="Crónica TV" tvg-logo="https://bestleague.pl/img/cronica.png" group-title="Argentina",Crónica TV
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-c5n" tvg-name="C5N" tvg-logo="https://play-lh.googleusercontent.com/D6sItkIFTpq5Y8qN3XfEJDIxhImSnjRdfPPPJ40COjAcvSSiwwQI_YLvr3AL4qUhBwTwwR27OKt6FlTqh7mboQ=w240-h480-rw" group-title="Argentina",C5N
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-tn" tvg-name="TN" tvg-logo="https://i.imgur.com/vFwPhPS.png" group-title="Argentina",TN
+http://158.172.155.130:8000/play/a0dp/index.m3u8
+#EXTINF:-1 tvg-id="argentina-a24" tvg-name="A24" tvg-logo="https://i.imgur.com/LnXQkIU.png" group-title="Argentina",A24
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36
+#EXTVLCOPT:http-referrer=https://vmf.edge-apps.net/
+https://g1.proy-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/Playlist.m3u8
+#EXTINF:-1 tvg-id="argentina-canal-26" tvg-name="Canal 26" tvg-logo="https://bestleague.pl/img/canal26.webp" group-title="Argentina",Canal 26
+https://stream-gtlc.telecentro.net.ar/hls/canal26hls/0/playlist.m3u8
+#EXTINF:-1 tvg-id="argentina-la-nacion" tvg-name="La Nación" tvg-logo="https://bestleague.pl/img/ln.webp" group-title="Argentina",La Nación
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-diputados-tv" tvg-name="Diputados TV" tvg-logo="https://bestleague.pl/img/dtv.webp" group-title="Argentina",Diputados TV
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-volver" tvg-name="Volver" tvg-logo="https://i.imgur.com/PYvSZMb.png" group-title="Argentina",Volver
+http://138.121.113.175:8000/play/a04r/index.m3u8
+#EXTINF:-1 tvg-id="argentina-ciudad-magazine" tvg-name="Ciudad Magazine" tvg-logo="" group-title="Argentina",Ciudad Magazine
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-bravo-tv" tvg-name="Bravo TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5e/Bravotv.png" group-title="Argentina",Bravo TV
+https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/bravo/bravo.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="argentina-net-tv" tvg-name="Net TV" tvg-logo="https://i.imgur.com/IhJ0BjF.png" group-title="Argentina",Net TV
+http://45.134.141.161:2200/ARG/Net_TV/index.m3u8
+#EXTINF:-1 tvg-id="argentina-ip-noticias" tvg-name="Ip Noticias" tvg-logo="" group-title="Argentina",Ip Noticias
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-encuentro" tvg-name="Encuentro" tvg-logo="https://i.imgur.com/uBBZR1X.png" group-title="Argentina",Encuentro
+http://138.59.227.20:8000/play/a05s/index.m3u8
+#EXTINF:-1 tvg-id="argentina-canal-de-la-ciudad" tvg-name="Canal de la Ciudad" tvg-logo="" group-title="Argentina",Canal de la Ciudad
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-televida" tvg-name="Televida" tvg-logo="" group-title="Argentina",Televida
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-metro-nos-vemos" tvg-name="Metro Nos Vemos" tvg-logo="https://i.imgur.com/7f7M7zl.png" group-title="Argentina",Metro Nos Vemos
+https://op-group1-swiftservehd-1.dens.tv/h/h12/index.m3u8
+#EXTINF:-1 tvg-id="argentina-argentinisima" tvg-name="Argentinisima" tvg-logo="https://i.imgur.com/xFgJawa.png" group-title="Argentina",Argentinisima
+https://stream1.sersat.com/hls/argentinisima.m3u8
+#EXTINF:-1 tvg-id="argentina-tyc-sports" tvg-name="TyC Sports" tvg-logo="https://bestleague.pl/img/tyc.webp" group-title="Deportes",TyC Sports
+https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8
+#EXTINF:-1 tvg-id="argentina-tnt-sports-premium" tvg-name="TNT Sports Premium" tvg-logo="https://imgs.search.brave.com/yO04VeOajcInfN9sfqMp8w2JPj9p4Yu5HRCIrawxU0o/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90ZWxl/Y2VudHJvLmNvbS5h/ci9pbWcvY20vY2hh/bm5lbHMvdG50LXNw/b3J0cy1wcmVtaXVt/LWxvZ28ucG5n" group-title="Deportes",TNT Sports Premium
+http://190.60.46.228:8888/play/a026/index.m3u8
+#EXTINF:-1 tvg-id="argentina-espn-premium" tvg-name="ESPN Premium" tvg-logo="https://bestleague.pl/img/espnpr.webp" group-title="Deportes",ESPN Premium
+http://190.108.91.206:9050/play/a03w/index.m3u8
+#EXTINF:-1 tvg-id="argentina-espn-vivo" tvg-name="ESPN" tvg-logo="https://imgs.search.brave.com/JXTG1VR0MZ0R3QU4evUkSOTeHGnpCck81rnpUuC-Yeg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4u/c2hvcGlmeS5jb20v/cy9maWxlcy8xLzA1/NTgvNjQxMy8xNzY0/L2ZpbGVzL0VTUE5f/TG9nb19EZXNpZ25f/SGlzdG9yeV9Fdm9s/dXRpb25fMl8xMDI0/eDEwMjQuanBnP3Y9/MTY5NDA5ODg1NQ" group-title="Deportes",ESPN
+http://190.108.91.206:9050/play/a03s/index.m3u8
+#EXTINF:-1 tvg-id="argentina-dsports" tvg-name="DSports" tvg-logo="https://bestleague.pl/img/dsports.webp" group-title="Deportes",DSports
+http://181.78.82.130:8000/play/a0r5/index.m3u8
+#EXTINF:-1 tvg-id="argentina-dsports-2" tvg-name="DSports 2" tvg-logo="https://bestleague.pl/img/dsports.webp" group-title="Deportes",DSports 2
+https://streamxhd1.com/live1.php?stream=dsports2
+#EXTINF:-1 tvg-id="argentina-dsports-plus" tvg-name="DSports Plus" tvg-logo="https://bestleague.pl/img/dsports.webp" group-title="Deportes",DSports Plus
+https://streamxhd1.com/live1.php?stream=dsportsplus
+#EXTINF:-1 tvg-id="argentina-espn-1" tvg-name="ESPN 1" tvg-logo="https://imgs.search.brave.com/JXTG1VR0MZ0R3QU4evUkSOTeHGnpCck81rnpUuC-Yeg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4u/c2hvcGlmeS5jb20v/cy9maWxlcy8xLzA1/NTgvNjQxMy8xNzY0/L2ZpbGVzL0VTUE5f/TG9nb19EZXNpZ25f/SGlzdG9yeV9Fdm9s/dXRpb25fMl8xMDI0/eDEwMjQuanBnP3Y9/MTY5NDA5ODg1NQ" group-title="Deportes",ESPN 1
+http://45.170.130.224:8000/play/a04l/index.m3u8
+#EXTINF:-1 tvg-id="argentina-espn-2-2" tvg-name="ESPN 2" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-2.png" group-title="Deportes",ESPN 2
+http://181.78.211.244:8000/play/a0b3/index.m3u8
+#EXTINF:-1 tvg-id="argentina-espn-3" tvg-name="ESPN 3" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-3.png" group-title="Deportes",ESPN 3
+http://181.78.12.119:16123/play/ch18/index.m3u8
+#EXTINF:-1 tvg-id="argentina-espn-4" tvg-name="ESPN 4" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-4.png" group-title="Deportes",ESPN 4
+http://181.78.12.119:16123/play/ch90/index.m3u8
+#EXTINF:-1 tvg-id="argentina-espn-5" tvg-name="ESPN 5" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-5.png" group-title="Deportes",ESPN 5
+http://181.78.12.119:16123/play/ch19/index.m3u8
+#EXTINF:-1 tvg-id="argentina-espn-6" tvg-name="ESPN 6" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-6.png" group-title="Deportes",ESPN 6
+http://181.78.12.119:16123/play/ch21/index.m3u8
+#EXTINF:-1 tvg-id="argentina-espn-7" tvg-name="ESPN 7" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/espn-7.png" group-title="Deportes",ESPN 7
+http://181.224.200.5:2277/play/a02l/index.m3u8
+#EXTINF:-1 tvg-id="argentina-fox-deportes" tvg-name="Fox DEPORTES" tvg-logo="https://imgs.search.brave.com/d60h1c9DFgaHZDFfNrGTTy4k6XS9Yx4S0xO3KKgG6A0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9wbGF5/LWxoLmdvb2dsZXVz/ZXJjb250ZW50LmNv/bS9IQWQ5UmJfdHhW/WGh0V2JMdC15OVN3/UFVrUnJwVEJIUy1u/cmotRlJweXZiejFC/ZS13MUxncTl2MGdx/VTF5YTZZV2hDRUE4/cHhPNUZmd3BuMEh2/ZDVBZz13MjQwLWg0/ODA" group-title="Deportes",FOX DEPORTES
+https://streamxhd1.com/live1.php?stream=fox_deportes_usa
+#EXTINF:-1 tvg-id="argentina-fox-sports-1" tvg-name="FOX Sports 1" tvg-logo="" group-title="Deportes",FOX Sports 1
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-fox-sports-2" tvg-name="FOX Sports 2" tvg-logo="" group-title="Deportes",FOX Sports 2
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-fox-sports-3" tvg-name="FOX Sports 3" tvg-logo="" group-title="Deportes",FOX Sports 3
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-fox-sports-1-mx" tvg-name="FOX Sports 1 MX" tvg-logo="" group-title="Deportes",FOX Sports 1 MX
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-fox-sports-2-mx" tvg-name="FOX Sports 2 MX" tvg-logo="" group-title="Deportes",FOX Sports 2 MX
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-fox-sports-3-mx" tvg-name="FOX Sports 3 MX" tvg-logo="" group-title="Deportes",FOX Sports 3 MX
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-fox-sports-premium-mx" tvg-name="FOX Sports Premium MX" tvg-logo="" group-title="Deportes",FOX Sports Premium MX
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-espn-1-mx" tvg-name="ESPN 1 MX" tvg-logo="" group-title="Deportes",ESPN 1 MX
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-espn-2-mx" tvg-name="ESPN 2 MX" tvg-logo="" group-title="Deportes",ESPN 2 MX
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-espn-3-mx" tvg-name="ESPN 3 MX" tvg-logo="" group-title="Deportes",ESPN 3 MX
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-espn-4-mx" tvg-name="ESPN 4 MX" tvg-logo="" group-title="Deportes",ESPN 4 MX
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-tudn" tvg-name="TUDN" tvg-logo="" group-title="Deportes",TUDN
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-espn-deportes" tvg-name="ESPN Deportes" tvg-logo="" group-title="Deportes",ESPN Deportes
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-deportv" tvg-name="DeporTV" tvg-logo="https://i.imgur.com/THk9ARS.png" group-title="Deportes",DeporTV
+http://158.172.155.130:8000/play/a09y/index.m3u8
+#EXTINF:-1 tvg-id="argentina-nba-tv" tvg-name="NBA TV" tvg-logo="" group-title="Deportes",NBA TV
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-win-sports" tvg-name="Win Sports" tvg-logo="" group-title="Deportes",Win Sports
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-win-sports-deportes" tvg-name="Win Sports +" tvg-logo="" group-title="Deportes",Win Sports +
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-liga1-max" tvg-name="Liga1 MAX" tvg-logo="" group-title="Deportes",Liga1 MAX
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-discovery-channel" tvg-name="Discovery Channel" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/catalogue/discoverychannellatinamerica-us.png" group-title="Documentales",Discovery Channel
+http://138.59.177.78:9999/play/a09p/index.m3u8
+#EXTINF:-1 tvg-id="argentina-discovery-world" tvg-name="Discovery World" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/739683f8f16d.png" group-title="Documentales",Discovery World
+http://181.78.82.130:8000/play/a0s5/index.m3u8
+#EXTINF:-1 tvg-id="argentina-discovery-theater" tvg-name="Discovery Theater" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/00b50f9bc248.png" group-title="Documentales",Discovery Theater
+http://38.87.224.19:2220/play/a03z/index.m3u8
+#EXTINF:-1 tvg-id="argentina-discovery-science" tvg-name="Discovery Science" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/ab599ffecb92.png" group-title="Documentales",Discovery Science
+http://177.234.218.66:8084/play/a09k/index.m3u8
+#EXTINF:-1 tvg-id="argentina-discovery-tlc" tvg-name="Discovery TLC" tvg-logo="" group-title="Documentales",Discovery TLC
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-discovery-turbo" tvg-name="Discovery Turbo" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/58c7e3697649.png" group-title="Documentales",Discovery Turbo
+http://177.234.218.66:8084/play/a09r/index.m3u8
+#EXTINF:-1 tvg-id="argentina-discovery-hyh" tvg-name="Discovery HyH" tvg-logo="" group-title="Documentales",Discovery HyH
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-discovery-id" tvg-name="Discovery ID" tvg-logo="" group-title="Documentales",Discovery ID
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-lifetime" tvg-name="Lifetime" tvg-logo="" group-title="Documentales",Lifetime
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-history" tvg-name="History" tvg-logo="" group-title="Documentales",History
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-history-2" tvg-name="History 2" tvg-logo="" group-title="Documentales",History 2
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-animal-planet" tvg-name="Animal Planet" tvg-logo="" group-title="Documentales",Animal Planet
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-national-geographic" tvg-name="National Geographic" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/4deec34b7976.png" group-title="Documentales",National Geographic
+http://200.7.99.59:8000/play/a0l4/index.m3u8
+#EXTINF:-1 tvg-id="argentina-telemax" tvg-name="Telemax" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Telemax_Argentina_%282018%29.png/960px-Telemax_Argentina_%282018%29.png" group-title="Documentales",Telemax
+https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
+#EXTINF:-1 tvg-id="argentina-film-arts" tvg-name="Film & Arts" tvg-logo="https://i.imgur.com/ukdmEKD.png" group-title="Documentales",Film & Arts
+http://45.228.234.9:8000/play/a06g/index.m3u8
+#EXTINF:-1 tvg-id="argentina-sun-channel" tvg-name="Sun Channel" tvg-logo="" group-title="Documentales",Sun Channel
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-food-network" tvg-name="Food Network" tvg-logo="" group-title="Gastronomí­a",Food Network
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-gourmet" tvg-name="Gourmet" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b2/El_Gourmet_logo.png" group-title="Gastronomí­a",Gourmet
+http://15.204.246.24:8080/ElGourmetHD/index.m3u8
+#EXTINF:-1 tvg-id="argentina-comedy-central" tvg-name="Comedy Central" tvg-logo="" group-title="Entretenimiento",Comedy Central
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-telemundo-internacional" tvg-name="Telemundo Internacional" tvg-logo="" group-title="Entretenimiento",Telemundo Internacional
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-ae" tvg-name="AE" tvg-logo="" group-title="Entretenimiento",AE
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-cinecanal" tvg-name="Cinecanal" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/c8528fe169b9.png" group-title="Entretenimiento",Cinecanal
+http://38.87.224.19:2220/play/a019/index.m3u8
+#EXTINF:-1 tvg-id="argentina-tnt" tvg-name="TNT" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/tnt-blanco-logoworld.png" group-title="Entretenimiento",TNT
+http://177.234.218.66:8084/play/a08o/index.m3u8
+#EXTINF:-1 tvg-id="argentina-tnt-series" tvg-name="TNT Series" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/64ea1fb88e61.png" group-title="Entretenimiento",TNT Series
+http://177.234.218.66:8084/play/a09c/index.m3u8
+#EXTINF:-1 tvg-id="argentina-tnt-novelas" tvg-name="TNT Novelas" tvg-logo="" group-title="Entretenimiento",TNT Novelas
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-fx" tvg-name="FX" tvg-logo="" group-title="Entretenimiento",FX
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-warner-channel" tvg-name="Warner Channel" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/b3ed65890466.png" group-title="Entretenimiento",Warner Channel
+http://177.234.218.66:8084/play/a09t/index.m3u8
+#EXTINF:-1 tvg-id="argentina-cinemax" tvg-name="Cinemax" tvg-logo="" group-title="Entretenimiento",Cinemax
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-space" tvg-name="Space" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png" group-title="Entretenimiento",Space
+http://45.171.64.30:6060/play/a04n/index.m3u8
+#EXTINF:-1 tvg-id="argentina-star-channel" tvg-name="Star Channel" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/51f215686b48.png" group-title="Entretenimiento",Star Channel
+http://190.108.83.69:8000/play/a04j/index.m3u8
+#EXTINF:-1 tvg-id="argentina-studio-universal" tvg-name="Studio Universal" tvg-logo="" group-title="Entretenimiento",Studio Universal
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-sony-channel" tvg-name="Sony Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Sony_Channel_Logo.png/960px-Sony_Channel_Logo.png" group-title="Entretenimiento",Sony Channel
+http://138.121.15.230:9002/SONY/index.m3u8
+#EXTINF:-1 tvg-id="argentina-amc" tvg-name="AMC" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/amc-blanco.png" group-title="Entretenimiento",AMC
+http://181.78.197.59:8000/play/a06w/index.m3u8
+#EXTINF:-1 tvg-id="argentina-axn" tvg-name="AXN" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/catalogue/axnlatinamerica-us.png" group-title="Entretenimiento",AXN
+http://177.234.218.66:8084/play/a07m/index.m3u8
+#EXTINF:-1 tvg-id="argentina-tcm" tvg-name="TCM" tvg-logo="" group-title="Entretenimiento",TCM
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-e-entertainment" tvg-name="E! Entertainment" tvg-logo="" group-title="Entretenimiento",E! Entertainment
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-a3cine-a3series" tvg-name="A3CINE & A3SERIES" tvg-logo="" group-title="Entretenimiento",A3CINE & A3SERIES
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-cine-ar" tvg-name="Cine AR" tvg-logo="" group-title="Entretenimiento",Cine AR
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-hbo" tvg-name="HBO" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/hbo-blanco-logoworld.png" group-title="Entretenimiento",HBO
+http://138.59.177.78:9999/play/a098/index.m3u8
+#EXTINF:-1 tvg-id="argentina-hbo-2" tvg-name="HBO 2" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/hbo2-usuario-blanco.png" group-title="Entretenimiento",HBO 2
+http://181.78.82.130:8000/play/a0rf/index.m3u8
+#EXTINF:-1 tvg-id="argentina-hbo-plus" tvg-name="HBO Plus" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/5d60a21c5de1.png" group-title="Entretenimiento",HBO Plus
+http://138.59.177.78:9999/play/a099/index.m3u8
+#EXTINF:-1 tvg-id="argentina-hbo-family" tvg-name="HBO Family" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/11d0e5a776c6.png" group-title="Entretenimiento",HBO Family
+http://181.78.82.130:8000/play/a0l6/index.m3u8
+#EXTINF:-1 tvg-id="argentina-hbo-xtreme" tvg-name="HBO Xtreme" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/hbo_xtreme.png" group-title="Entretenimiento",HBO Xtreme
+http://181.78.197.59:8000/play/a07h/index.m3u8
+#EXTINF:-1 tvg-id="argentina-hbo-mundi" tvg-name="HBO Mundi" tvg-logo="" group-title="Entretenimiento",HBO Mundi
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-hbo-pop" tvg-name="HBO Pop" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/f4499da27f78.png" group-title="Entretenimiento",HBO Pop
+http://181.78.82.130:8000/play/a0ec/index.m3u8
+#EXTINF:-1 tvg-id="argentina-hbo-signature" tvg-name="HBO Signature" tvg-logo="" group-title="Entretenimiento",HBO Signature
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-universal-cinema" tvg-name="Universal Cinema" tvg-logo="" group-title="Entretenimiento",Universal Cinema
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-universal-crime" tvg-name="Universal Crime" tvg-logo="" group-title="Entretenimiento",Universal Crime
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-universal-comedy" tvg-name="Universal Comedy" tvg-logo="" group-title="Entretenimiento",Universal Comedy
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-universal-reality" tvg-name="Universal Reality" tvg-logo="" group-title="Entretenimiento",Universal Reality
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-universal-premiere" tvg-name="Universal Premiere" tvg-logo="" group-title="Entretenimiento",Universal Premiere
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-golden" tvg-name="Golden" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/765f1257f5fd.png" group-title="Entretenimiento",Golden
+http://177.234.218.66:8084/play/a06x/index.m3u8
+#EXTINF:-1 tvg-id="argentina-las-estrellas" tvg-name="Las Estrellas" tvg-logo="" group-title="Entretenimiento",Las Estrellas
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-eurochannel" tvg-name="Eurochannel" tvg-logo="" group-title="Entretenimiento",Eurochannel
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-europa-europa" tvg-name="Europa Europa" tvg-logo="https://i.imgur.com/w5SOfyJ.png" group-title="Entretenimiento",Europa Europa
+http://38.252.238.18:8000/play/a01d/index.m3u8
+#EXTINF:-1 tvg-id="argentina-el-garage-tv" tvg-name="El Garage TV" tvg-logo="" group-title="Entretenimiento",El Garage TV
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-hola-tv" tvg-name="Â¡Hola! TV" tvg-logo="" group-title="Entretenimiento",Â¡Hola! TV
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-amc-series" tvg-name="AMC Series" tvg-logo="" group-title="Entretenimiento",AMC Series
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-usa-network" tvg-name="USA Network" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/catalogue/usa-network-us.svg" group-title="Entretenimiento",USA Network
+http://177.234.218.66:8084/play/a084/index.m3u8
+#EXTINF:-1 tvg-id="argentina-tv5monde-america-latina" tvg-name="TV5MONDE AmÃ©rica Latina" tvg-logo="" group-title="Entretenimiento",TV5MONDE AmÃ©rica Latina
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-euronews" tvg-name="Euronews" tvg-logo="" group-title="Europa",Euronews
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-tve-internacional" tvg-name="TVE Internacional" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/international/tve-internacional-int.png" group-title="EspaÃ±a",TVE Internacional
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
+#EXTINF:-1 tvg-id="argentina-antena-3" tvg-name="Antena 3" tvg-logo="" group-title="EspaÃ±a",Antena 3
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-universo" tvg-name="Universo" tvg-logo="" group-title="Estados Unidos",Universo
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-univision" tvg-name="UnivisiÃ³n" tvg-logo="" group-title="Estados Unidos",UnivisiÃ³n
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-adult-swim" tvg-name="Adult Swim" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/5054e465a674.png" group-title="Entretenimiento",Adult Swim
+http://177.234.218.66:8084/play/a09g/index.m3u8
+#EXTINF:-1 tvg-id="argentina-cartoon-network" tvg-name="Cartoon Network" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/c3389e519157.png" group-title="Infantiles",Cartoon Network
+http://177.234.218.66:8084/play/a08p/index.m3u8
+#EXTINF:-1 tvg-id="argentina-cartoonito" tvg-name="Cartoonito" tvg-logo="" group-title="Infantiles",Cartoonito
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-disney-channel" tvg-name="Disney Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/2024_Disney_Channel_text_logo.svg" group-title="Infantiles",Disney Channel
+http://190.14.10.19:16000/play/a06z/index.m3u8
+#EXTINF:-1 tvg-id="argentina-disney-junior" tvg-name="Disney Junior" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/2024_Disney_Jr._Logo.svg" group-title="Infantiles",Disney Junior
+http://190.93.224.42/DISNEY-JR/index.m3u8
+#EXTINF:-1 tvg-id="argentina-discovery-kids" tvg-name="Discovery Kids" tvg-logo="" group-title="Infantiles",Discovery Kids
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-nickelodeon" tvg-name="Nickelodeon" tvg-logo="" group-title="Infantiles",Nickelodeon
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-nick-jr" tvg-name="Nick Jr." tvg-logo="" group-title="Infantiles",Nick Jr.
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-dreamworks" tvg-name="DreamWorks" tvg-logo="" group-title="Infantiles",DreamWorks
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-pakapaka" tvg-name="Pakapaka" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Paka-Paka-2025.svg/1920px-Paka-Paka-2025.svg.png" group-title="Infantiles",Pakapaka
+http://190.128.214.97:64333/play/a02r/index.m3u8
+#EXTINF:-1 tvg-id="argentina-quiero-musica" tvg-name="Quiero MÃºsica" tvg-logo="" group-title="MÃºsica",Quiero MÃºsica
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-mtv" tvg-name="MTV" tvg-logo="" group-title="MÃºsica",MTV
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-htv" tvg-name="HTV" tvg-logo="" group-title="MÃºsica",HTV
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-cm" tvg-name="CM" tvg-logo="" group-title="MÃºsica",CM
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-flow-music" tvg-name="Flow Music" tvg-logo="" group-title="MÃºsica",Flow Music
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-flow-eventos-1-uy" tvg-name="Flow Eventos 1 UY" tvg-logo="" group-title="Uruguay",Flow Eventos 1 UY
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-flow-sports-1" tvg-name="Flow Sports 1" tvg-logo="" group-title="Argentina",Flow Sports 1
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-flow-sports-2" tvg-name="Flow Sports 2" tvg-logo="" group-title="Argentina",Flow Sports 2
+#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-venus-adultos" tvg-name="Venus" tvg-logo="https://bestleague.pl/img/venuspaj.png" group-title="Adultos",Venus
+http://200.7.99.59:8000/play/a0i3/index.m3u8
+#EXTINF:-1 tvg-id="argentina-sextreme" tvg-name="SeXtreme" tvg-logo="https://bestleague.pl/img/sextreme.png" group-title="Adultos",SeXtreme
+http://181.78.211.244:8000/play/a0ba/index.m3u8
+#EXTINF:-1 tvg-id="argentina-playboy-tv" tvg-name="Playboy TV" tvg-logo="https://bestleague.pl/img/playboy.png" group-title="Adultos",Playboy TV
+http://190.108.91.206:9050/play/a02p/index.m3u8
+#EXTINF:-1 tvg-id="argentina-brazzers-tv" tvg-name="Brazzers TV" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/brazzers-minimal.png" group-title="Adultos",Brazzers TV
+http://200.115.120.1:8000/play/ca98/index.m3u8

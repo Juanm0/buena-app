@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Editor protegido de la lista M3U de Xuper TV.">
+  <title>Editor de lista · Xuper TV</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #0b0e14;
+      color: #f4f6fb;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; background: radial-gradient(ellipse at 18% 0%, #1d2a46 0, #0b0e14 48rem); }
+    button, input, textarea { font: inherit; }
+    .shell { width: min(1120px, calc(100% - 32px)); margin: 0 auto; padding: 44px 0 56px; }
+    header { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 26px; }
+    .eyebrow { margin: 0 0 9px; color: #9cb7ed; font-size: 12px; font-weight: 800; letter-spacing: .16em; }
+    h1 { margin: 0; font-size: clamp(28px, 5vw, 42px); letter-spacing: -.04em; }
+    .intro { max-width: 680px; margin: 10px 0 0; color: #a9b3c5; line-height: 1.55; }
+    .link { color: #c5d7ff; font-size: 14px; text-decoration: none; white-space: nowrap; }
+    .link:hover { color: white; text-decoration: underline; }
+    .panel { border: 1px solid #293246; border-radius: 16px; background: rgba(19, 24, 34, .94); box-shadow: 0 22px 80px #0005; }
+    .login { width: min(440px, 100%); margin: 48px auto 0; padding: 26px; }
+    h2 { margin: 0 0 8px; font-size: 20px; }
+    .muted { color: #9ca8bb; line-height: 1.5; }
+    label { display: block; margin: 20px 0 8px; color: #dce4f2; font-size: 13px; font-weight: 700; }
+    input { width: 100%; border: 1px solid #39455c; border-radius: 9px; padding: 12px 13px; color: #f6f8fc; background: #0e121a; outline: none; }
+    input:focus, textarea:focus { border-color: #7da7ff; box-shadow: 0 0 0 3px #497de333; }
+    .toolbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px; border-bottom: 1px solid #293246; }
+    .toolbar-left, .toolbar-right { display: flex; align-items: center; gap: 9px; flex-wrap: wrap; }
+    .pill { padding: 6px 9px; border: 1px solid #303b4f; border-radius: 999px; color: #b6c2d6; font-size: 12px; }
+    .button { border: 1px solid #3a465b; border-radius: 9px; padding: 9px 13px; color: #e9eef8; background: #202838; cursor: pointer; }
+    .button:hover { background: #2a3548; }
+    .button.primary { border-color: #f4cf55; color: #17140b; background: #f4cf55; font-weight: 800; }
+    .button.primary:hover { background: #ffdc6b; }
+    .button:disabled { opacity: .5; cursor: wait; }
+    textarea { display: block; width: 100%; min-height: min(68vh, 760px); resize: vertical; border: 0; border-radius: 0 0 16px 16px; padding: 20px; color: #dce5f5; background: #0e121a; font: 13px/1.62 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; tab-size: 2; outline: none; }
+    .status { min-height: 24px; margin: 12px 2px 0; color: #a8b4c8; font-size: 13px; }
+    .status.error { color: #ff9d9d; }
+    .status.ok { color: #9be2ba; }
+    .endpoint { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 18px; padding: 14px 16px; border: 1px solid #293246; border-radius: 12px; background: #111722; }
+    .endpoint strong { display: block; margin-bottom: 5px; font-size: 12px; color: #9ca8bb; }
+    code { color: #d7e4ff; overflow-wrap: anywhere; }
+    .hint { margin: 13px 2px 0; color: #818da1; font-size: 12px; line-height: 1.55; }
+    [hidden] { display: none !important; }
+    @media (max-width: 700px) {
+      .shell { padding-top: 28px; }
+      header { align-items: flex-start; flex-direction: column; }
+      .toolbar { align-items: flex-start; flex-direction: column; }
+      .toolbar-right { width: 100%; }
+      .toolbar-right .button { flex: 1; }
+      .endpoint { align-items: flex-start; flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <div>
+        <p class="eyebrow">XUPER TV · LISTA DINÁMICA</p>
+        <h1>Editor de canales</h1>
+        <p class="intro">Editá los canales de Argentina acá. Al guardar, la app toma la nueva versión de la lista desde este sitio.</p>
+      </div>
+      <a class="link" href="argentina.txt" target="_blank" rel="noopener">Abrir la lista pública ↗</a>
+    </header>
+
+    <section id="loginPanel" class="panel login" hidden>
+      <h2>Entrar al editor</h2>
+      <p class="muted">La contraseña protege los cambios de la lista.</p>
+      <form id="loginForm">
+        <label for="password">Contraseña del editor</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" required>
+        <button class="button primary" type="submit" style="width:100%;margin-top:14px">Abrir editor</button>
+      </form>
+      <p id="loginStatus" class="status" role="status" aria-live="polite"></p>
+    </section>
+
+    <section id="editorPanel" hidden>
+      <div class="panel">
+        <div class="toolbar">
+          <div class="toolbar-left">
+            <span id="channelCount" class="pill">Leyendo lista…</span>
+            <span id="dirtyState" class="pill">Sin cambios</span>
+          </div>
+          <div class="toolbar-right">
+            <button id="reloadButton" class="button" type="button">Recargar</button>
+            <button id="logoutButton" class="button" type="button">Salir</button>
+            <button id="saveButton" class="button primary" type="button">Guardar cambios</button>
+          </div>
+        </div>
+        <textarea id="playlist" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Contenido de argentina.txt"></textarea>
+      </div>
+      <p id="editorStatus" class="status" role="status" aria-live="polite"></p>
+      <div class="endpoint">
+        <div><strong>ENLACE DE LA APP</strong><code id="endpointText">https://listadeapp.ifree.page/argentina.txt</code></div>
+        <button id="copyButton" class="button" type="button">Copiar enlace</button>
+      </div>
+      <p class="hint">Cada entrada empieza con <code>#EXTINF</code> y debajo lleva su enlace. Los canales marcados <code>#XUPER-PENDING</code> todavía no tienen stream; reemplazá esa marca por la URL del canal.</p>
+    </section>
+  </main>
+
+  <script>
+    const api = './guardar.php';
+    const playlist = document.querySelector('#playlist');
+    const loginPanel = document.querySelector('#loginPanel');
+    const editorPanel = document.querySelector('#editorPanel');
+    const loginStatus = document.querySelector('#loginStatus');
+    const editorStatus = document.querySelector('#editorStatus');
+    const dirtyState = document.querySelector('#dirtyState');
+    let originalText = '';
+
+    function status(element, text, kind = '') {
+      element.textContent = text;
+      element.className = `status ${kind}`.trim();
+    }
+
+    function updateCounts() {
+      const entries = (playlist.value.match(/^#EXTINF:/gm) || []).length;
+      const pending = (playlist.value.match(/^#XUPER-PENDING\s*$/gm) || []).length;
+      document.querySelector('#channelCount').textContent = `${entries} canales · ${pending} pendientes`;
+      const dirty = playlist.value !== originalText;
+      dirtyState.textContent = dirty ? 'Cambios sin guardar' : 'Sin cambios';
+      dirtyState.style.color = dirty ? '#f4cf55' : '';
+    }
+
+    async function request(action, options = {}) {
+      const response = await fetch(`${api}?action=${encodeURIComponent(action)}`, {
+        credentials: 'same-origin',
+        cache: 'no-store',
+        ...options,
+      });
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(data.error || `Error HTTP ${response.status}`);
+      return data;
+    }
+
+    async function loadPlaylist() {
+      status(editorStatus, 'Leyendo argentina.txt…');
+      const data = await request('read');
+      playlist.value = data.content;
+      originalText = data.content;
+      updateCounts();
+      status(editorStatus, 'Lista cargada.', 'ok');
+    }
+
+    async function checkSession() {
+      try {
+        await loadPlaylist();
+        loginPanel.hidden = true;
+        editorPanel.hidden = false;
+      } catch {
+        editorPanel.hidden = true;
+        loginPanel.hidden = false;
+      }
+    }
+
+    document.querySelector('#loginForm').addEventListener('submit', async event => {
+      event.preventDefault();
+      const button = event.currentTarget.querySelector('button');
+      button.disabled = true;
+      status(loginStatus, 'Verificando…');
+      try {
+        await request('login', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ password: document.querySelector('#password').value }),
+        });
+        document.querySelector('#password').value = '';
+        await loadPlaylist();
+        loginPanel.hidden = true;
+        editorPanel.hidden = false;
+      } catch (error) {
+        status(loginStatus, error.message || 'No se pudo iniciar sesión.', 'error');
+      } finally {
+        button.disabled = false;
+      }
+    });
+
+    playlist.addEventListener('input', updateCounts);
+    document.querySelector('#reloadButton').addEventListener('click', async () => {
+      if (playlist.value !== originalText && !confirm('Hay cambios sin guardar. ¿Recargar y descartarlos?')) return;
+      try { await loadPlaylist(); }
+      catch (error) { status(editorStatus, error.message, 'error'); }
+    });
+    document.querySelector('#saveButton').addEventListener('click', async event => {
+      const button = event.currentTarget;
+      button.disabled = true;
+      status(editorStatus, 'Guardando…');
+      try {
+        const data = await request('save', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ content: playlist.value }),
+        });
+        originalText = playlist.value;
+        updateCounts();
+        status(editorStatus, `Guardado. ${data.channels} canales en la lista.`, 'ok');
+      } catch (error) {
+        status(editorStatus, error.message || 'No se pudo guardar.', 'error');
+      } finally {
+        button.disabled = false;
+      }
+    });
+    document.querySelector('#logoutButton').addEventListener('click', async () => {
+      if (playlist.value !== originalText && !confirm('Hay cambios sin guardar. ¿Salir sin guardarlos?')) return;
+      try { await request('logout', { method: 'POST' }); } catch {}
+      editorPanel.hidden = true;
+      loginPanel.hidden = false;
+      status(loginStatus, 'Sesión cerrada.');
+    });
+    document.querySelector('#copyButton').addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(document.querySelector('#endpointText').textContent);
+        status(editorStatus, 'Enlace copiado.', 'ok');
+      } catch {
+        status(editorStatus, 'No se pudo copiar el enlace en este navegador.', 'error');
+      }
+    });
+
+    checkSession();
+  </script>
+</body>
+</html>
