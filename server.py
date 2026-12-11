@@ -271,6 +271,7 @@ class Handler(BaseHTTPRequestHandler):
                 continue
             date = result.get("release_date") or result.get("first_air_date") or ""
             poster = result.get("poster_path") or ""
+            backdrop = result.get("backdrop_path") or ""
             items.append({
                 "id": "",
                 "magis": "",
@@ -279,7 +280,7 @@ class Handler(BaseHTTPRequestHandler):
                 "anio": date[:4] if len(date) >= 4 else "",
                 "sinopsis": result.get("overview") or "",
                 "poster": ("https://image.tmdb.org/t/p/w500" + poster) if poster else "",
-                "fondo": "",
+                "fondo": ("https://image.tmdb.org/t/p/w1280" + backdrop) if backdrop else (("https://image.tmdb.org/t/p/w500" + poster) if poster else ""),
                 "generos": [],
                 "director": "",
                 "actores": "",

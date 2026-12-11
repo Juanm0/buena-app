@@ -425,11 +425,78 @@ function badgeHtml(it, fourKMap) {
 function cardHtml(it, fourKMap, numberedN) {
   const e = enrichPreview(it);
   const poster = e.poster
-    ? "<img loading=\"lazy\" alt=\"\" src=\"" + escapeAttr(e.poster) + "\" onerror=\"this.remove()\">"
+    ? "<img loading=\"lazy\" alt=\"\" src=\"" + escapeAttr(e.poster) + "\" onerror=\"portalImgFallback(this)\">"
     : "<div class=\"ph\">" + escapeHtml(e.titulo) + "</div>";
   const meta = [e.tipo === "serie" ? "SERIE" : "PELÍCULA", e.anio, e.puntuacion ? "★ " + e.puntuacion : ""].filter(Boolean).join(" · ");
   const num = numberedN ? "<div class=\"tv-num\">" + numberedN + "</div>" : "";
-  return num + "<div class=\"tv-card\"><div class=\"tv-posterwrap\">" + poster + badgeHtml(it, fourKMap) + "</div><div class=\"t\">" + escapeHtml(e.titulo) + "</div><div class=\"m\">" + escapeHtml(meta) + "</div></div>";
+  return num + "<div class=\"tv-card\"><div class=\"tv-posterwrap\" data-needimg=\"1\" data-titulo=\"" + escapeAttr(it.titulo || "") + "\" data-tipo=\"" + escapeAttr(it.tipo || "") + "\" data-anio=\"" + escapeAttr(it.anio || "") + "\">" + poster + badgeHtml(it, fourKMap) + "</div><div class=\"t\">" + escapeHtml(e.titulo) + "</div><div class=\"m\">" + escapeHtml(meta) + "</div></div>";
+}
+const portalImgCache = new Map();
+async function fetchTmdbPoster(titulo, tipo, anio) {
+  const key = [titulo, tipo, anio].join("|");
+  if (portalImgCache.has(key)) return portalImgCache.get(key);
+  let out = {poster: "", fondo: ""};
+  try {
+    const data = await requestJson("./api/tmdb-search?q=" + encodeURIComponent(titulo) + "&page=1");
+    const items = (data.items || []).filter(it => !tipo || it.tipo === tipo);
+    const match = items.find(it => normalizeKey(it.titulo) === normalizeKey(titulo)) || items[0];
+    if (match) out = {poster: match.poster || "", fondo: match.fondo || match.poster || ""};
+  } catch (e) { /* sin foto de respaldo */ }
+  portalImgCache.set(key, out);
+  return out;
+}
+function portalImgFallback(img) {
+  const wrap = img.closest("[data-titulo]");
+  if (!wrap) { img.remove(); return; }
+  const titulo = wrap.dataset.titulo || "", tipo = wrap.dataset.tipo || "", anio = wrap.dataset.anio || "";
+  img.remove();
+  fetchTmdbPoster(titulo, tipo, anio).then(res => {
+    if (!wrap.isConnected) return;
+    const url = wrap.dataset.fondo === "1" ? res.fondo : res.poster;
+    if (!url) return;
+    if (wrap.classList.contains("tv-hero")) {
+      if (!wrap.querySelector("img.bg")) {
+        const im = document.createElement("img");
+        im.className = "bg"; im.alt = ""; im.src = url; im.onerror = () => im.remove();
+        wrap.prepend(im);
+      }
+    } else {
+      const ph = wrap.querySelector(".ph");
+      if (ph) {
+        const im = document.createElement("img");
+        im.alt = ""; im.loading = "lazy"; im.src = url; im.onerror = () => im.remove();
+        ph.replaceWith(im);
+      }
+    }
+  });
+}
+async function fillMissingPortalImages() {
+  const targets = [...document.querySelectorAll("[data-needimg='1']")];
+  const queue = targets.slice();
+  const workers = Array.from({length: 4}, async () => {
+    while (queue.length) {
+      const wrap = queue.shift();
+      if (!wrap || !wrap.isConnected) continue;
+      const isHero = wrap.classList.contains("tv-hero");
+      if (isHero && wrap.querySelector("img.bg")) continue;
+      if (!isHero && wrap.querySelector("img")) continue;
+      const res = await fetchTmdbPoster(wrap.dataset.titulo || "", wrap.dataset.tipo || "", wrap.dataset.anio || "");
+      if (!wrap.isConnected) continue;
+      const url = wrap.dataset.fondo === "1" ? res.fondo : res.poster;
+      if (!url) continue;
+      if (isHero) {
+        const im = document.createElement("img");
+        im.className = "bg"; im.alt = ""; im.src = url; im.onerror = () => im.remove();
+        wrap.prepend(im);
+      } else {
+        const ph = wrap.querySelector(".ph");
+        const im = document.createElement("img");
+        im.alt = ""; im.loading = "lazy"; im.src = url; im.onerror = () => im.remove();
+        if (ph) ph.replaceWith(im); else wrap.prepend(im);
+      }
+    }
+  });
+  await Promise.all(workers);
 }
 async function renderPortalApp() {
   const area = document.getElementById("text-catalogo.txt");
@@ -446,7 +513,7 @@ async function renderPortalApp() {
   if (hero) {
     const tag = heroIdx >= 0 ? "▶ DESTACADO" : "🔥 EN TENDENCIA";
     const meta = [hero.tipo === "serie" ? "Serie" : "Película", hero.anio, hero.puntuacion ? "★ " + hero.puntuacion : ""].filter(Boolean).join(" · ");
-    html += "<div class=\"tv-hero\">" + (hero.fondo ? "<img class=\"bg\" alt=\"\" src=\"" + escapeAttr(hero.fondo) + "\" onerror=\"this.remove()\">" : "") + "<div class=\"ov\"><span class=\"tv-tag\">" + tag + "</span><h3>" + escapeHtml(hero.titulo) + "</h3><div class=\"meta\">" + escapeHtml(meta) + "</div><div class=\"desc\">" + escapeHtml(hero.sinopsis || "") + "</div><span class=\"tv-watch\">▶ VER AHORA</span></div></div>";
+    html += "<div class=\"tv-hero\" data-needimg=\"1\" data-fondo=\"1\" data-titulo=\"" + escapeAttr(hero.titulo || "") + "\" data-tipo=\"" + escapeAttr(hero.tipo || "") + "\" data-anio=\"" + escapeAttr(hero.anio || "") + "\">" + (hero.fondo ? "<img class=\"bg\" alt=\"\" src=\"" + escapeAttr(hero.fondo) + "\" onerror=\"portalImgFallback(this)\">" : "") + "<div class=\"ov\"><span class=\"tv-tag\">" + tag + "</span><h3>" + escapeHtml(hero.titulo) + "</h3><div class=\"meta\">" + escapeHtml(meta) + "</div><div class=\"desc\">" + escapeHtml(hero.sinopsis || "") + "</div><span class=\"tv-watch\">▶ VER AHORA</span></div></div>";
   }
   filas.forEach((row, idx) => {
     if (idx === heroIdx) return;
@@ -456,6 +523,7 @@ async function renderPortalApp() {
   });
   html += "</div></div>";
   document.getElementById("tvPreview").innerHTML = html;
+  fillMissingPortalImages();
   setStatus("portalAppStatus", filas.length + " filas en el Inicio" + (hero ? " · héroe: " + hero.titulo : " · sin héroe") + ". Se actualiza solo mientras escribís en Catálogo.", "ok");
 }
 async function initPortalApp() {
