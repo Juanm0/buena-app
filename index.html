@@ -59,7 +59,36 @@ code{color:#d7e4ff;overflow-wrap:anywhere}
 .mono{font-family:ui-monospace,monospace;font-size:12px}
 textarea.out{width:100%;min-height:120px;font-family:ui-monospace,monospace;font-size:12px}
 [hidden]{display:none!important}
-@media (max-width:760px){.detail{grid-template-columns:1fr}.detail img{width:140px}}
+/* Portal App: vista previa del Inicio como en la tele */
+.tv-frame{background:#0d1117;border:1px solid #2a3644;border-radius:18px;overflow:hidden;box-shadow:0 18px 60px #0009}
+.tv-body{display:flex;min-height:520px}
+.tv-side{width:64px;flex:0 0 64px;display:flex;flex-direction:column;align-items:center;padding-top:18px;gap:22px;color:#c7d0da;font-size:19px}
+.tv-side .sel{background:#1d2733;border-radius:12px;padding:7px 11px}
+.tv-main{flex:1;min-width:0;padding:16px 22px 22px;overflow:hidden}
+.tv-pills{display:flex;gap:10px;margin-bottom:14px}
+.tv-pill{padding:8px 16px;border-radius:999px;background:#17212d;color:#dbe4ee;font-size:13px;font-weight:700}
+.tv-pill.sel{background:#22344a}
+.tv-hero{position:relative;border-radius:14px;overflow:hidden;min-height:250px;background:linear-gradient(120deg,#19324d,#0d1520)}
+.tv-hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.75}
+.tv-hero .ov{position:relative;padding:26px 28px;max-width:640px}
+.tv-tag{display:inline-block;background:#1b9bd8;color:#fff;font-weight:800;font-size:12px;border-radius:6px;padding:5px 10px;margin-bottom:10px}
+.tv-hero h3{margin:0 0 6px;font-size:34px;color:#fff}
+.tv-hero .meta{color:#d7e4ff;font-size:14px;margin-bottom:8px}
+.tv-hero .desc{color:#e6edf5;font-size:13px;line-height:1.5;max-height:66px;overflow:hidden}
+.tv-watch{display:inline-block;margin-top:14px;background:#fff;color:#111;border-radius:999px;padding:9px 18px;font-weight:800;font-size:13px}
+.tv-row-title{margin:20px 0 8px;font-size:19px;color:#fff;font-weight:700}
+.tv-row{display:flex;gap:14px;overflow-x:auto;padding-bottom:8px}
+.tv-card{flex:0 0 132px}
+.tv-card .ph{width:132px;aspect-ratio:2/3;border-radius:10px;background:linear-gradient(160deg,#24344a,#131e2c);display:flex;align-items:center;justify-content:center;color:#9fb4c9;font-size:12px;text-align:center;padding:8px}
+.tv-card img{width:132px;aspect-ratio:2/3;object-fit:cover;border-radius:10px;background:#26323d;display:block}
+.tv-card .t{margin-top:6px;font-size:12.5px;color:#fff;line-height:1.3;max-height:32px;overflow:hidden}
+.tv-card .m{color:#8ea3b8;font-size:11px}
+.tv-num{flex:0 0 auto;align-self:flex-end;font-size:64px;font-weight:800;color:#1b9bd8;line-height:.85;padding-bottom:44px}
+.tv-badge{position:absolute;top:6px;right:6px;font-size:11px;font-weight:800;border-radius:6px;padding:3px 7px;color:#141414;background:#f4cf55}
+.tv-badge.b2k{background:#2f9be8;color:#fff}
+.tv-badge.b1080{background:#9fb4c9;color:#141414}
+.tv-posterwrap{position:relative}
+@media (max-width:760px){.detail{grid-template-columns:1fr}.detail img{width:140px}.tv-hero h3{font-size:24px}.tv-side{display:none}}
 </style>
 </head>
 <body>
@@ -81,6 +110,7 @@ textarea.out{width:100%;min-height:120px;font-family:ui-monospace,monospace;font
 <nav class="tabs" aria-label="Secciones del editor">
   <button class="tab active" data-tab="argentina" type="button">Argentina</button>
   <button class="tab" data-tab="catalogo" type="button">Catálogo</button>
+  <button class="tab" data-tab="portalapp" type="button">Portal App</button>
   <button class="tab" data-tab="portal" type="button">Portal Magis</button>
 </nav>
 
@@ -109,6 +139,18 @@ textarea.out{width:100%;min-height:120px;font-family:ui-monospace,monospace;font
   <textarea id="text-catalogo.txt" class="editor" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Contenido de catalogo.txt"></textarea>
   <p class="status" id="status-catalogo.txt" role="status"></p>
   <p class="hint"><code>#FILA: Nombre</code> abre una fila del Inicio en ese orden (el catálogo completo reemplaza al de la app cuando está publicado); <code>#PELICULAS</code> y <code>#SERIES</code> son destacados de esas pestañas; <code>#4K</code> son los links OK.ru (badge y calidad solo en esa película exacta de Magis). Cada ítem: <code>portal-... | Título | pelicula/serie | año</code>. Ver <a href="LEEME-catalogo.txt" target="_blank" rel="noopener">LEEME-catalogo.txt</a>.</p>
+</section>
+
+<!-- PORTAL APP -->
+<section id="tab-portalapp" class="panel" hidden>
+  <div style="padding:16px 18px 18px">
+    <h2>Portal App: así se ve tu Inicio en la tele</h2>
+    <p class="hint" style="margin-top:0">Vista previa con foto y todo, armada desde tu <code>catalogo.txt</code> tal cual: mismo orden de filas, héroe Destacado, Top 10/TOP15 numerados y badges 4K/2K. Se actualiza solo mientras escribís en la pestaña Catálogo (y también si el archivo cambia por fuera).</p>
+    <div class="tv-frame" id="tvPreview">
+      <p class="hint" style="padding:18px">Cargando vista previa…</p>
+    </div>
+    <p class="status" id="portalAppStatus" role="status"></p>
+  </div>
 </section>
 
 <!-- PORTAL MAGIS -->
@@ -297,11 +339,152 @@ document.querySelectorAll(".file-save").forEach((b) => b.addEventListener("click
 document.querySelectorAll(".tab").forEach((tab) => {
   tab.addEventListener("click", () => {
     document.querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t === tab));
-    ["argentina", "catalogo", "portal"].forEach(id => {
+    ["argentina", "catalogo", "portalapp", "portal"].forEach(id => {
       document.getElementById("tab-" + id).hidden = id !== tab.dataset.tab;
     });
     if (tab.dataset.tab === "portal" && !portalLoaded) loadPortalSource();
+    if (tab.dataset.tab === "portalapp") initPortalApp();
   });
+});
+
+// Portal App: vista previa del Inicio desde catalogo.txt (se actualiza solo al escribir)
+/*PORTAL_PARSER_START*/
+function parseCatalogPreview(text) {
+  const filas = [];
+  let current = null;
+  let section = 0; // 0 fila actual, 1 peliculas, 2 series, 3 cuatroK
+  const peliculas = [], series = [], cuatroK = [];
+  let has4k = false;
+  function parseItemLine(line) {
+    const f = line.split("|").map(s => s.trim());
+    const first = f[0] || "";
+    if (!first) return null;
+    const urlMode = first.startsWith("nombre:");
+    const nombre = urlMode ? first.slice(7).trim() : "";
+    const magis = (!urlMode && first.startsWith("portal-")) ? first : "";
+    const titulo = f[1] || nombre || first;
+    return {magis: magis, id: magis, nombre: nombre || titulo, titulo: titulo, tipo: f[2] || "pelicula", anio: f[3] || "", poster: f[4] || ""};
+  }
+  for (const raw of String(text || "").split(/\r?\n/)) {
+    const line = raw.trim();
+    if (!line) continue;
+    if (line.startsWith("#FILA:")) { current = {titulo: line.slice(6).trim(), items: []}; filas.push(current); section = 0; continue; }
+    if (line === "#PELICULAS") { current = null; section = 1; continue; }
+    if (line === "#SERIES") { current = null; section = 2; continue; }
+    if (line === "#4K") { current = null; section = 3; has4k = true; continue; }
+    if (line.startsWith("#")) continue;
+    if (section === 3) {
+      const f = line.split("|").map(s => s.trim());
+      const okru = (f[0] || "").replace(/^okru:/, "").trim();
+      if (!okru) continue;
+      cuatroK.push({okru: okru, magis: f[1] || "", calidad: (f[2] || "4K").toUpperCase(), titulo: f[3] || "", anio: f[4] || ""});
+      continue;
+    }
+    const it = parseItemLine(line);
+    if (!it) continue;
+    if (section === 1) peliculas.push(it);
+    else if (section === 2) series.push(it);
+    else if (current) current.items.push(it);
+  }
+  return {filas: filas.filter(r => r.items.length), peliculas: peliculas, series: series, cuatroK: cuatroK, has4k: has4k};
+}
+/*PORTAL_PARSER_END*/
+let portalAppLoaded = false;
+let portalMagisMap = null;
+let lastPolledCatalog = null;
+function normalizeKey(s) {
+  return String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "");
+}
+async function loadPortalMagisMap() {
+  if (portalMagisMap) return portalMagisMap;
+  portalMagisMap = new Map();
+  try {
+    const data = await requestJson("./portal-magis.json");
+    for (const root of data.raices || []) for (const row of root.filas || []) for (const it of row.items || []) {
+      if (it.magis && !portalMagisMap.has(it.magis)) portalMagisMap.set(it.magis, it);
+    }
+  } catch (e) { /* sin fotos de respaldo */ }
+  return portalMagisMap;
+}
+function enrichPreview(it) {
+  const m = it.magis && portalMagisMap ? portalMagisMap.get(it.magis) : null;
+  return Object.assign({}, it, {
+    poster: it.poster || (m ? (m.poster || "") : ""),
+    fondo: m ? (m.fondo || m.poster || "") : (it.poster || ""),
+    sinopsis: m ? (m.sinopsis || "") : "",
+    puntuacion: m ? (m.puntuacion || "") : "",
+    anio: it.anio || (m ? (m.anio || "") : ""),
+  });
+}
+function badgeHtml(it, fourKMap) {
+  const q = it.magis ? fourKMap.get(it.magis) : null;
+  if (!q) return "";
+  const cls = q === "2K" ? "b2k" : (q === "4K" ? "" : "b1080");
+  return "<span class=\"tv-badge " + cls + "\">" + escapeHtml(q) + "</span>";
+}
+function cardHtml(it, fourKMap, numberedN) {
+  const e = enrichPreview(it);
+  const poster = e.poster
+    ? "<img loading=\"lazy\" alt=\"\" src=\"" + escapeAttr(e.poster) + "\" onerror=\"this.remove()\">"
+    : "<div class=\"ph\">" + escapeHtml(e.titulo) + "</div>";
+  const meta = [e.tipo === "serie" ? "SERIE" : "PELÍCULA", e.anio, e.puntuacion ? "★ " + e.puntuacion : ""].filter(Boolean).join(" · ");
+  const num = numberedN ? "<div class=\"tv-num\">" + numberedN + "</div>" : "";
+  return num + "<div class=\"tv-card\"><div class=\"tv-posterwrap\">" + poster + badgeHtml(it, fourKMap) + "</div><div class=\"t\">" + escapeHtml(e.titulo) + "</div><div class=\"m\">" + escapeHtml(meta) + "</div></div>";
+}
+async function renderPortalApp() {
+  const area = document.getElementById("text-catalogo.txt");
+  const parsed = parseCatalogPreview(area ? area.value : "");
+  await loadPortalMagisMap();
+  const fourKMap = new Map(parsed.cuatroK.filter(e => e.magis).map(e => [e.magis, (e.calidad || "4K").toUpperCase()]));
+  const filas = parsed.filas;
+  let heroIdx = filas.findIndex(r => normalizeKey(r.titulo) === "destacado");
+  let heroRow = heroIdx >= 0 ? filas[heroIdx] : null;
+  if (!heroRow) heroRow = filas.find(r => normalizeKey(r.titulo).startsWith("top10")) || filas[0] || null;
+  const hero = heroRow && heroRow.items.length ? enrichPreview(heroRow.items[0]) : null;
+  let html = "<div class=\"tv-body\"><div class=\"tv-side\"><div class=\"sel\">⌂</div><div>⌕</div><div>🇦🇷</div><div>▶</div><div>🎌</div><div>▶</div><div>●</div></div><div class=\"tv-main\">";
+  html += "<div class=\"tv-pills\"><span class=\"tv-pill sel\">INICIO</span><span class=\"tv-pill\">PELÍCULAS</span><span class=\"tv-pill\">SERIES</span><span class=\"tv-pill\">🔍 BUSCAR</span></div>";
+  if (hero) {
+    const tag = heroIdx >= 0 ? "▶ DESTACADO" : "🔥 EN TENDENCIA";
+    const meta = [hero.tipo === "serie" ? "Serie" : "Película", hero.anio, hero.puntuacion ? "★ " + hero.puntuacion : ""].filter(Boolean).join(" · ");
+    html += "<div class=\"tv-hero\">" + (hero.fondo ? "<img class=\"bg\" alt=\"\" src=\"" + escapeAttr(hero.fondo) + "\" onerror=\"this.remove()\">" : "") + "<div class=\"ov\"><span class=\"tv-tag\">" + tag + "</span><h3>" + escapeHtml(hero.titulo) + "</h3><div class=\"meta\">" + escapeHtml(meta) + "</div><div class=\"desc\">" + escapeHtml(hero.sinopsis || "") + "</div><span class=\"tv-watch\">▶ VER AHORA</span></div></div>";
+  }
+  filas.forEach((row, idx) => {
+    if (idx === heroIdx) return;
+    const norm = normalizeKey(row.titulo);
+    const numbered = norm.startsWith("top10") || norm.includes("top15");
+    html += "<div class=\"tv-row-title\">" + escapeHtml(row.titulo) + "</div><div class=\"tv-row\">" + row.items.map((it, i) => cardHtml(it, fourKMap, numbered ? i + 1 : null)).join("") + "</div>";
+  });
+  html += "</div></div>";
+  document.getElementById("tvPreview").innerHTML = html;
+  setStatus("portalAppStatus", filas.length + " filas en el Inicio" + (hero ? " · héroe: " + hero.titulo : " · sin héroe") + ". Se actualiza solo mientras escribís en Catálogo.", "ok");
+}
+async function initPortalApp() {
+  portalAppLoaded = true;
+  await loadPortalMagisMap();
+  renderPortalApp();
+  if (!initPortalApp._polling) {
+    initPortalApp._polling = true;
+    setInterval(async () => {
+      try {
+        const data = await requestJson("./api/read?file=catalogo.txt");
+        if (lastPolledCatalog === null) { lastPolledCatalog = data.content; return; }
+        if (data.content !== lastPolledCatalog) {
+          const area = document.getElementById("text-catalogo.txt");
+          const wasClean = area && area.value === lastPolledCatalog;
+          lastPolledCatalog = data.content;
+          if (wasClean && area) {
+            area.value = data.content;
+            originals["catalogo.txt"] = data.content;
+            updateCounts("catalogo.txt");
+          }
+          if (!document.getElementById("tab-portalapp").hidden) renderPortalApp();
+        }
+      } catch (e) { /* el servidor local sigue en otra pasada */ }
+    }, 3000);
+  }
+}
+document.getElementById("text-catalogo.txt").addEventListener("input", () => {
+  if (!document.getElementById("tab-portalapp").hidden) renderPortalApp();
 });
 
 // Portal Magis

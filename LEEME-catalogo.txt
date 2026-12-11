@@ -9,6 +9,8 @@ Como se usa (sin PHP, sin XAMPP):
 Pestanas del editor:
 - Argentina: edita argentina.txt.
 - Catalogo: edita catalogo.txt (TODO junto, en orden).
+- Portal App: vista previa del Inicio como en la tele (con foto y todo),
+  armada desde catalogo.txt; se actualiza sola mientras escribis.
 - Portal Magis: busca titulos en el orden de Magis, ves todos sus datos
   y copias el id o la linea lista para el catalogo.
 
