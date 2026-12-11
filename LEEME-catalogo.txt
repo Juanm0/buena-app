@@ -8,16 +8,18 @@ Como se usa (sin PHP, sin XAMPP):
 
 Pestanas del editor:
 - Argentina: edita argentina.txt.
-- Catalogo: edita catalogo.json (el catalogo completo del Inicio).
-- 4K / 2K: edita 4k.json (links de OK.ru linkeados a Magis).
+- Catalogo: edita catalogo.json con TODO junto (Inicio, Peliculas,
+  Series y la seccion "4k" de OK.ru linkeada a Magis).
 - Portal Magis: busca titulos en el orden de Magis, ves todos sus datos
   y copias el id o la linea lista para el JSON.
 
 Al guardar aca, el archivo queda en esta carpeta. Para que la app lo tome,
 subilo a tu repo (igual que argentina.txt). La app lee de:
   https://raw.githubusercontent.com/Juanm0/buena-app/refs/heads/master/catalogo.json
-  https://raw.githubusercontent.com/Juanm0/buena-app/refs/heads/master/4k.json
   https://raw.githubusercontent.com/Juanm0/buena-app/refs/heads/master/argentina.txt
+(El viejo 4k.json ya no hace falta: sus entradas viven en la seccion "4k"
+de catalogo.json. Si queda publicado, la app lo sigue aceptando como
+respaldo solo cuando catalogo.json no trae seccion "4k".)
 
 ------------------------------------------------------------
 catalogo.json = TODO el catalogo
@@ -34,7 +36,8 @@ con su catalogo normal. Estructura:
     ...
   ],
   "peliculas": [ ... ],   // destacados primeros en la pestana PELICULAS
-  "series": [ ... ]       // destacados primeros en la pestana SERIES
+  "series": [ ... ],      // destacados primeros en la pestana SERIES
+  "4k": [ ... ]           // links OK.ru linkeados a Magis (abajo el detalle)
 }
 
 Cada item (con todos sus datos; lo importante es "magis"):
@@ -54,17 +57,16 @@ Cada item (con todos sus datos; lo importante es "magis"):
   y la app lo busca primero en el catalogo ya cargado y si no en Magis.
 
 ------------------------------------------------------------
-4k.json = links de OK.ru + link de Magis
+Seccion "4k" de catalogo.json = links de OK.ru + link de Magis
 ------------------------------------------------------------
 
-{
-  "version": 1,
-  "peliculas": [
+Adentro del mismo catalogo.json, una entrada por pelicula asi:
+
+  "4k": [
     { "okru": "https://ok.ru/video/16404793199342",
       "magis": "portal-76B0E5E31E1A4917B6B9848FAC69ECBF",
-      "calidad": "4K", "titulo": "Avengers endgame: Bonus", "anio": "2019" }
+      "calidad": "4K", "titulo": "Avengers endgame: Encore", "anio": "2019" }
   ]
-}
 
 - "okru": el link de OK.ru tal cual.
 - "magis": el id (portal-...) o link de esa pelicula en Magis.

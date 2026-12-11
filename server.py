@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Editor local de Xuper TV (sin PHP).
 
-Servidor solo para esta PC (127.0.0.1): edita argentina.txt, catalogo.json y
-4k.json, y trae el catalogo de Magis (captura guardada o en vivo via Node).
+Servidor solo para esta PC (127.0.0.1): edita argentina.txt y catalogo.json
+(el 4K vive adentro de catalogo.json, seccion "4k"), y trae el catalogo de
+Magis (captura guardada o en vivo via Node).
 Al iniciar revisa el repo del creador y actualiza solo el cliente Magis
 (magis-lib/) si hay version nueva. No sale nada a internet salvo esas
 descargas y la consulta en vivo a Magis cuando se pide.
@@ -18,7 +19,7 @@ from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
 BASE = Path(__file__).resolve().parent
-EDITABLE = {"argentina.txt", "catalogo.json", "4k.json"}
+EDITABLE = {"argentina.txt", "catalogo.json"}
 STATIC = {"index.html", "portal-magis.json", "inicio-app.json", "LEEME-catalogo.txt"}
 HOST = "127.0.0.1"
 PORTS = [8765, 8766, 8767, 8768]

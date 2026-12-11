@@ -68,19 +68,17 @@ textarea.out{width:100%;min-height:120px;font-family:ui-monospace,monospace;font
   <div>
     <p class="eyebrow">XUPER TV · EDITOR LOCAL</p>
     <h1>Editor de listas y catálogo</h1>
-    <p class="intro">Editás <code>argentina.txt</code>, <code>catalogo.json</code> y <code>4k.json</code> en esta PC. Al subirlos a tu repo, la app los toma sola: no hay contraseña porque el editor solo vive en <code>127.0.0.1</code>.</p>
+    <p class="intro">Editás <code>argentina.txt</code> y <code>catalogo.json</code> (todo junto: Inicio, Películas, Series y 4K) en esta PC. Al subirlos a tu repo, la app los toma sola: no hay contraseña porque el editor solo vive en <code>127.0.0.1</code>.</p>
   </div>
   <div>
     <a href="https://raw.githubusercontent.com/Juanm0/buena-app/refs/heads/master/argentina.txt" target="_blank" rel="noopener">argentina.txt ↗</a><br>
-    <a href="https://raw.githubusercontent.com/Juanm0/buena-app/refs/heads/master/catalogo.json" target="_blank" rel="noopener">catalogo.json ↗</a><br>
-    <a href="https://raw.githubusercontent.com/Juanm0/buena-app/refs/heads/master/4k.json" target="_blank" rel="noopener">4k.json ↗</a>
+    <a href="https://raw.githubusercontent.com/Juanm0/buena-app/refs/heads/master/catalogo.json" target="_blank" rel="noopener">catalogo.json (incluye 4K) ↗</a>
   </div>
 </header>
 
 <nav class="tabs" aria-label="Secciones del editor">
   <button class="tab active" data-tab="argentina" type="button">Argentina</button>
   <button class="tab" data-tab="catalogo" type="button">Catálogo</button>
-  <button class="tab" data-tab="4k" type="button">4K / 2K</button>
   <button class="tab" data-tab="portal" type="button">Portal Magis</button>
 </nav>
 
@@ -108,20 +106,7 @@ textarea.out{width:100%;min-height:120px;font-family:ui-monospace,monospace;font
   </div>
   <textarea id="text-catalogo.json" class="editor" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Contenido de catalogo.json"></textarea>
   <p class="status" id="status-catalogo.json" role="status"></p>
-  <p class="hint"><code>inicio</code>: filas del Inicio en orden (ese catálogo completo reemplaza al de la app cuando está publicado). <code>peliculas</code> y <code>series</code>: destacados que van primeros en esas pestañas. Cada ítem se linkea con <code>"magis": "portal-..."</code>. Ver <a href="LEEME-catalogo.txt" target="_blank" rel="noopener">LEEME-catalogo.txt</a>.</p>
-</section>
-
-<section id="tab-4k" class="panel" hidden>
-  <div class="toolbar">
-    <div class="toolbar-left"><span class="pill" id="kCount">Leyendo…</span><span class="pill" id="kDirty">Sin cambios</span></div>
-    <div class="toolbar-right">
-      <button class="button file-reload" data-file="4k.json" type="button">Recargar</button>
-      <button class="button primary file-save" data-file="4k.json" type="button">Guardar cambios</button>
-    </div>
-  </div>
-  <textarea id="text-4k.json" class="editor" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Contenido de 4k.json"></textarea>
-  <p class="status" id="status-4k.json" role="status"></p>
-  <p class="hint">Una entrada por película: <code>"okru"</code> (link de OK.ru), <code>"magis"</code> (id/link de Magis) y <code>"calidad"</code> (4K, 2K o 1080p). El badge y las opciones salen solo en esa película exacta de Magis.</p>
+  <p class="hint"><code>inicio</code>: filas del Inicio en orden (ese catálogo completo reemplaza al de la app cuando está publicado). <code>peliculas</code> y <code>series</code>: destacados que van primeros en esas pestañas. <code>"4k"</code>: entradas OK.ru linkeadas a Magis (badge y calidad 1080p/4K/2K solo en esa película exacta). Cada ítem se linkea con <code>"magis": "portal-..."</code>. Ver <a href="LEEME-catalogo.txt" target="_blank" rel="noopener">LEEME-catalogo.txt</a>.</p>
 </section>
 
 <!-- PORTAL MAGIS -->
@@ -211,6 +196,7 @@ textarea.out{width:100%;min-height:120px;font-family:ui-monospace,monospace;font
 
     <h2 style="margin-top:22px">Salida para tus JSON</h2>
     <textarea id="portalOut" class="out" spellcheck="false" placeholder="Acá van saliendo las líneas copiadas…"></textarea>
+    <p class="hint">Las líneas de catálogo van en <code>inicio</code>, <code>peliculas</code> o <code>series</code> de <code>catalogo.json</code>; las 4K van en la sección <code>"4k"</code> del mismo archivo. Todo en un solo lugar.</p>
     <div class="row" style="margin-top:10px">
       <button class="button" id="copyOut" type="button">Copiar todo</button>
       <button class="button" id="clearOut" type="button">Limpiar</button>
@@ -226,9 +212,9 @@ textarea.out{width:100%;min-height:120px;font-family:ui-monospace,monospace;font
 </main>
 
 <script>
-const FILES = ["argentina.txt", "catalogo.json", "4k.json"];
+const FILES = ["argentina.txt", "catalogo.json"];
 const originals = {};
-const dirtyPills = {"argentina.txt":"argDirty","catalogo.json":"catDirty","4k.json":"kDirty"};
+const dirtyPills = {"argentina.txt":"argDirty","catalogo.json":"catDirty"};
 
 function setStatus(id, text, kind) {
   const el = document.getElementById(id);
@@ -262,16 +248,9 @@ function updateCounts(name) {
       const j = JSON.parse(value || "{}");
       const rows = (j.inicio || []);
       const items = rows.reduce((a, r) => a + ((r.items || []).length), 0);
-      document.getElementById("catCount").textContent = rows.length + " filas · " + items + " ítems · " + ((j.peliculas || []).length) + " pelis · " + ((j.series || []).length) + " series";
+      document.getElementById("catCount").textContent = rows.length + " filas · " + items + " ítems · " + ((j.peliculas || []).length) + " pelis · " + ((j.series || []).length) + " series · " + ((j["4k"] || []).length) + " en 4K";
     } catch (e) {
       document.getElementById("catCount").textContent = "JSON todavía inválido";
-    }
-  } else if (name === "4k.json") {
-    try {
-      const j = JSON.parse(value || "{}");
-      document.getElementById("kCount").textContent = ((j.peliculas || []).length) + " películas 4K/2K";
-    } catch (e) {
-      document.getElementById("kCount").textContent = "JSON todavía inválido";
     }
   }
 }
@@ -319,7 +298,7 @@ document.querySelectorAll(".file-save").forEach((b) => b.addEventListener("click
 document.querySelectorAll(".tab").forEach((tab) => {
   tab.addEventListener("click", () => {
     document.querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t === tab));
-    ["argentina", "catalogo", "4k", "portal"].forEach(id => {
+    ["argentina", "catalogo", "portal"].forEach(id => {
       document.getElementById("tab-" + id).hidden = id !== tab.dataset.tab;
     });
     if (tab.dataset.tab === "portal" && !portalLoaded) loadPortalSource();
