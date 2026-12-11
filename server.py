@@ -20,7 +20,7 @@ from urllib.parse import parse_qs, urlparse
 
 BASE = Path(__file__).resolve().parent
 EDITABLE = {"argentina.txt", "catalogo.txt"}
-STATIC = {"index.html", "portal-magis.json", "inicio-app.json", "LEEME-catalogo.txt"}
+STATIC = {"index.html", "portal-magis.json", "LEEME-catalogo.txt"}
 HOST = "127.0.0.1"
 PORTS = [8765, 8766, 8767, 8768]
 MAX_BYTES = 4 * 1024 * 1024
@@ -94,6 +94,31 @@ def update_magis_lib(force: bool = False) -> dict:
         tmp.replace(MAGIS_LIB / name)
     magis_version_file().write_text(latest + "\n", encoding="utf-8")
     return {"updated": True, "from": current, "to": latest}
+
+
+def git_push_changes() -> dict:
+    """Commit+push de catalogo.txt y argentina.txt de esta carpeta a GitHub."""
+
+    def run(*args: str, timeout: float = 240.0):
+        return subprocess.run(
+            ["git", "-C", str(BASE), *args],
+            capture_output=True,
+            text=True,
+            timeout=timeout,
+        )
+
+    run("add", "catalogo.txt", "argentina.txt")
+    staged = run("diff", "--cached", "--quiet")
+    if staged.returncode == 0:
+        return {"pushed": False, "reason": "sin-cambios"}
+    commit = run("commit", "-m", "catalogo/argentina: actualizacion desde el editor local")
+    if commit.returncode != 0:
+        raise RuntimeError((commit.stderr or commit.stdout).strip()[-300:])
+    push = run("push", "origin", "master")
+    if push.returncode != 0:
+        raise RuntimeError((push.stderr or push.stdout).strip()[-300:])
+    rev = run("rev-parse", "--short", "HEAD")
+    return {"pushed": True, "commit": rev.stdout.strip()}
 
 
 def auto_update_in_background() -> None:
@@ -290,6 +315,12 @@ class Handler(BaseHTTPRequestHandler):
             tmp.write_text(content, encoding="utf-8")
             tmp.replace(target)
             return self._json(200, {"ok": True, "name": name, "bytes": len(content.encode("utf-8"))})
+        if parsed.path == "/api/git-push":
+            try:
+                result = git_push_changes()
+            except Exception as error:
+                return self._json(200, {"ok": False, "error": str(error)})
+            return self._json(200, {"ok": True, **result})
         if parsed.path == "/api/magis-update":
             try:
                 result = update_magis_lib(force=bool(body.get("force")))

@@ -72,7 +72,9 @@ textarea.out{width:100%;min-height:120px;font-family:ui-monospace,monospace;font
   </div>
   <div>
     <a href="https://raw.githubusercontent.com/Juanm0/buena-app/refs/heads/master/argentina.txt" target="_blank" rel="noopener">argentina.txt ↗</a><br>
-    <a href="https://raw.githubusercontent.com/Juanm0/buena-app/refs/heads/master/catalogo.txt" target="_blank" rel="noopener">catalogo.txt (incluye 4K) ↗</a>
+    <a href="https://raw.githubusercontent.com/Juanm0/buena-app/refs/heads/master/catalogo.txt" target="_blank" rel="noopener">catalogo.txt (incluye 4K) ↗</a><br>
+    <button class="button primary" id="gitPush" type="button" style="margin-top:8px">Subir cambios a GitHub</button>
+    <p class="status" id="gitPushStatus" role="status" style="margin-top:6px"></p>
   </div>
 </header>
 
@@ -113,13 +115,12 @@ textarea.out{width:100%;min-height:120px;font-family:ui-monospace,monospace;font
 <section id="tab-portal" class="panel" hidden>
   <div style="padding:16px 18px 4px">
     <h2>Portal Magis: elegir una película/serie y copiar sus datos</h2>
-    <p class="hint" style="margin-top:0">Fuente «Captura Magis»: el catálogo en el orden de Magis (raíz por raíz y fila por fila). Fuente «Inicio de mi app»: tus filas actuales. Esas dos son listas cerradas: el buscador de arriba filtra adentro de la lista cargada. Para un título que no está en ninguna (ej. una novela que no salió en el Inicio), elegí «Magis en vivo» y usá «Buscar en Magis»: busca en todo el portal por nombre y trae su id listo para copiar. Si Magis en vivo no responde desde tu red, la misma búsqueda cae sola a TMDB (sin id Magis: la línea sale por nombre + póster y la app lo resuelve).</p>
+    <p class="hint" style="margin-top:0">Fuente «Captura Magis»: el catálogo en el orden de Magis (raíz por raíz y fila por fila). Es una lista cerrada: el buscador de arriba filtra adentro de la lista cargada. Para un título que no está en ninguna (ej. una novela que no salió en el Inicio), elegí «Magis en vivo» y usá «Buscar en Magis»: busca en todo el portal por nombre y trae su id listo para copiar. Si Magis en vivo no responde desde tu red, la misma búsqueda cae sola a TMDB (sin id Magis: la línea sale por nombre + póster y la app lo resuelve).</p>
     <div class="portal-controls">
       <div>
         <label for="portalSource">Fuente</label>
         <select id="portalSource">
           <option value="magis">Captura Magis (su orden)</option>
-          <option value="inicio">Inicio de mi app</option>
           <option value="live">Magis en vivo</option>
         </select>
       </div>
@@ -367,18 +368,6 @@ async function loadPortalSource() {
       }
       portalItems = flattenGroups(groups);
       portalItems._groups = groups;
-    } else {
-      const data = await requestJson("./inicio-app.json");
-      const groups = (data.filas || []).map(f => ({
-        title: f.titulo,
-        items: (f.items || []).map(it => ({
-          id: it.id, magis: String(it.id || "").startsWith("portal-") ? it.id : "", titulo: it.titulo,
-          tipo: it.tipo, anio: it.anio, sinopsis: it.sinopsis, poster: it.poster, fondo: it.fondo,
-          puntuacion: it.puntuacion, fila: f.titulo, raiz: "Inicio",
-        })),
-      }));
-      portalItems = flattenGroups(groups);
-      portalItems._groups = groups;
     }
     portalLoaded = true;
     renderPortal();
@@ -545,6 +534,29 @@ document.getElementById("magisUpdate").addEventListener("click", async () => {
     setStatus("magisUpdateStatus", e.message, "error");
   }
   refreshMagisVersion();
+});
+
+// Subir a GitHub (solo catalogo.txt y argentina.txt de esta carpeta)
+document.getElementById("gitPush").addEventListener("click", async () => {
+  const st = document.getElementById("gitPushStatus");
+  st.textContent = "Subiendo a GitHub…";
+  st.className = "status";
+  try {
+    const r = await requestJson("./api/git-push", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({})});
+    if (r.ok && r.pushed) {
+      st.textContent = "Subido a GitHub (commit " + (r.commit || "") + "). En la tele se ve al salir del Inicio y volver a entrar.";
+      st.className = "status ok";
+    } else if (r.ok) {
+      st.textContent = "Sin cambios para subir (lo guardado ya está en GitHub).";
+      st.className = "status ok";
+    } else {
+      st.textContent = r.error || "No se pudo subir.";
+      st.className = "status error";
+    }
+  } catch (e) {
+    st.textContent = e.message;
+    st.className = "status error";
+  }
 });
 
 // Arranque

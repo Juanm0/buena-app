@@ -12,13 +12,20 @@ Pestanas del editor:
 - Portal Magis: busca titulos en el orden de Magis, ves todos sus datos
   y copias el id o la linea lista para el catalogo.
 
-Al guardar aca, el archivo queda en esta carpeta. Para que la app lo tome,
-subilo a tu repo (igual que argentina.txt). La app lee de:
+Al guardar aca, el archivo queda SOLO en esta carpeta: la app no lo ve
+hasta que lo subis a GitHub. Boton "Subir cambios a GitHub" del editor
+(sube catalogo.txt y argentina.txt) o push manual, como siempre.
+La app lee de:
   https://raw.githubusercontent.com/Juanm0/buena-app/refs/heads/master/catalogo.txt
   https://raw.githubusercontent.com/Juanm0/buena-app/refs/heads/master/argentina.txt
-Despues de subirlo, en la tele alcanza con salir del Inicio a otra
-seccion y volver (la app baja la copia nueva sola; puede tardar 1-2
-minutos en propagar GitHub).
+Cada cuanto se actualiza: la app (0.1.586 en adelante) baja el
+catalogo.txt cada vez que entras al Inicio/Peliculas/Series, sin
+esperas. Si estas parado en el Inicio no se entera: sali a otra
+seccion y volve. GitHub puede tardar 1-2 minutos en propagar el
+archivo nuevo despues del push; si no lo ves al instante, espera y
+volvé a entrar. Editar archivos de esta carpeta que no sean
+catalogo.txt o argentina.txt NO cambia nada en la app (ej. el viejo
+inicio-app.json era solo una captura del Portal, ya se borro).
 
 ------------------------------------------------------------
 catalogo.txt = TODO el catalogo, en el orden del archivo
@@ -76,7 +83,6 @@ Portal Magis (pestana Portal del editor)
 - "Captura Magis": todo el catalogo capturado del portal en SU orden
   (raiz Destacado/Peliculas/Series/Infantil/Anime/Gratis y fila por
   fila). Es una captura del 27/10/2026 del repo del creador.
-- "Inicio de mi app": tus filas actuales de la app.
 - "Magis en vivo": consulta Magis ahora mismo (raiz/pagina o busqueda
   por nombre en todo el portal). El buscador de arriba solo filtra la
   lista cargada; para un titulo que no esta en ninguna lista (ej.
@@ -101,7 +107,7 @@ Actualizacion automatica (tokens / semillas / DNS)
 - Los DNS del portal se resuelven frescos por DoH en cada conexion.
 
 Archivos de este proyecto: server.py, magis-home.js, magis-lib/,
-index.html, start.bat, portal-magis.json, inicio-app.json,
+index.html, start.bat, portal-magis.json,
 catalogo.txt, argentina.txt.
 El viejo guardar.php ya no se usa (el editor es 100% local con Python).
 El viejo catalogo.json queda solo como respaldo si el txt no existe.
