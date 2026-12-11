@@ -1,0 +1,513 @@
+# Xuper TV - Catalogo editable (txt, igual que argentina.txt)
+# El orden de este archivo ES el orden en la app: las filas salen en orden y los titulos dentro de cada fila tambien.
+# Fila:        #FILA: Nombre de la fila
+# Item:        portal-<id> | Titulo | pelicula/serie | anio
+# Sin id:      nombre:<texto a buscar> | Titulo | tipo | anio | poster(opcional)
+# 4K:          ver la seccion #4K al final.
+# Destacado no se dibuja como fila: su primer item es el heroe grande de arriba. Top 10 y TOP15 van numerados.
+
+#FILA: Destacado
+nombre:Obsession | Obsession | pelicula | 2026 | https://image.tmdb.org/t/p/w500/p1QFjQ8wwlXXlxwaWlehJ37uXVj.jpg
+
+#FILA: Top 10 de películas y series
+nombre:Obsession | Obsession | pelicula | 2026 | https://image.tmdb.org/t/p/w500/p1QFjQ8wwlXXlxwaWlehJ37uXVj.jpg
+nombre:Spider-Man: Brand New Day | Spider-Man: Brand New Day | pelicula | 2026 | https://image.tmdb.org/t/p/w500/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg
+nombre:Super Mario Galaxy la película | Super Mario Galaxy la película | pelicula | 2026 | https://image.tmdb.org/t/p/w500/79EVB4qhyfrdlMgT8GIRAikdzsQ.jpg
+nombre:Proyecto Salvación | Proyecto Salvación | pelicula | 2026 | https://image.tmdb.org/t/p/w500/7lwOTxajURKEWO6gI370NTrVdBO.jpg
+nombre:Spider-Man: No Way Home | Spider-Man: No Way Home | pelicula | 2021 | https://image.tmdb.org/t/p/w500/wngeV2SQk9UllOqZLaBbq16wpy5.jpg
+nombre:The Boys | The Boys | serie | 2019 | https://image.tmdb.org/t/p/w500/5kgY14oisiHcJ4zq0Xgq1e97PHm.jpg
+nombre:It: bienvenidos a Derry | It: bienvenidos a Derry | serie | 2025 | https://image.tmdb.org/t/p/w500/2titW404dPYOzK5NElQoAJ2ivK5.jpg
+nombre:Stranger Things | Stranger Things | serie | 2016 | https://image.tmdb.org/t/p/w500/AsPD90QEQsIAtSxfSjV3fN7XFpt.jpg
+nombre:From | From | serie | 2022 | https://image.tmdb.org/t/p/w500/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg
+portal-7CE83F59C51B4F2E80EC9ECBE49EADC0 | Juego de tronos T5 | serie
+
+#FILA: Últimos estrenos
+portal-4251622E244544CFA1CF3AA2E98D24D9 | La Odisea | pelicula
+portal-89B1BF09F89C2471E7CE424415C600BD | Avengers: Endgame | pelicula | 2019
+portal-7189D21B106C4192AE63CEA41DEC8EAB | Madre siniestra | pelicula
+portal-41602E18302A4599AD9A63A120B01296 | El corazón de la bestia | pelicula
+portal-920E8FB6028B44BFB93D922F17E9ABC6 | Resident Evil: Noche Cero | pelicula
+portal-C8A45106146B4E79B680F12735A2EC9A | Coyote vs. Acme | pelicula | 2026
+portal-E141095B3CA4434EA64F76064FA88EEF | Zona Cero | pelicula | 2026
+portal-BFBC05597DDD4E77B77915BC3F324365 | Verity: la sombra de un engaño | pelicula | 2026
+portal-6950D4D3267A495FA2490CB37AB01759 | Spider-Man: Un nuevo día | pelicula
+portal-0E59E1FDB47E4D8682F87A5FDE974C6A | La Noche Del Demonio: Están Entre Nosotros | pelicula | 2026
+portal-B884D3C3FD9E4C96A76710B22D0C3154 | La Guerra De Los Últimos | pelicula | 2026
+portal-A839BAADC5954663B02A2B449D76B60E | Demon Slayer: Kimetsu no Yaiba - Castillo infinito | pelicula
+portal-002E227E3AC04D099F68B599D0788809 | PAW Patrol: La dino película | pelicula | 2026
+portal-BA1E2C8A63DF4DD58DB1989DB2BDC0F9 | El final de la Calle Oak | pelicula | 2026
+portal-0A3DAA38EF7E4065BAE5C33D16CC0E22 | Moana | pelicula | 2026
+portal-8044B5991072408182262B280A658754 | The Runner | pelicula | 2026
+portal-78A7553D11A0DBEE3A09371A69FF982D | Toy Story | pelicula
+portal-F940596AB2B441A188C5750590BCAAD1 | Minions & Monstruos | pelicula | 2026
+
+#FILA: 4K y 2K Movies
+portal-76B0E5E31E1A4917B6B9848FAC69ECBF | Avengers endgame: Encore | pelicula
+portal-8F11977367E04B0DBFD9EE924BF2F0C1 | Avengers: Infinity War | pelicula | 2018
+portal-6950D4D3267A495FA2490CB37AB01759 | Spider-Man: Un nuevo día | pelicula
+portal-4251622E244544CFA1CF3AA2E98D24D9 | La Odisea | pelicula
+
+#FILA: Disney +
+portal-7226D70AB25E11EBAB11002590A77DC0 | Vingadores: Ultimato | pelicula
+portal-43BF984079A311ECBAA100259097DE70 | Tangled Ever After | pelicula
+portal-8C3B0D3EB2D911EB93BD002590A77DC0 | Quarteto Fantástico e o Surfista Prateado | pelicula
+portal-69380DA8E5E411EB9633E4115BAEF989 | Star vs. the Forces of Evil Temp.1 | serie
+portal-395EE806BDCE11EBA014002590A77DC0 | Nem que a Vaca Tussa | pelicula
+portal-12E524B2D4FB11EBB147002590A77DC0 | Star vs. the Forces of Evil Temp.2 | serie
+portal-AEC763DCB8E411EB9475002590A77DC0 | 22 Contra a Terra | pelicula
+portal-B1F82D2ED4D311EBB147002590A77DC0 | Star vs. the Forces of Evil Temp.3 | serie
+portal-CCB6408EB90C11EB9475002590A77DC0 | Halloweentown 2: A Vingança de Kalabar | pelicula
+portal-7FB80002C1C611EB8D21E4115BAEF989 | X-Men Temp.1 | serie
+portal-39FFFB28B80C11EB9E93002590A77DC0 | O Galinho Chicken Little | pelicula
+portal-89087E2E59BA11EDAB52002590A77DC0 | The Walking Dead Temp.1 | serie
+portal-CCC2C7A6BF7D11EBA014002590A77DC0 | O Aprendiz de Feiticeiro | pelicula
+portal-5D04BC5A5A2511EDA8FE002590A77DC0 | The Walking Dead Temp.6 | serie
+portal-9882BE4E74FC11EC95B2002590A77DC0 | Encanto | pelicula
+portal-7A144A6059F611EDA8FE002590A77DC0 | The Walking Dead Temp.4 | serie
+portal-85B5B1C278FD11ECAD8C00259097DE70 | Becoming Cousteau | pelicula
+portal-53C7EAD45AB811EDA8FE002590A77DC0 | The Walking Dead Temp.11 | serie
+
+#FILA: HBO
+portal-396B39DB40650EC8095BE66A942B7F74 | Green Lantern: Emerald Knights | pelicula
+portal-21EC192E31F604E1FA2A00DF7C4D150A | One Piece T1 | serie
+portal-2DE5927FBB22443D8BCD62E641F7B234 | Tom and Jerry Meet Sherlock Holmes | pelicula
+portal-E5F02E3E881CA683BBAD7ACE367A0D69 | The Office T8 | serie
+portal-6F55A14688BC8F3CA26B83F82BF6A6E9 | Steven Universe: La película | pelicula
+portal-93D1E03078C71895C485081ED0AD1424 | Euphoria T1 | serie
+portal-A6CBB069685E48B8A74DC429852DB9B5 | Renegades | pelicula
+portal-EF92A4DC8B59421F88CB1F6D4BAF7DC2 | El padrino de Harlem T4 | serie
+portal-146902E5E30E466B8A6C52071BF13059 | Las aventuras del Capitán Calzoncillos: la película | pelicula
+portal-7CE83F59C51B4F2E80EC9ECBE49EADC0 | Juego de tronos T5 | serie
+portal-5587A0039CA95A866D8FD7894411657B | Gloria Bell | pelicula
+portal-E9CBB394F00FAF573B99CA34614798FC | The Office T9 | serie
+portal-B2F3374AE814A2F4D4D966E85A3A7BE3 | Firewall | pelicula
+portal-23552C6EC7EE8ACF39D6E928704342A5 | The Office T7 | serie
+portal-A30BDB7142C500A54A23997B104622FA | Avatar 2: El camino del agua | pelicula
+portal-D763D3C593C7200F1AF724116868ADF5 | The Office T6 | serie
+portal-474CF4B051EA4789ED6895A12DAD6F1E | Avatar | pelicula
+portal-277278AE3A9FFD11BB95B579E20E917D | The Office T5 | serie
+portal-9A6CC7D2006B9135A92C3DF142A1DE9A | Bingo: O Rei das Manhãs | pelicula
+portal-6C11989BFF344158A69B88246C9C5390 | Lego Ninjago: El Ascenso de los Dragones T3 | serie
+
+#FILA: Netflix
+portal-808999540BA911ECAD3F001E6748F743 | Cowboy Bebop: O Filme | pelicula
+portal-2CE9BFFEDB3211EB90FCE03F497BB53A | Lutando Contra Fantasmas Temp.1 | serie
+portal-D85AF52564B811ECB456001E6748F743 | Don't Look Up | pelicula
+portal-50F4C2CC35DF11EC812100E053440A03 | Doctor Foster Temp.1 | serie
+portal-EE90A3B70C7C11ECB12F001E6748F743 | Perigo Real e Imediato | pelicula
+portal-5C6F04E690EE11EB8A9AE03F497BB53A | Shin seiki evangerion Temp.1 | serie
+portal-E284D5DC7E4711EA9720002590E815C3 | Circle | pelicula
+portal-85AFAE782E3211ECB865E03F497BB53A | Quantico Temp.1 | serie
+portal-2E345B200BE24DCF804D05580EF1B298 | Best. Christmas. Ever! | pelicula
+portal-E462C988297811EC907100E053440A03 | Goodbye, Dear Wife Temp.1 | serie
+portal-38390E1F0B2411EC9BB8001E6748F743 | Diga Sim | pelicula
+portal-6303815CAE0011EAA378BCEE7B9D8BBC | Irmandade Temp.1 | serie
+portal-307CD4C8703211EA975E002590E815C3 | Histórias Assustadoras do Capitão Cueca Hackeando o Halloween | pelicula
+portal-F3BCC74AAE4D11EA8166BCEE7B9D8BBC | Toon Temp.2 | serie
+portal-7CE3E05848FE11EB950D001E6748F743 | True: Friendship Day | pelicula
+portal-5711F70311360217303EE26BCF6B6019 | He-Man e os Mestres do Universo Temp.2 | serie
+portal-0009118EDCE711ECB4AC001E6748F743 | Home Team | pelicula
+portal-BD53E452AACF11EAB79200E053440A03 | Laibeu Temp.1 | serie
+portal-BF2584D5116111ECA2D3001E6748F743 | Captain Underpants: Epic Choice-o-Rama | pelicula
+portal-93C661D93FD05A5474AA9DFDA479871C | Round 6 Temp.1 | serie
+
+#FILA: Prime Video
+portal-8CC0B8EB98AA4B5B8746748629319D63 | Hermosas y Letales | pelicula
+portal-F4D135D4975B4C0D8ECF281B379104E1 | Rana y sapo T2 | serie
+portal-E6EFEAFF854842068BFBB20EBDBB75F3 | Las Pistas de Navidad | pelicula
+portal-51B55BD3412842F887FD1CD61E77A635 | Pretzel y sus cachorros T2 | serie
+portal-9385E481BB974271A911D552AEC8C408 | Mutación diabólica | pelicula
+portal-93383E12D93E462E9382199998F7B22C | La cortesana | pelicula
+portal-A00ED6DD976949EF87EE0ADAB43E32F3 | El Milagro de la Ruta 34 | pelicula
+
+#FILA: Apple TV+
+portal-82D88A229339486D91D062DB8EB06453 | La Canción que me Salvó | pelicula
+portal-B703118B7D3D4365B202ADACCBDF3878 | NCIS: Origins T1 | serie
+portal-18F7B2D278A44921BFAED209F154308D | Nieve de verano | pelicula
+portal-215BA5B82118452DA7EB4A50C4590448 | Pánico 5 Bravo | pelicula
+portal-5310C726A6D24C379DF06667EF8180B7 | Tu madre, tu madre, tu madre | pelicula
+
+#FILA: Paramount +
+portal-30CCDC3D0E204BD9AD72B55212A221A0 | A propósito de Llewyn Davis | pelicula
+portal-6562E4D3BCE746709FBFBDD04132AAFA | Todo Eso T1 | serie
+portal-E85BD434F3BE43EC908451E672E1A378 | Clonando a Adam | pelicula
+portal-7E1DCA9D79994BCBBD051EC37B95F6D9 | Bob Esponja T15 | serie
+portal-FBC49698D3B94DF1B7E91CBDE3930FE5 | Sweet Dreams | pelicula
+portal-D9DD5670E7344FC8AE14A999AF6133DA | Bob Esponja T14 | serie
+portal-76EB0F5DBB49422AAEB01574890F5D74 | Pelotón Suicida | pelicula
+portal-B12B942EADFB48A9B02060D9468E8515 | Tracker T3 | serie
+portal-83F203D096D34B7C8095A21C2E7F0B67 | Testigo en Peligro | pelicula
+portal-0F3C31D4BB0B70A572683E869E951275 | Transformers: La chispa de la Tierra T1 | serie
+portal-C5A41ED9B0624ABEAAD7ED8D12A1467C | Escape a la Libertad | pelicula
+portal-31963A15392643EDB7C2CED724E716C1 | Watson T2 | serie
+portal-1656D2CAC0C94F9A99EB9B55D9FFF2A8 | Ojos Salvajes y Malvados | pelicula
+portal-6725717E88A04FFEAB352B6A766F6DA6 | Matlock T2 | serie
+portal-00070D9A16DC4AEFA7581D499B69C5B9 | Ruido de la muerte | pelicula
+portal-817E249D486F4AEA97F39CDC4866C837 | El primer matrimonio de Georgie y Mandy T2 | serie
+portal-345E5A62E7AE44C08CF7A1EB8CB23D4C | Los Intocables de Eliot Ness | pelicula
+portal-B57AE786BB634A8C76F2EA2633CDB3B2 | Beavis y Butt-Head T2 | serie
+portal-34221CDCD2F343B6A2111244E1159AFC | Lluvia Negra | pelicula
+portal-67004908771546FBA5B01FECEA0727FA | SkyMed T4 | serie
+
+#FILA: Hulu
+portal-B58FBD74F7A64CC089A447EFC82C6FB7 | Bad Genius | pelicula
+portal-5D1D5BDFE7754BCAB7687E267C7E3C57 | La ley y el orden: Unidad de Víctimas Especiales T28 | serie
+portal-C5D1B4D5401842C886835506A2568A02 | Hallelujah: Leonard Cohen, un viaje una canción | pelicula
+portal-BBEA09E1F05947F09833B947BB586B07 | Anatomía de Grey T23 | serie
+portal-66A5CA34D98F43C18B4858D69A493C9F | Riff Raff | pelicula
+portal-DDA250CADB204F91A58204E0DC7090E5 | Tracker T4 | serie
+portal-941CAE8604BF4E28A19D9B64579D521A | Jefa por accidente | pelicula
+portal-132121A4D72B4E3BA9707A4388190861 | Un Chef De Otro Nivel Con Gordon Ramsay T5 | serie
+portal-0512DA3C1E9C4744A654A18842532C84 | Venganza Final | pelicula
+portal-E987C1658DE14D81B7F6E02410AEE18F | Supervivencia Al Desnudo T14 | serie
+portal-CF8A0F6A3BC74559AB7D427828609A93 | Venganza divina | pelicula
+portal-D0B82D6B051A40D29B1EE62B4BFA7160 | Lecciones para ganar | pelicula
+portal-371AC6A8F581457E8408FFB77B664A10 | Navidad en el Rancho | pelicula
+
+#FILA: Películas TOP15 clasificadas
+portal-4251622E244544CFA1CF3AA2E98D24D9 | La Odisea | pelicula
+portal-41602E18302A4599AD9A63A120B01296 | El corazón de la bestia | pelicula
+portal-7189D21B106C4192AE63CEA41DEC8EAB | Madre siniestra | pelicula
+portal-15E33A560A784528801E1F948C8E52E5 | The Mongoose | pelicula
+portal-6950D4D3267A495FA2490CB37AB01759 | Spider-Man: Un nuevo día | pelicula
+portal-9BB6ECE52D1143DDB5FF15BC945A58DB | Apocalipsis Z: El Principio del Fin | pelicula
+portal-3CD62D5F15A744BFB8A2BF272D88D27A | Colisión | pelicula
+portal-920E8FB6028B44BFB93D922F17E9ABC6 | Resident Evil: Noche Cero | pelicula
+portal-746C1782546E4666819AC5C484930286 | Contra el huracán | pelicula
+portal-76B0E5E31E1A4917B6B9848FAC69ECBF | Avengers endgame: Encore | pelicula
+portal-C8A45106146B4E79B680F12735A2EC9A | Coyote vs. Acme | pelicula | 2026
+portal-E141095B3CA4434EA64F76064FA88EEF | Zona Cero | pelicula | 2026
+portal-BFBC05597DDD4E77B77915BC3F324365 | Verity: la sombra de un engaño | pelicula | 2026
+portal-0E59E1FDB47E4D8682F87A5FDE974C6A | La Noche Del Demonio: Están Entre Nosotros | pelicula | 2026
+portal-B884D3C3FD9E4C96A76710B22D0C3154 | La Guerra De Los Últimos | pelicula | 2026
+
+#FILA: Serie de Animación
+portal-CA7EC31412B2CD6B22023F6C498351C0 | El vacío T1 | serie
+portal-C879E75EB2279E04340D25D3B356B25B | Tokyo Ghoul T1 | serie
+portal-CB87BC39A4A61C59C87457E0DFDBBA98 | Marvel’s Spider-Man T2 | serie
+portal-0F3C31D4BB0B70A572683E869E951275 | Transformers: La chispa de la Tierra T1 | serie
+portal-975C6420031F5E41DDB9301EC7A3F3D1 | La Casa Buho T2 | serie
+portal-7FA40EE31C53DF48E2FA66FC41ACE9CA | Beastars T1 | serie
+portal-79AD1A0D6047DFA307BA30D5302DC439 | El show de Patricio Estrella T1 | serie
+portal-92CF73497FAE4F573951A16BD0A999DB | Forky pregunta T1 | serie
+portal-A5806A587AE94352861BDE057827C7B0 | Super Genios T1 | serie
+portal-C824534F6184BCDCF12AD413C481561C | Nanatsu no taizai - Español Latino T1 | serie
+
+#FILA: Dragon Ball Collection
+portal-BCFD46904C4E4AE49471D9DBEC2C71EF | Dragon Ball Super - Español | serie
+portal-F3BAA08A09E4466A9E3776801C9560BF | Dragon Ball Super-Español Latino | serie
+portal-4EE26F5F15D021EC2F344A801FFF89E3 | Super Dragon Ball Heroes T1 | serie
+portal-06A55EE0AEAA45D9A1FD221F8A9BFD94 | Dragon Ball Z T1 | serie
+portal-3DE4A7E7C4EB4EFBABF927DBF1F7EF58 | Dragon Ball | serie
+portal-4551C2A4F71D94D4CF233B3E8BD97A18 | Dragon Ball Kai Español T1 | serie
+portal-291FD12E2104288CCABC845EDEAFF836 | Dragon Ball Kai Español T2 | serie
+
+#FILA: Anime Clásico
+portal-3D60C4677591888CDED41A3241349AF2 | Attack on Titan - Español Latino T1 | serie
+portal-89B777DE06A229FF30A78859DFAE7DB7 | Fullmetal Alchemist: Brotherhood T1 | serie
+portal-E5C3E8B0E92AC000F80ABB6FB704F0B0 | Detective Conan: La hora del té de Cero T1 | serie
+portal-E6B3511AF404B291E7273338EC56475F | Seinto Seiya: Omega T1 | serie
+portal-22AD1E438C885A5FFE914EC81701D0CC | Kaguya-sama: Love Is War T3 | serie
+portal-C09383EBE537D19F56346FF55B2487ED | FullMetal Alchemist T1 | serie
+portal-24881C694169AC5155583967B088FD1B | Dejimon Teimâzu T3 | serie
+portal-F0CAAD48A0DD186D876329F2F09E9E50 | Yu-Gi-Oh! T2 | serie
+portal-747C9B5A6F4EE7719FD829B4B260BEBD | Shin Tennis no Ouji-sama: U-17 World Cup T1 | serie
+
+#FILA: Anime Asiático
+portal-AA1584A2E24B4324B42382B91746475B | Kikansha no Mahou wa Tokubetsu desu T1 | serie
+portal-21EC192E31F604E1FA2A00DF7C4D150A | One Piece T1 | serie
+portal-CBB5113ED65B32EFC9DD5ADAD789632B | Sword Art Online T4 | serie
+portal-C879E75EB2279E04340D25D3B356B25B | Tokyo Ghoul T1 | serie
+portal-D44668882199889544CBF961659E1782 | Higurashi: When They Cry - GOU T1 | serie
+portal-9A31A8EE680F11EC9A4500259097DE70 | We Never Learn Temp.1 | serie
+portal-7391AA8A68AB11ECB9F900259097DE70 | We Never Learn Temp.2 | serie
+portal-4BD14A1C31A844FFB18286219AA72658 | Watashi no Oshi wa Akuyaku Reijou T1 | serie
+portal-9CEBECF64B9611EC8EBC001E67221C7E | Poderes eróticos | pelicula
+portal-B5DBB69CA6B647BA86DE4466BDF79577 | Nande Koko ni Sensei ga!? T1 | serie
+
+#FILA: 2026
+portal-0940AE362047421591671A8BC33342A4 | Jimpa | pelicula
+portal-4EDDB74BB2714419887F62B903B01D90 | Haz Que Regrese | pelicula
+portal-715EA59B66634786B9F3084F3CA718A4 | 12 12 12 T1 | serie
+portal-EA3ADFC8539641A4804A7978E1D04791 | Chii Fuyo T1 | serie
+portal-96F93609E8994684B54CB615610C5194 | El último mono | pelicula
+portal-73D6A0E24E9B4296B7C3B585137913AC | The Unholy Trinity | pelicula
+portal-24F2F5CE936C4A95B592BB825F354245 | La Edad Dorada T4 | serie
+portal-9DCF4CEF30F04989ACE595916B5EE6B9 | Cuatro Hombres y un Destino | pelicula
+portal-3DCD984FDEC4472FB7F4DE5EDDB91243 | The Running Man | pelicula
+portal-D08C41907E45413EAB0CE3264A2D77DC | Una Gran Familia T17 | serie
+portal-262A8F1AB6594A50B145BF82913F45E0 | Jim Queen | pelicula
+portal-D72D81EA837041A0B8A2B83EB744CB51 | Puñales por la espalda: De entre los muertos | pelicula
+portal-EB0D3D89E1464F22A71973D913947FBF | A la deriva T1 | serie
+portal-DBE3266982924A54A3FE308ABAECD788 | Transacción peligrosa 3 | pelicula
+portal-5DF2E7CAEB8542969A73FFE4E1CBDCE7 | Los ilusionistas 3 | pelicula
+portal-FABBEADC1F9045B3BEB646C365DEE100 | Percy Jackson y los dioses del Olimpo T3 | serie
+portal-C60ED149849D4B47BCF1E15205FF0CAD | Permafrost | pelicula
+portal-D59DDF2FE89143CC98B691385CD3429A | Sisu: Camino a la vengaza | pelicula
+portal-BBD630D87EAF4453979CD36387523647 | La Elite: Los Rangers del Ejercito T1 | serie
+portal-8A82C837C90E4A4EBD66BE1634FD6377 | Virtuosas | pelicula
+
+#FILA: Free.Kids
+portal-4D97CD3D17CD4F3FB504F3ADE0FD872B | Gallina Pintadita T1 | serie
+portal-9454065EBFC547898A81EA68212AE613 | Talking Tom Heroes: Los superpoderosos T1 | serie
+portal-04107A1801974804BCC762ACB1DA7D16 | Lego Friends: El Siguiente Capítulo - Nuevos Comienzos T3 | serie
+portal-C7949A69C39B494E9791E591968A5445 | Los mellizos Tuttle T1 | serie
+portal-602D4D43FA4D40A49F430778C0D020DD | Pocoyo T4 | serie
+portal-F00B0C78170C4232B62A0AEB0B93BF4B | Las aventuras de Pilar T1 | serie
+portal-BF0CBBD2B10C469C9EA5D050368D6CAE | BeddyByes T1 | serie
+portal-46A298382F8C45A8BB87F86FDC8C9D20 | The Loud House T10 | serie
+portal-5EE351C869094275B7AC00A54BBF68F4 | Ben 10 T5 | serie | 2021
+portal-9A5997FA0430426299927BC3F1C563FD | PAW Patrol T13 | serie | 2026
+portal-A4052A9E657D4D80AB9DED867637F457 | Peppa Pig T11 | serie | 2025
+portal-9A0B9F3512234048B9A6EBDAA717194A | Bob Esponja T16 | serie | 2026
+portal-AC09E64CE3BEC0C2B98134A10870DB35 | Kamp Koral: SpongeBob's Under Years T1 | serie | 2021
+portal-2244419E92A749F1A535AEEC183C6D75 | Dora T4 | serie | 2025
+portal-3F9EFF7F37DEC88099E9D7579C82C08A | Bluey Temp.3 | serie | 2021
+portal-9091FFEE63A34C5DAB6F2EF0BD9EE5A7 | Mickey Mouse Clubhouse 2.0 T1 | serie | 2025
+portal-72CD7A76B3B04D9183CAAB38E79B100B | Juguetes Guardianes | pelicula | 2017
+
+#FILA: Biografía
+portal-F15839208F264632BB1321689F1926F5 | Prisioneros Del Honor | pelicula
+portal-F0AEC1575E3C4B21946BBCCA6F4DA3D1 | Gènesi T1 | serie
+portal-4BE5B0EA0E86491B8B60CCBB24EE9D25 | Tyson Fury | pelicula
+portal-8378E8E71C944654B156B59D4DE76C04 | Los altruistas T1 | serie
+portal-0BB8A84E4C6644BD91337777F8913BCD | El precio de la red | pelicula
+portal-72CCA3D1E6C946CB8F70F118E4AB2637 | Gordon T1 | serie
+portal-F6AA175D2FA744F6B26153D2523576B9 | Rob Lowe: The Outsider | pelicula
+portal-774E4CFB17994A87B4740E1A648484F2 | Muhammad Ali_ El más grande T1 | serie
+portal-625AD395FF9E4B32BD7A3E74AD7B81D0 | La última semana de Jesús | pelicula
+portal-D3827B7C80334AAA939E72EBC80722BC | Timbiriche T1 | serie
+portal-D26C4CB3C32C4EBE9A1DFDA9559AF51B | De Gaulle: Francia Libre - Parte 1 | pelicula
+portal-A9A8A8C3B62843218DD1B2DA86982FF3 | Coppola, El Representante T2 | serie
+portal-7F7BDFAC26924D2C9D3CD980449E0965 | Tyson T1 | serie
+portal-67F61E407C2A4DA58602EDB044EB2A19 | Unsolved T1 | serie
+
+#PELICULAS
+nombre:Obsession | Obsession | pelicula | 2026 | https://image.tmdb.org/t/p/w500/p1QFjQ8wwlXXlxwaWlehJ37uXVj.jpg
+nombre:Spider-Man: Brand New Day | Spider-Man: Brand New Day | pelicula | 2026 | https://image.tmdb.org/t/p/w500/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg
+nombre:Super Mario Galaxy la película | Super Mario Galaxy la película | pelicula | 2026 | https://image.tmdb.org/t/p/w500/79EVB4qhyfrdlMgT8GIRAikdzsQ.jpg
+nombre:Proyecto Salvación | Proyecto Salvación | pelicula | 2026 | https://image.tmdb.org/t/p/w500/7lwOTxajURKEWO6gI370NTrVdBO.jpg
+nombre:Spider-Man: No Way Home | Spider-Man: No Way Home | pelicula | 2021 | https://image.tmdb.org/t/p/w500/wngeV2SQk9UllOqZLaBbq16wpy5.jpg
+portal-4251622E244544CFA1CF3AA2E98D24D9 | La Odisea | pelicula
+portal-89B1BF09F89C2471E7CE424415C600BD | Avengers: Endgame | pelicula | 2019
+portal-7189D21B106C4192AE63CEA41DEC8EAB | Madre siniestra | pelicula
+portal-41602E18302A4599AD9A63A120B01296 | El corazón de la bestia | pelicula
+portal-920E8FB6028B44BFB93D922F17E9ABC6 | Resident Evil: Noche Cero | pelicula
+portal-C8A45106146B4E79B680F12735A2EC9A | Coyote vs. Acme | pelicula | 2026
+portal-E141095B3CA4434EA64F76064FA88EEF | Zona Cero | pelicula | 2026
+portal-BFBC05597DDD4E77B77915BC3F324365 | Verity: la sombra de un engaño | pelicula | 2026
+portal-6950D4D3267A495FA2490CB37AB01759 | Spider-Man: Un nuevo día | pelicula
+portal-0E59E1FDB47E4D8682F87A5FDE974C6A | La Noche Del Demonio: Están Entre Nosotros | pelicula | 2026
+portal-B884D3C3FD9E4C96A76710B22D0C3154 | La Guerra De Los Últimos | pelicula | 2026
+portal-A839BAADC5954663B02A2B449D76B60E | Demon Slayer: Kimetsu no Yaiba - Castillo infinito | pelicula
+portal-002E227E3AC04D099F68B599D0788809 | PAW Patrol: La dino película | pelicula | 2026
+portal-BA1E2C8A63DF4DD58DB1989DB2BDC0F9 | El final de la Calle Oak | pelicula | 2026
+portal-0A3DAA38EF7E4065BAE5C33D16CC0E22 | Moana | pelicula | 2026
+portal-8044B5991072408182262B280A658754 | The Runner | pelicula | 2026
+portal-78A7553D11A0DBEE3A09371A69FF982D | Toy Story | pelicula
+portal-F940596AB2B441A188C5750590BCAAD1 | Minions & Monstruos | pelicula | 2026
+portal-76B0E5E31E1A4917B6B9848FAC69ECBF | Avengers endgame: Encore | pelicula
+portal-8F11977367E04B0DBFD9EE924BF2F0C1 | Avengers: Infinity War | pelicula | 2018
+portal-7226D70AB25E11EBAB11002590A77DC0 | Vingadores: Ultimato | pelicula
+portal-43BF984079A311ECBAA100259097DE70 | Tangled Ever After | pelicula
+portal-8C3B0D3EB2D911EB93BD002590A77DC0 | Quarteto Fantástico e o Surfista Prateado | pelicula
+portal-395EE806BDCE11EBA014002590A77DC0 | Nem que a Vaca Tussa | pelicula
+portal-AEC763DCB8E411EB9475002590A77DC0 | 22 Contra a Terra | pelicula
+portal-CCB6408EB90C11EB9475002590A77DC0 | Halloweentown 2: A Vingança de Kalabar | pelicula
+portal-39FFFB28B80C11EB9E93002590A77DC0 | O Galinho Chicken Little | pelicula
+portal-CCC2C7A6BF7D11EBA014002590A77DC0 | O Aprendiz de Feiticeiro | pelicula
+portal-9882BE4E74FC11EC95B2002590A77DC0 | Encanto | pelicula
+portal-85B5B1C278FD11ECAD8C00259097DE70 | Becoming Cousteau | pelicula
+portal-396B39DB40650EC8095BE66A942B7F74 | Green Lantern: Emerald Knights | pelicula
+portal-2DE5927FBB22443D8BCD62E641F7B234 | Tom and Jerry Meet Sherlock Holmes | pelicula
+portal-6F55A14688BC8F3CA26B83F82BF6A6E9 | Steven Universe: La película | pelicula
+portal-A6CBB069685E48B8A74DC429852DB9B5 | Renegades | pelicula
+portal-146902E5E30E466B8A6C52071BF13059 | Las aventuras del Capitán Calzoncillos: la película | pelicula
+portal-5587A0039CA95A866D8FD7894411657B | Gloria Bell | pelicula
+portal-B2F3374AE814A2F4D4D966E85A3A7BE3 | Firewall | pelicula
+portal-A30BDB7142C500A54A23997B104622FA | Avatar 2: El camino del agua | pelicula
+portal-474CF4B051EA4789ED6895A12DAD6F1E | Avatar | pelicula
+portal-9A6CC7D2006B9135A92C3DF142A1DE9A | Bingo: O Rei das Manhãs | pelicula
+portal-808999540BA911ECAD3F001E6748F743 | Cowboy Bebop: O Filme | pelicula
+portal-D85AF52564B811ECB456001E6748F743 | Don't Look Up | pelicula
+portal-EE90A3B70C7C11ECB12F001E6748F743 | Perigo Real e Imediato | pelicula
+portal-E284D5DC7E4711EA9720002590E815C3 | Circle | pelicula
+portal-2E345B200BE24DCF804D05580EF1B298 | Best. Christmas. Ever! | pelicula
+portal-38390E1F0B2411EC9BB8001E6748F743 | Diga Sim | pelicula
+portal-307CD4C8703211EA975E002590E815C3 | Histórias Assustadoras do Capitão Cueca Hackeando o Halloween | pelicula
+portal-7CE3E05848FE11EB950D001E6748F743 | True: Friendship Day | pelicula
+portal-0009118EDCE711ECB4AC001E6748F743 | Home Team | pelicula
+portal-BF2584D5116111ECA2D3001E6748F743 | Captain Underpants: Epic Choice-o-Rama | pelicula
+portal-8CC0B8EB98AA4B5B8746748629319D63 | Hermosas y Letales | pelicula
+portal-E6EFEAFF854842068BFBB20EBDBB75F3 | Las Pistas de Navidad | pelicula
+portal-9385E481BB974271A911D552AEC8C408 | Mutación diabólica | pelicula
+portal-93383E12D93E462E9382199998F7B22C | La cortesana | pelicula
+portal-A00ED6DD976949EF87EE0ADAB43E32F3 | El Milagro de la Ruta 34 | pelicula
+portal-82D88A229339486D91D062DB8EB06453 | La Canción que me Salvó | pelicula
+portal-18F7B2D278A44921BFAED209F154308D | Nieve de verano | pelicula
+portal-215BA5B82118452DA7EB4A50C4590448 | Pánico 5 Bravo | pelicula
+portal-5310C726A6D24C379DF06667EF8180B7 | Tu madre, tu madre, tu madre | pelicula
+portal-30CCDC3D0E204BD9AD72B55212A221A0 | A propósito de Llewyn Davis | pelicula
+portal-E85BD434F3BE43EC908451E672E1A378 | Clonando a Adam | pelicula
+portal-FBC49698D3B94DF1B7E91CBDE3930FE5 | Sweet Dreams | pelicula
+portal-76EB0F5DBB49422AAEB01574890F5D74 | Pelotón Suicida | pelicula
+portal-83F203D096D34B7C8095A21C2E7F0B67 | Testigo en Peligro | pelicula
+portal-C5A41ED9B0624ABEAAD7ED8D12A1467C | Escape a la Libertad | pelicula
+portal-1656D2CAC0C94F9A99EB9B55D9FFF2A8 | Ojos Salvajes y Malvados | pelicula
+portal-00070D9A16DC4AEFA7581D499B69C5B9 | Ruido de la muerte | pelicula
+portal-345E5A62E7AE44C08CF7A1EB8CB23D4C | Los Intocables de Eliot Ness | pelicula
+portal-34221CDCD2F343B6A2111244E1159AFC | Lluvia Negra | pelicula
+portal-B58FBD74F7A64CC089A447EFC82C6FB7 | Bad Genius | pelicula
+portal-C5D1B4D5401842C886835506A2568A02 | Hallelujah: Leonard Cohen, un viaje una canción | pelicula
+portal-66A5CA34D98F43C18B4858D69A493C9F | Riff Raff | pelicula
+portal-941CAE8604BF4E28A19D9B64579D521A | Jefa por accidente | pelicula
+portal-0512DA3C1E9C4744A654A18842532C84 | Venganza Final | pelicula
+portal-CF8A0F6A3BC74559AB7D427828609A93 | Venganza divina | pelicula
+portal-D0B82D6B051A40D29B1EE62B4BFA7160 | Lecciones para ganar | pelicula
+portal-371AC6A8F581457E8408FFB77B664A10 | Navidad en el Rancho | pelicula
+portal-15E33A560A784528801E1F948C8E52E5 | The Mongoose | pelicula
+portal-9BB6ECE52D1143DDB5FF15BC945A58DB | Apocalipsis Z: El Principio del Fin | pelicula
+portal-3CD62D5F15A744BFB8A2BF272D88D27A | Colisión | pelicula
+portal-746C1782546E4666819AC5C484930286 | Contra el huracán | pelicula
+portal-9CEBECF64B9611EC8EBC001E67221C7E | Poderes eróticos | pelicula
+portal-0940AE362047421591671A8BC33342A4 | Jimpa | pelicula
+portal-4EDDB74BB2714419887F62B903B01D90 | Haz Que Regrese | pelicula
+portal-96F93609E8994684B54CB615610C5194 | El último mono | pelicula
+portal-73D6A0E24E9B4296B7C3B585137913AC | The Unholy Trinity | pelicula
+portal-9DCF4CEF30F04989ACE595916B5EE6B9 | Cuatro Hombres y un Destino | pelicula
+portal-3DCD984FDEC4472FB7F4DE5EDDB91243 | The Running Man | pelicula
+portal-262A8F1AB6594A50B145BF82913F45E0 | Jim Queen | pelicula
+portal-D72D81EA837041A0B8A2B83EB744CB51 | Puñales por la espalda: De entre los muertos | pelicula
+portal-DBE3266982924A54A3FE308ABAECD788 | Transacción peligrosa 3 | pelicula
+portal-5DF2E7CAEB8542969A73FFE4E1CBDCE7 | Los ilusionistas 3 | pelicula
+portal-C60ED149849D4B47BCF1E15205FF0CAD | Permafrost | pelicula
+portal-D59DDF2FE89143CC98B691385CD3429A | Sisu: Camino a la vengaza | pelicula
+portal-8A82C837C90E4A4EBD66BE1634FD6377 | Virtuosas | pelicula
+portal-72CD7A76B3B04D9183CAAB38E79B100B | Juguetes Guardianes | pelicula | 2017
+portal-F15839208F264632BB1321689F1926F5 | Prisioneros Del Honor | pelicula
+portal-4BE5B0EA0E86491B8B60CCBB24EE9D25 | Tyson Fury | pelicula
+portal-0BB8A84E4C6644BD91337777F8913BCD | El precio de la red | pelicula
+portal-F6AA175D2FA744F6B26153D2523576B9 | Rob Lowe: The Outsider | pelicula
+portal-625AD395FF9E4B32BD7A3E74AD7B81D0 | La última semana de Jesús | pelicula
+portal-D26C4CB3C32C4EBE9A1DFDA9559AF51B | De Gaulle: Francia Libre - Parte 1 | pelicula
+
+#SERIES
+nombre:The Boys | The Boys | serie | 2019 | https://image.tmdb.org/t/p/w500/5kgY14oisiHcJ4zq0Xgq1e97PHm.jpg
+nombre:It: bienvenidos a Derry | It: bienvenidos a Derry | serie | 2025 | https://image.tmdb.org/t/p/w500/2titW404dPYOzK5NElQoAJ2ivK5.jpg
+nombre:Stranger Things | Stranger Things | serie | 2016 | https://image.tmdb.org/t/p/w500/AsPD90QEQsIAtSxfSjV3fN7XFpt.jpg
+nombre:From | From | serie | 2022 | https://image.tmdb.org/t/p/w500/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg
+portal-7CE83F59C51B4F2E80EC9ECBE49EADC0 | Juego de tronos T5 | serie
+portal-69380DA8E5E411EB9633E4115BAEF989 | Star vs. the Forces of Evil Temp.1 | serie
+portal-12E524B2D4FB11EBB147002590A77DC0 | Star vs. the Forces of Evil Temp.2 | serie
+portal-B1F82D2ED4D311EBB147002590A77DC0 | Star vs. the Forces of Evil Temp.3 | serie
+portal-7FB80002C1C611EB8D21E4115BAEF989 | X-Men Temp.1 | serie
+portal-89087E2E59BA11EDAB52002590A77DC0 | The Walking Dead Temp.1 | serie
+portal-5D04BC5A5A2511EDA8FE002590A77DC0 | The Walking Dead Temp.6 | serie
+portal-7A144A6059F611EDA8FE002590A77DC0 | The Walking Dead Temp.4 | serie
+portal-53C7EAD45AB811EDA8FE002590A77DC0 | The Walking Dead Temp.11 | serie
+portal-21EC192E31F604E1FA2A00DF7C4D150A | One Piece T1 | serie
+portal-E5F02E3E881CA683BBAD7ACE367A0D69 | The Office T8 | serie
+portal-93D1E03078C71895C485081ED0AD1424 | Euphoria T1 | serie
+portal-EF92A4DC8B59421F88CB1F6D4BAF7DC2 | El padrino de Harlem T4 | serie
+portal-E9CBB394F00FAF573B99CA34614798FC | The Office T9 | serie
+portal-23552C6EC7EE8ACF39D6E928704342A5 | The Office T7 | serie
+portal-D763D3C593C7200F1AF724116868ADF5 | The Office T6 | serie
+portal-277278AE3A9FFD11BB95B579E20E917D | The Office T5 | serie
+portal-6C11989BFF344158A69B88246C9C5390 | Lego Ninjago: El Ascenso de los Dragones T3 | serie
+portal-2CE9BFFEDB3211EB90FCE03F497BB53A | Lutando Contra Fantasmas Temp.1 | serie
+portal-50F4C2CC35DF11EC812100E053440A03 | Doctor Foster Temp.1 | serie
+portal-5C6F04E690EE11EB8A9AE03F497BB53A | Shin seiki evangerion Temp.1 | serie
+portal-85AFAE782E3211ECB865E03F497BB53A | Quantico Temp.1 | serie
+portal-E462C988297811EC907100E053440A03 | Goodbye, Dear Wife Temp.1 | serie
+portal-6303815CAE0011EAA378BCEE7B9D8BBC | Irmandade Temp.1 | serie
+portal-F3BCC74AAE4D11EA8166BCEE7B9D8BBC | Toon Temp.2 | serie
+portal-5711F70311360217303EE26BCF6B6019 | He-Man e os Mestres do Universo Temp.2 | serie
+portal-BD53E452AACF11EAB79200E053440A03 | Laibeu Temp.1 | serie
+portal-93C661D93FD05A5474AA9DFDA479871C | Round 6 Temp.1 | serie
+portal-F4D135D4975B4C0D8ECF281B379104E1 | Rana y sapo T2 | serie
+portal-51B55BD3412842F887FD1CD61E77A635 | Pretzel y sus cachorros T2 | serie
+portal-B703118B7D3D4365B202ADACCBDF3878 | NCIS: Origins T1 | serie
+portal-6562E4D3BCE746709FBFBDD04132AAFA | Todo Eso T1 | serie
+portal-7E1DCA9D79994BCBBD051EC37B95F6D9 | Bob Esponja T15 | serie
+portal-D9DD5670E7344FC8AE14A999AF6133DA | Bob Esponja T14 | serie
+portal-B12B942EADFB48A9B02060D9468E8515 | Tracker T3 | serie
+portal-0F3C31D4BB0B70A572683E869E951275 | Transformers: La chispa de la Tierra T1 | serie
+portal-31963A15392643EDB7C2CED724E716C1 | Watson T2 | serie
+portal-6725717E88A04FFEAB352B6A766F6DA6 | Matlock T2 | serie
+portal-817E249D486F4AEA97F39CDC4866C837 | El primer matrimonio de Georgie y Mandy T2 | serie
+portal-B57AE786BB634A8C76F2EA2633CDB3B2 | Beavis y Butt-Head T2 | serie
+portal-67004908771546FBA5B01FECEA0727FA | SkyMed T4 | serie
+portal-5D1D5BDFE7754BCAB7687E267C7E3C57 | La ley y el orden: Unidad de Víctimas Especiales T28 | serie
+portal-BBEA09E1F05947F09833B947BB586B07 | Anatomía de Grey T23 | serie
+portal-DDA250CADB204F91A58204E0DC7090E5 | Tracker T4 | serie
+portal-132121A4D72B4E3BA9707A4388190861 | Un Chef De Otro Nivel Con Gordon Ramsay T5 | serie
+portal-E987C1658DE14D81B7F6E02410AEE18F | Supervivencia Al Desnudo T14 | serie
+portal-CA7EC31412B2CD6B22023F6C498351C0 | El vacío T1 | serie
+portal-C879E75EB2279E04340D25D3B356B25B | Tokyo Ghoul T1 | serie
+portal-CB87BC39A4A61C59C87457E0DFDBBA98 | Marvel’s Spider-Man T2 | serie
+portal-975C6420031F5E41DDB9301EC7A3F3D1 | La Casa Buho T2 | serie
+portal-7FA40EE31C53DF48E2FA66FC41ACE9CA | Beastars T1 | serie
+portal-79AD1A0D6047DFA307BA30D5302DC439 | El show de Patricio Estrella T1 | serie
+portal-92CF73497FAE4F573951A16BD0A999DB | Forky pregunta T1 | serie
+portal-A5806A587AE94352861BDE057827C7B0 | Super Genios T1 | serie
+portal-C824534F6184BCDCF12AD413C481561C | Nanatsu no taizai - Español Latino T1 | serie
+portal-BCFD46904C4E4AE49471D9DBEC2C71EF | Dragon Ball Super - Español | serie
+portal-F3BAA08A09E4466A9E3776801C9560BF | Dragon Ball Super-Español Latino | serie
+portal-4EE26F5F15D021EC2F344A801FFF89E3 | Super Dragon Ball Heroes T1 | serie
+portal-06A55EE0AEAA45D9A1FD221F8A9BFD94 | Dragon Ball Z T1 | serie
+portal-3DE4A7E7C4EB4EFBABF927DBF1F7EF58 | Dragon Ball | serie
+portal-4551C2A4F71D94D4CF233B3E8BD97A18 | Dragon Ball Kai Español T1 | serie
+portal-291FD12E2104288CCABC845EDEAFF836 | Dragon Ball Kai Español T2 | serie
+portal-3D60C4677591888CDED41A3241349AF2 | Attack on Titan - Español Latino T1 | serie
+portal-89B777DE06A229FF30A78859DFAE7DB7 | Fullmetal Alchemist: Brotherhood T1 | serie
+portal-E5C3E8B0E92AC000F80ABB6FB704F0B0 | Detective Conan: La hora del té de Cero T1 | serie
+portal-E6B3511AF404B291E7273338EC56475F | Seinto Seiya: Omega T1 | serie
+portal-22AD1E438C885A5FFE914EC81701D0CC | Kaguya-sama: Love Is War T3 | serie
+portal-C09383EBE537D19F56346FF55B2487ED | FullMetal Alchemist T1 | serie
+portal-24881C694169AC5155583967B088FD1B | Dejimon Teimâzu T3 | serie
+portal-F0CAAD48A0DD186D876329F2F09E9E50 | Yu-Gi-Oh! T2 | serie
+portal-747C9B5A6F4EE7719FD829B4B260BEBD | Shin Tennis no Ouji-sama: U-17 World Cup T1 | serie
+portal-AA1584A2E24B4324B42382B91746475B | Kikansha no Mahou wa Tokubetsu desu T1 | serie
+portal-CBB5113ED65B32EFC9DD5ADAD789632B | Sword Art Online T4 | serie
+portal-D44668882199889544CBF961659E1782 | Higurashi: When They Cry - GOU T1 | serie
+portal-9A31A8EE680F11EC9A4500259097DE70 | We Never Learn Temp.1 | serie
+portal-7391AA8A68AB11ECB9F900259097DE70 | We Never Learn Temp.2 | serie
+portal-4BD14A1C31A844FFB18286219AA72658 | Watashi no Oshi wa Akuyaku Reijou T1 | serie
+portal-B5DBB69CA6B647BA86DE4466BDF79577 | Nande Koko ni Sensei ga!? T1 | serie
+portal-715EA59B66634786B9F3084F3CA718A4 | 12 12 12 T1 | serie
+portal-EA3ADFC8539641A4804A7978E1D04791 | Chii Fuyo T1 | serie
+portal-24F2F5CE936C4A95B592BB825F354245 | La Edad Dorada T4 | serie
+portal-D08C41907E45413EAB0CE3264A2D77DC | Una Gran Familia T17 | serie
+portal-EB0D3D89E1464F22A71973D913947FBF | A la deriva T1 | serie
+portal-FABBEADC1F9045B3BEB646C365DEE100 | Percy Jackson y los dioses del Olimpo T3 | serie
+portal-BBD630D87EAF4453979CD36387523647 | La Elite: Los Rangers del Ejercito T1 | serie
+portal-4D97CD3D17CD4F3FB504F3ADE0FD872B | Gallina Pintadita T1 | serie
+portal-9454065EBFC547898A81EA68212AE613 | Talking Tom Heroes: Los superpoderosos T1 | serie
+portal-04107A1801974804BCC762ACB1DA7D16 | Lego Friends: El Siguiente Capítulo - Nuevos Comienzos T3 | serie
+portal-C7949A69C39B494E9791E591968A5445 | Los mellizos Tuttle T1 | serie
+portal-602D4D43FA4D40A49F430778C0D020DD | Pocoyo T4 | serie
+portal-F00B0C78170C4232B62A0AEB0B93BF4B | Las aventuras de Pilar T1 | serie
+portal-BF0CBBD2B10C469C9EA5D050368D6CAE | BeddyByes T1 | serie
+portal-46A298382F8C45A8BB87F86FDC8C9D20 | The Loud House T10 | serie
+portal-5EE351C869094275B7AC00A54BBF68F4 | Ben 10 T5 | serie | 2021
+portal-9A5997FA0430426299927BC3F1C563FD | PAW Patrol T13 | serie | 2026
+portal-A4052A9E657D4D80AB9DED867637F457 | Peppa Pig T11 | serie | 2025
+portal-9A0B9F3512234048B9A6EBDAA717194A | Bob Esponja T16 | serie | 2026
+portal-AC09E64CE3BEC0C2B98134A10870DB35 | Kamp Koral: SpongeBob's Under Years T1 | serie | 2021
+portal-2244419E92A749F1A535AEEC183C6D75 | Dora T4 | serie | 2025
+portal-3F9EFF7F37DEC88099E9D7579C82C08A | Bluey Temp.3 | serie | 2021
+portal-9091FFEE63A34C5DAB6F2EF0BD9EE5A7 | Mickey Mouse Clubhouse 2.0 T1 | serie | 2025
+portal-F0AEC1575E3C4B21946BBCCA6F4DA3D1 | Gènesi T1 | serie
+portal-8378E8E71C944654B156B59D4DE76C04 | Los altruistas T1 | serie
+portal-72CCA3D1E6C946CB8F70F118E4AB2637 | Gordon T1 | serie
+portal-774E4CFB17994A87B4740E1A648484F2 | Muhammad Ali_ El más grande T1 | serie
+portal-D3827B7C80334AAA939E72EBC80722BC | Timbiriche T1 | serie
+portal-A9A8A8C3B62843218DD1B2DA86982FF3 | Coppola, El Representante T2 | serie
+portal-7F7BDFAC26924D2C9D3CD980449E0965 | Tyson T1 | serie
+portal-67F61E407C2A4DA58602EDB044EB2A19 | Unsolved T1 | serie
+
+#4K
+okru:https://ok.ru/video/16404793199342 | portal-76B0E5E31E1A4917B6B9848FAC69ECBF | 4K | Avengers endgame: Encore | 2019
+okru:https://ok.ru/video/16413742861038 | portal-8F11977367E04B0DBFD9EE924BF2F0C1 | 4K | Avengers: Infinity War | 2018
+okru:https://ok.ru/video/15883368860398 | portal-6950D4D3267A495FA2490CB37AB01759 | 2K | Spider-Man: Un nuevo día | 2026
+okru:https://ok.ru/video/17433428036158 | portal-4251622E244544CFA1CF3AA2E98D24D9 | 4K | La Odisea | 2026

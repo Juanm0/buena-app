@@ -19,7 +19,7 @@ from pathlib import Path
 from urllib.parse import parse_qs, urlparse
 
 BASE = Path(__file__).resolve().parent
-EDITABLE = {"argentina.txt", "catalogo.json"}
+EDITABLE = {"argentina.txt", "catalogo.txt"}
 STATIC = {"index.html", "portal-magis.json", "inicio-app.json", "LEEME-catalogo.txt"}
 HOST = "127.0.0.1"
 PORTS = [8765, 8766, 8767, 8768]

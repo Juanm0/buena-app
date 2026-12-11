@@ -68,11 +68,11 @@ textarea.out{width:100%;min-height:120px;font-family:ui-monospace,monospace;font
   <div>
     <p class="eyebrow">XUPER TV · EDITOR LOCAL</p>
     <h1>Editor de listas y catálogo</h1>
-    <p class="intro">Editás <code>argentina.txt</code> y <code>catalogo.json</code> (todo junto: Inicio, Películas, Series y 4K) en esta PC. Al subirlos a tu repo, la app los toma sola: no hay contraseña porque el editor solo vive en <code>127.0.0.1</code>.</p>
+    <p class="intro">Editás <code>argentina.txt</code> y <code>catalogo.txt</code> (todo junto: Inicio, Películas, Series y 4K) en esta PC. Al subirlos a tu repo, la app los toma sola: no hay contraseña porque el editor solo vive en <code>127.0.0.1</code>.</p>
   </div>
   <div>
     <a href="https://raw.githubusercontent.com/Juanm0/buena-app/refs/heads/master/argentina.txt" target="_blank" rel="noopener">argentina.txt ↗</a><br>
-    <a href="https://raw.githubusercontent.com/Juanm0/buena-app/refs/heads/master/catalogo.json" target="_blank" rel="noopener">catalogo.json (incluye 4K) ↗</a>
+    <a href="https://raw.githubusercontent.com/Juanm0/buena-app/refs/heads/master/catalogo.txt" target="_blank" rel="noopener">catalogo.txt (incluye 4K) ↗</a>
   </div>
 </header>
 
@@ -100,13 +100,13 @@ textarea.out{width:100%;min-height:120px;font-family:ui-monospace,monospace;font
   <div class="toolbar">
     <div class="toolbar-left"><span class="pill" id="catCount">Leyendo…</span><span class="pill" id="catDirty">Sin cambios</span></div>
     <div class="toolbar-right">
-      <button class="button file-reload" data-file="catalogo.json" type="button">Recargar</button>
-      <button class="button primary file-save" data-file="catalogo.json" type="button">Guardar cambios</button>
+      <button class="button file-reload" data-file="catalogo.txt" type="button">Recargar</button>
+      <button class="button primary file-save" data-file="catalogo.txt" type="button">Guardar cambios</button>
     </div>
   </div>
-  <textarea id="text-catalogo.json" class="editor" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Contenido de catalogo.json"></textarea>
-  <p class="status" id="status-catalogo.json" role="status"></p>
-  <p class="hint"><code>inicio</code>: filas del Inicio en orden (ese catálogo completo reemplaza al de la app cuando está publicado). <code>peliculas</code> y <code>series</code>: destacados que van primeros en esas pestañas. <code>"4k"</code>: entradas OK.ru linkeadas a Magis (badge y calidad 1080p/4K/2K solo en esa película exacta). Cada ítem se linkea con <code>"magis": "portal-..."</code>. Ver <a href="LEEME-catalogo.txt" target="_blank" rel="noopener">LEEME-catalogo.txt</a>.</p>
+  <textarea id="text-catalogo.txt" class="editor" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Contenido de catalogo.txt"></textarea>
+  <p class="status" id="status-catalogo.txt" role="status"></p>
+  <p class="hint"><code>#FILA: Nombre</code> abre una fila del Inicio en ese orden (el catálogo completo reemplaza al de la app cuando está publicado); <code>#PELICULAS</code> y <code>#SERIES</code> son destacados de esas pestañas; <code>#4K</code> son los links OK.ru (badge y calidad solo en esa película exacta de Magis). Cada ítem: <code>portal-... | Título | pelicula/serie | año</code>. Ver <a href="LEEME-catalogo.txt" target="_blank" rel="noopener">LEEME-catalogo.txt</a>.</p>
 </section>
 
 <!-- PORTAL MAGIS -->
@@ -196,7 +196,7 @@ textarea.out{width:100%;min-height:120px;font-family:ui-monospace,monospace;font
 
     <h2 style="margin-top:22px">Salida para tus JSON</h2>
     <textarea id="portalOut" class="out" spellcheck="false" placeholder="Acá van saliendo las líneas copiadas…"></textarea>
-    <p class="hint">Las líneas de catálogo van en <code>inicio</code>, <code>peliculas</code> o <code>series</code> de <code>catalogo.json</code>; las 4K van en la sección <code>"4k"</code> del mismo archivo. Todo en un solo lugar.</p>
+    <p class="hint">Las líneas de catálogo van adentro de la fila que quieras en <code>catalogo.txt</code> (o en <code>#PELICULAS</code>/<code>#SERIES</code>); las 4K van en la sección <code>#4K</code> del mismo archivo. Todo en un solo lugar, en el orden que escribas.</p>
     <div class="row" style="margin-top:10px">
       <button class="button" id="copyOut" type="button">Copiar todo</button>
       <button class="button" id="clearOut" type="button">Limpiar</button>
@@ -212,9 +212,9 @@ textarea.out{width:100%;min-height:120px;font-family:ui-monospace,monospace;font
 </main>
 
 <script>
-const FILES = ["argentina.txt", "catalogo.json"];
+const FILES = ["argentina.txt", "catalogo.txt"];
 const originals = {};
-const dirtyPills = {"argentina.txt":"argDirty","catalogo.json":"catDirty"};
+const dirtyPills = {"argentina.txt":"argDirty","catalogo.txt":"catDirty"};
 
 function setStatus(id, text, kind) {
   const el = document.getElementById(id);
@@ -243,15 +243,13 @@ function updateCounts(name) {
     const entries = (value.match(/^#EXTINF:/gm) || []).length;
     const pending = (value.match(/^#XUPER-PENDING\s*$/gm) || []).length;
     document.getElementById("argCount").textContent = entries + " canales · " + pending + " pendientes";
-  } else if (name === "catalogo.json") {
-    try {
-      const j = JSON.parse(value || "{}");
-      const rows = (j.inicio || []);
-      const items = rows.reduce((a, r) => a + ((r.items || []).length), 0);
-      document.getElementById("catCount").textContent = rows.length + " filas · " + items + " ítems · " + ((j.peliculas || []).length) + " pelis · " + ((j.series || []).length) + " series · " + ((j["4k"] || []).length) + " en 4K";
-    } catch (e) {
-      document.getElementById("catCount").textContent = "JSON todavía inválido";
-    }
+  } else if (name === "catalogo.txt") {
+    const lines = value.split(/\r?\n/);
+    const filas = lines.filter(l => l.startsWith("#FILA:")).length;
+    const items = lines.filter(l => /^(portal-|nombre:)/.test(l)).length;
+    const idx4k = lines.findIndex(l => l.trim() === "#4K");
+    const en4k = idx4k >= 0 ? lines.slice(idx4k + 1).filter(l => l.startsWith("okru:")).length : 0;
+    document.getElementById("catCount").textContent = filas + " filas · " + items + " ítems · " + en4k + " en 4K";
   }
 }
 async function loadFile(name, silent) {
@@ -313,21 +311,18 @@ let selectedItem = null;
 function portalStatus(text, kind) { setStatus("portalStatus", text, kind); }
 function entryLineCatalog(it) {
   const magisId = it.magis || (String(it.id || "").startsWith("portal-") ? it.id : "");
+  const tipo = it.tipo || "pelicula";
+  const anio = it.anio ? String(it.anio) : "";
   if (magisId) {
-    const o = {magis: magisId, titulo: it.titulo || "", tipo: it.tipo || "pelicula"};
-    if (it.anio) o.anio = String(it.anio);
-    return JSON.stringify(o);
+    return [magisId, it.titulo || "", tipo, anio].filter((v, i) => i < 2 || v).join(" | ");
   }
-  // Sin id Magis (resultado TMDB): sale por nombre + poster y la app lo resuelve/busca.
-  const o = {nombre: it.titulo || "", titulo: it.titulo || "", tipo: it.tipo || "pelicula"};
-  if (it.anio) o.anio = String(it.anio);
-  if (it.poster) o.poster = it.poster;
-  return JSON.stringify(o);
+  // Sin id Magis (resultado TMDB): va por nombre + poster y la app lo resuelve/busca.
+  return ["nombre:" + (it.titulo || ""), it.titulo || "", tipo, anio, it.poster || ""].filter((v, i) => i < 2 || v).join(" | ");
 }
 function entryLine4k(it, okru, calidad) {
-  const o = {okru: okru, magis: it.magis || it.id || "", calidad: calidad, titulo: it.titulo || ""};
-  if (it.anio) o.anio = String(it.anio);
-  return JSON.stringify(o);
+  const parts = ["okru:" + okru, it.magis || it.id || "", calidad, it.titulo || ""];
+  if (it.anio) parts.push(String(it.anio));
+  return parts.join(" | ");
 }
 function appendOut(line) {
   const out = document.getElementById("portalOut");
