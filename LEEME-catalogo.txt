@@ -54,6 +54,11 @@ Reglas:
 - Lineas con # son comentarios, se ignoran. Lineas en blanco, tambien.
 
 Seccion #4K (una entrada por pelicula):
+OJO: esta seccion del final NO es una fila del Inicio, es solo el
+registro de links. La fila visible "4K y 2K Movies" es el bloque
+#FILA: 4K y 2K Movies (cuarta en el archivo). Para mover esa fila
+en la app, mueve ese bloque #FILA: entre los demas #FILA: del archivo
+(la seccion #4K del final dejala siempre al final).
 okru:<link de OK.ru> | portal-<id Magis> | calidad | Titulo | anio
 - "calidad": 4K, 2K o 1080p.
 - El badge y las opciones 1080p/4K/2K salen solo en esa pelicula
