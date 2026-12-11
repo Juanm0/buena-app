@@ -1,0 +1,120 @@
+XUPER TV · EDITOR LOCAL + CATALOGO EDITABLE
+============================================
+
+Como se usa (sin PHP, sin XAMPP):
+- Doble clic en start.bat.
+- Se abre solo en el navegador: http://127.0.0.1:8765/
+- No pide contrasena: el editor vive solo en esta PC.
+
+Pestanas del editor:
+- Argentina: edita argentina.txt.
+- Catalogo: edita catalogo.json (el catalogo completo del Inicio).
+- 4K / 2K: edita 4k.json (links de OK.ru linkeados a Magis).
+- Portal Magis: busca titulos en el orden de Magis, ves todos sus datos
+  y copias el id o la linea lista para el JSON.
+
+Al guardar aca, el archivo queda en esta carpeta. Para que la app lo tome,
+subilo a tu repo (igual que argentina.txt). La app lee de:
+  https://raw.githubusercontent.com/Juanm0/buena-app/refs/heads/master/catalogo.json
+  https://raw.githubusercontent.com/Juanm0/buena-app/refs/heads/master/4k.json
+  https://raw.githubusercontent.com/Juanm0/buena-app/refs/heads/master/argentina.txt
+
+------------------------------------------------------------
+catalogo.json = TODO el catalogo
+------------------------------------------------------------
+
+Si el archivo esta publicado, manda este catalogo completo: reemplaza
+las filas que la app armaba sola. Si no esta o esta vacio, la app sigue
+con su catalogo normal. Estructura:
+
+{
+  "version": 2,
+  "inicio": [
+    { "titulo": "Nombre de la fila", "items": [ ... ] },
+    ...
+  ],
+  "peliculas": [ ... ],   // destacados primeros en la pestana PELICULAS
+  "series": [ ... ]       // destacados primeros en la pestana SERIES
+}
+
+Cada item (con todos sus datos; lo importante es "magis"):
+
+{ "magis": "portal-XXXXXXXX", "titulo": "La Odisea", "tipo": "pelicula",
+  "anio": "2026", "poster": "https://...", "sinopsis": "..." }
+
+- "magis": id exacto de la pelicula/serie en Magis. Con eso la app
+  encuentra la ficha exacta.
+- La fila titulada "Destacado" no se dibuja como fila: su primer item
+  es el heroe grande de arriba. Las filas "Top 10..." y "TOP15" se
+  muestran numeradas (1, 2, 3...).
+- Para borrar una fila, borrala del array "inicio".
+- Para reordenar, mueve los bloques.
+- Tambien podes poner solo el nombre sin id:
+  { "nombre": "Dragon Ball Z", "anio": "1996", "tipo": "serie" }
+  y la app lo busca primero en el catalogo ya cargado y si no en Magis.
+
+------------------------------------------------------------
+4k.json = links de OK.ru + link de Magis
+------------------------------------------------------------
+
+{
+  "version": 1,
+  "peliculas": [
+    { "okru": "https://ok.ru/video/16404793199342",
+      "magis": "portal-76B0E5E31E1A4917B6B9848FAC69ECBF",
+      "calidad": "4K", "titulo": "Avengers endgame: Bonus", "anio": "2019" }
+  ]
+}
+
+- "okru": el link de OK.ru tal cual.
+- "magis": el id (portal-...) o link de esa pelicula en Magis.
+- "calidad": "4K", "2K" o "1080p".
+El badge y las opciones 1080p/4K salen solo en esa pelicula exacta.
+Por defecto reproduce la version normal de Magis con sus subtitulos;
+la calidad de OK.ru se elige en Configuracion > Calidad.
+
+OJO ediciones: "Avengers: Endgame" (comun), "Avengers Endgame: Encore" y
+"Avengers endgame: Bonus" son entradas distintas en Magis. En 4K va solo
+la que esta en 4K (Bonus).
+
+------------------------------------------------------------
+Portal Magis (pestana Portal del editor)
+------------------------------------------------------------
+
+- "Captura Magis": todo el catalogo capturado del portal en SU orden
+  (raiz Destacado/Peliculas/Series/Infantil/Anime/Gratis y fila por fila).
+  Es una captura del 27/10/2026 del repo del creador.
+- "Inicio de mi app": tus filas actuales de la app.
+- "Magis en vivo": consulta Magis ahora mismo, raiz y pagina a eleccion.
+  Puede tardar 1-2 minutos si esta rotando semillas; si Magis no responde
+  desde tu red, avisa y se sigue con la captura.
+- Buscar en todo Magis: con la fuente "Magis en vivo", el cuadro "Buscar
+  en todo Magis por nombre" busca en el portal entero (no solo en las
+  listas de arriba), ej. "Avenida Brasil": trae el titulo con su id
+  Magis listo para copiar. Si Magis en vivo no responde, la misma busqueda
+  cae sola a TMDB: el resultado no trae id Magis y la linea de catalogo
+  sale por nombre + poster (la app lo resuelve al abrir).
+Al tocar una tarjeta ves todos sus datos (id Magis, tipo, anio, fila,
+sinopsis, generos, director...) y podes copiar el id, la linea de
+catalogo o armar la linea 4K pegando el link de OK.ru.
+
+------------------------------------------------------------
+Actualizacion automatica (tokens / semillas / DNS)
+------------------------------------------------------------
+
+- Las semillas las publica el creador en su repo cada 30 minutos
+  (https://github.com/cristianco7/XUPER-HYDRA-PORT-WEBOS, rama seeds).
+  Tanto la app como el cliente Magis de este editor las vuelven a bajar
+  solas: la app al bajar de 10 utilizables y cada ~15 minutos; el editor
+  cada vez que consulta en vivo.
+- El editor ademas revisa solo, al abrir, si el creador saco una version
+  nueva de su cliente (magis.js/dnsx.js/upstream.js) y la baja sola a la
+  carpeta magis-lib/. Tambien podes tocar "Actualizar cliente Magis
+  ahora" en la pestana Portal.
+- Los DNS del portal se resuelven frescos por DoH en cada conexion, con
+  las IP de respaldo solo si DoH no responde.
+
+Archivos de este proyecto: server.py, magis-home.js, magis-lib/,
+index.html, start.bat, portal-magis.json, inicio-app.json.
+El viejo guardar.php ya no se usa (la pagina vieja en tu hosting sigue
+como estaba; este editor es local).

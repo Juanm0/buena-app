@@ -1,228 +1,581 @@
 <!doctype html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Editor protegido de la lista M3U de Xuper TV.">
-  <title>Editor de lista · Xuper TV</title>
-  <style>
-    :root {
-      color-scheme: dark;
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background: #0b0e14;
-      color: #f4f6fb;
-      font-synthesis: none;
-      text-rendering: optimizeLegibility;
-    }
-    * { box-sizing: border-box; }
-    body { margin: 0; min-height: 100vh; background: radial-gradient(ellipse at 18% 0%, #1d2a46 0, #0b0e14 48rem); }
-    button, input, textarea { font: inherit; }
-    .shell { width: min(1120px, calc(100% - 32px)); margin: 0 auto; padding: 44px 0 56px; }
-    header { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; margin-bottom: 26px; }
-    .eyebrow { margin: 0 0 9px; color: #9cb7ed; font-size: 12px; font-weight: 800; letter-spacing: .16em; }
-    h1 { margin: 0; font-size: clamp(28px, 5vw, 42px); letter-spacing: -.04em; }
-    .intro { max-width: 680px; margin: 10px 0 0; color: #a9b3c5; line-height: 1.55; }
-    .link { color: #c5d7ff; font-size: 14px; text-decoration: none; white-space: nowrap; }
-    .link:hover { color: white; text-decoration: underline; }
-    .panel { border: 1px solid #293246; border-radius: 16px; background: rgba(19, 24, 34, .94); box-shadow: 0 22px 80px #0005; }
-    .login { width: min(440px, 100%); margin: 48px auto 0; padding: 26px; }
-    h2 { margin: 0 0 8px; font-size: 20px; }
-    .muted { color: #9ca8bb; line-height: 1.5; }
-    label { display: block; margin: 20px 0 8px; color: #dce4f2; font-size: 13px; font-weight: 700; }
-    input { width: 100%; border: 1px solid #39455c; border-radius: 9px; padding: 12px 13px; color: #f6f8fc; background: #0e121a; outline: none; }
-    input:focus, textarea:focus { border-color: #7da7ff; box-shadow: 0 0 0 3px #497de333; }
-    .toolbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px; border-bottom: 1px solid #293246; }
-    .toolbar-left, .toolbar-right { display: flex; align-items: center; gap: 9px; flex-wrap: wrap; }
-    .pill { padding: 6px 9px; border: 1px solid #303b4f; border-radius: 999px; color: #b6c2d6; font-size: 12px; }
-    .button { border: 1px solid #3a465b; border-radius: 9px; padding: 9px 13px; color: #e9eef8; background: #202838; cursor: pointer; }
-    .button:hover { background: #2a3548; }
-    .button.primary { border-color: #f4cf55; color: #17140b; background: #f4cf55; font-weight: 800; }
-    .button.primary:hover { background: #ffdc6b; }
-    .button:disabled { opacity: .5; cursor: wait; }
-    textarea { display: block; width: 100%; min-height: min(68vh, 760px); resize: vertical; border: 0; border-radius: 0 0 16px 16px; padding: 20px; color: #dce5f5; background: #0e121a; font: 13px/1.62 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; tab-size: 2; outline: none; }
-    .status { min-height: 24px; margin: 12px 2px 0; color: #a8b4c8; font-size: 13px; }
-    .status.error { color: #ff9d9d; }
-    .status.ok { color: #9be2ba; }
-    .endpoint { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 18px; padding: 14px 16px; border: 1px solid #293246; border-radius: 12px; background: #111722; }
-    .endpoint strong { display: block; margin-bottom: 5px; font-size: 12px; color: #9ca8bb; }
-    code { color: #d7e4ff; overflow-wrap: anywhere; }
-    .hint { margin: 13px 2px 0; color: #818da1; font-size: 12px; line-height: 1.55; }
-    [hidden] { display: none !important; }
-    @media (max-width: 700px) {
-      .shell { padding-top: 28px; }
-      header { align-items: flex-start; flex-direction: column; }
-      .toolbar { align-items: flex-start; flex-direction: column; }
-      .toolbar-right { width: 100%; }
-      .toolbar-right .button { flex: 1; }
-      .endpoint { align-items: flex-start; flex-direction: column; }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Editor local de Xuper TV: Argentina, catalogo, 4K y portal Magis.">
+<title>Editor · Xuper TV</title>
+<style>
+:root{color-scheme:dark;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#0b0e14;color:#f4f6fb}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 18% 0%,#1d2a46 0,#0b0e14 48rem)}
+button,input,select,textarea{font:inherit}
+.shell{width:min(1240px,calc(100% - 32px));margin:0 auto;padding:36px 0 56px}
+header{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-bottom:18px}
+.eyebrow{margin:0 0 9px;color:#9cb7ed;font-size:12px;font-weight:800;letter-spacing:.16em}
+h1{margin:0;font-size:clamp(26px,4vw,38px)}
+h2{margin:4px 0 10px;font-size:19px}
+.intro{max-width:760px;margin:8px 0 0;color:#a9b3c5;line-height:1.55}
+a{color:#c5d7ff}a:hover{color:white}
+.panel{border:1px solid #293246;border-radius:16px;background:rgba(19,24,34,.94);box-shadow:0 22px 80px #0005}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.tab{border:1px solid #3a465b;border-radius:999px;padding:10px 16px;color:#e9eef8;background:#202838;cursor:pointer;font-weight:700}
+.tab.active{border-color:#f4cf55;color:#17140b;background:#f4cf55}
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:12px 14px;border-bottom:1px solid #293246}
+.toolbar-left,.toolbar-right{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.pill{padding:6px 9px;border:1px solid #303b4f;border-radius:999px;color:#b6c2d6;font-size:12px}
+.button{border:1px solid #3a465b;border-radius:9px;padding:9px 13px;color:#e9eef8;background:#202838;cursor:pointer}
+.button:hover{background:#2a3548}
+.button.primary{border-color:#f4cf55;color:#17140b;background:#f4cf55;font-weight:800}
+.button.primary:hover{background:#ffdc6b}
+.button.small{padding:6px 9px;font-size:12px}
+.button:disabled{opacity:.5;cursor:wait}
+label{display:block;margin:6px 0 4px;color:#dce4f2;font-size:13px;font-weight:700}
+input,select,textarea{border:1px solid #39455c;border-radius:9px;padding:10px 12px;color:#f6f8fc;background:#0e121a;outline:none}
+input:focus,select:focus,textarea:focus{border-color:#7da7ff;box-shadow:0 0 0 3px #497de333}
+textarea.editor{display:block;width:100%;min-height:62vh;resize:vertical;border:0;border-radius:0 0 16px 16px;padding:20px;color:#dce5f5;background:#0e121a;font:13px/1.62 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;tab-size:2}
+.status{min-height:24px;margin:10px 2px 0;color:#9ca8bb;font-size:14px}
+.status.ok{color:#9be2ba}.status.error{color:#ff9d9d}
+.hint{margin:12px 2px 0;color:#818da1;font-size:13px;line-height:1.55}
+code{color:#d7e4ff;overflow-wrap:anywhere}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+.row>*{flex:1 1 200px}
+.portal-controls{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin-bottom:8px}
+.portal-controls>div{flex:1 1 180px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.card{border:1px solid #293246;border-radius:12px;background:#111722;padding:8px;cursor:pointer;text-align:left;color:inherit;width:100%}
+.card:hover{border-color:#7da7ff}
+.card.selected{border-color:#f4cf55}
+.card img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:8px;background:#26323d}
+.card h4{margin:7px 0 2px;font-size:13px;line-height:1.3}
+.card .meta{color:#9db0ba;font-size:11px;line-height:1.4}
+.group-title{margin:18px 0 8px;font-size:16px;color:#fff}
+.group-title span{color:#9db0ba;font-size:12px;font-weight:400}
+.detail{display:grid;grid-template-columns:170px 1fr;gap:16px}
+.detail img{width:170px;aspect-ratio:2/3;object-fit:cover;border-radius:12px;background:#26323d}
+.detail dl{margin:0;display:grid;grid-template-columns:110px 1fr;gap:4px 10px;font-size:13px}
+.detail dt{color:#9db0ba;font-weight:700}
+.detail dd{margin:0;color:#dce5f5;overflow-wrap:anywhere}
+.mono{font-family:ui-monospace,monospace;font-size:12px}
+textarea.out{width:100%;min-height:120px;font-family:ui-monospace,monospace;font-size:12px}
+[hidden]{display:none!important}
+@media (max-width:760px){.detail{grid-template-columns:1fr}.detail img{width:140px}}
+</style>
 </head>
 <body>
-  <main class="shell">
-    <header>
+<main class="shell">
+<header>
+  <div>
+    <p class="eyebrow">XUPER TV · EDITOR LOCAL</p>
+    <h1>Editor de listas y catálogo</h1>
+    <p class="intro">Editás <code>argentina.txt</code>, <code>catalogo.json</code> y <code>4k.json</code> en esta PC. Al subirlos a tu repo, la app los toma sola: no hay contraseña porque el editor solo vive en <code>127.0.0.1</code>.</p>
+  </div>
+  <div>
+    <a href="https://raw.githubusercontent.com/Juanm0/buena-app/refs/heads/master/argentina.txt" target="_blank" rel="noopener">argentina.txt ↗</a><br>
+    <a href="https://raw.githubusercontent.com/Juanm0/buena-app/refs/heads/master/catalogo.json" target="_blank" rel="noopener">catalogo.json ↗</a><br>
+    <a href="https://raw.githubusercontent.com/Juanm0/buena-app/refs/heads/master/4k.json" target="_blank" rel="noopener">4k.json ↗</a>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="Secciones del editor">
+  <button class="tab active" data-tab="argentina" type="button">Argentina</button>
+  <button class="tab" data-tab="catalogo" type="button">Catálogo</button>
+  <button class="tab" data-tab="4k" type="button">4K / 2K</button>
+  <button class="tab" data-tab="portal" type="button">Portal Magis</button>
+</nav>
+
+<!-- ARCHIVOS -->
+<section id="tab-argentina" class="panel">
+  <div class="toolbar">
+    <div class="toolbar-left"><span class="pill" id="argCount">Leyendo…</span><span class="pill" id="argDirty">Sin cambios</span></div>
+    <div class="toolbar-right">
+      <button class="button file-reload" data-file="argentina.txt" type="button">Recargar</button>
+      <button class="button primary file-save" data-file="argentina.txt" type="button">Guardar cambios</button>
+    </div>
+  </div>
+  <textarea id="text-argentina.txt" class="editor" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Contenido de argentina.txt"></textarea>
+  <p class="status" id="status-argentina.txt" role="status"></p>
+  <p class="hint">Cada entrada empieza con <code>#EXTINF</code> y debajo lleva su enlace. Los canales marcados <code>#XUPER-PENDING</code> todavía no tienen stream.</p>
+</section>
+
+<section id="tab-catalogo" class="panel" hidden>
+  <div class="toolbar">
+    <div class="toolbar-left"><span class="pill" id="catCount">Leyendo…</span><span class="pill" id="catDirty">Sin cambios</span></div>
+    <div class="toolbar-right">
+      <button class="button file-reload" data-file="catalogo.json" type="button">Recargar</button>
+      <button class="button primary file-save" data-file="catalogo.json" type="button">Guardar cambios</button>
+    </div>
+  </div>
+  <textarea id="text-catalogo.json" class="editor" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Contenido de catalogo.json"></textarea>
+  <p class="status" id="status-catalogo.json" role="status"></p>
+  <p class="hint"><code>inicio</code>: filas del Inicio en orden (ese catálogo completo reemplaza al de la app cuando está publicado). <code>peliculas</code> y <code>series</code>: destacados que van primeros en esas pestañas. Cada ítem se linkea con <code>"magis": "portal-..."</code>. Ver <a href="LEEME-catalogo.txt" target="_blank" rel="noopener">LEEME-catalogo.txt</a>.</p>
+</section>
+
+<section id="tab-4k" class="panel" hidden>
+  <div class="toolbar">
+    <div class="toolbar-left"><span class="pill" id="kCount">Leyendo…</span><span class="pill" id="kDirty">Sin cambios</span></div>
+    <div class="toolbar-right">
+      <button class="button file-reload" data-file="4k.json" type="button">Recargar</button>
+      <button class="button primary file-save" data-file="4k.json" type="button">Guardar cambios</button>
+    </div>
+  </div>
+  <textarea id="text-4k.json" class="editor" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Contenido de 4k.json"></textarea>
+  <p class="status" id="status-4k.json" role="status"></p>
+  <p class="hint">Una entrada por película: <code>"okru"</code> (link de OK.ru), <code>"magis"</code> (id/link de Magis) y <code>"calidad"</code> (4K, 2K o 1080p). El badge y las opciones salen solo en esa película exacta de Magis.</p>
+</section>
+
+<!-- PORTAL MAGIS -->
+<section id="tab-portal" class="panel" hidden>
+  <div style="padding:16px 18px 4px">
+    <h2>Portal Magis: elegir una película/serie y copiar sus datos</h2>
+    <p class="hint" style="margin-top:0">Fuente «Captura Magis»: el catálogo en el orden de Magis (raíz por raíz y fila por fila). Fuente «Inicio de mi app»: tus filas actuales. Esas dos son listas cerradas: el buscador de arriba filtra adentro de la lista cargada. Para un título que no está en ninguna (ej. una novela que no salió en el Inicio), elegí «Magis en vivo» y usá «Buscar en Magis»: busca en todo el portal por nombre y trae su id listo para copiar. Si Magis en vivo no responde desde tu red, la misma búsqueda cae sola a TMDB (sin id Magis: la línea sale por nombre + póster y la app lo resuelve).</p>
+    <div class="portal-controls">
       <div>
-        <p class="eyebrow">XUPER TV · LISTA DINÁMICA</p>
-        <h1>Editor de canales</h1>
-        <p class="intro">Editá los canales de Argentina acá. Al guardar, la app toma la nueva versión de la lista desde este sitio.</p>
+        <label for="portalSource">Fuente</label>
+        <select id="portalSource">
+          <option value="magis">Captura Magis (su orden)</option>
+          <option value="inicio">Inicio de mi app</option>
+          <option value="live">Magis en vivo</option>
+        </select>
       </div>
-      <a class="link" href="argentina.txt" target="_blank" rel="noopener">Abrir la lista pública ↗</a>
-    </header>
+      <div id="liveControls" hidden>
+        <label for="liveRoot">Raíz</label>
+        <select id="liveRoot">
+          <option value="featured">Destacado</option>
+          <option value="movies" selected>Películas</option>
+          <option value="series">Series</option>
+          <option value="kids">Infantil</option>
+          <option value="anime">Anime</option>
+          <option value="free">Gratis</option>
+        </select>
+      </div>
+      <div id="livePageWrap" hidden>
+        <label for="livePage">Página</label>
+        <input id="livePage" type="number" min="1" value="1">
+      </div>
+      <div>
+        <label for="portalSearch">Buscar título</label>
+        <input id="portalSearch" placeholder="Ej.: Endgame, Odisea, Ben 10…">
+      </div>
+      <div>
+        <label for="portalKind">Tipo</label>
+        <select id="portalKind"><option value="">Todo</option><option value="pelicula">Películas</option><option value="serie">Series</option></select>
+      </div>
+      <div id="liveLoadWrap" hidden>
+        <label>&nbsp;</label>
+        <button class="button primary" id="liveLoad" type="button">Cargar desde Magis</button>
+      </div>
+      <div id="liveSearchWrap" hidden>
+        <label for="liveQuery">Buscar en todo Magis por nombre</label>
+        <input id="liveQuery" placeholder="Ej.: Avenida Brasil">
+      </div>
+      <div id="liveSearchBtnWrap" hidden>
+        <label>&nbsp;</label>
+        <button class="button primary" id="liveSearchBtn" type="button">Buscar</button>
+      </div>
+    </div>
+    <p><span class="pill" id="portalCount">Cargando…</span></p>
+    <p class="status" id="portalStatus" role="status"></p>
+  </div>
 
-    <section id="loginPanel" class="panel login" hidden>
-      <h2>Entrar al editor</h2>
-      <p class="muted">La contraseña protege los cambios de la lista.</p>
-      <form id="loginForm">
-        <label for="password">Contraseña del editor</label>
-        <input id="password" name="password" type="password" autocomplete="current-password" required>
-        <button class="button primary" type="submit" style="width:100%;margin-top:14px">Abrir editor</button>
-      </form>
-      <p id="loginStatus" class="status" role="status" aria-live="polite"></p>
-    </section>
-
-    <section id="editorPanel" hidden>
-      <div class="panel">
-        <div class="toolbar">
-          <div class="toolbar-left">
-            <span id="channelCount" class="pill">Leyendo lista…</span>
-            <span id="dirtyState" class="pill">Sin cambios</span>
-          </div>
-          <div class="toolbar-right">
-            <button id="reloadButton" class="button" type="button">Recargar</button>
-            <button id="logoutButton" class="button" type="button">Salir</button>
-            <button id="saveButton" class="button primary" type="button">Guardar cambios</button>
-          </div>
+  <div style="padding:0 18px 18px">
+    <div class="detail" id="portalDetail" hidden>
+      <img id="detailPoster" alt="">
+      <div>
+        <dl>
+          <dt>Título</dt><dd id="detailTitulo"></dd>
+          <dt>Id Magis</dt><dd id="detailMagis" class="mono"></dd>
+          <dt>Tipo</dt><dd id="detailTipo"></dd>
+          <dt>Año</dt><dd id="detailAnio"></dd>
+          <dt>Fila Magis</dt><dd id="detailFila"></dd>
+          <dt>Puntuación</dt><dd id="detailPuntuacion"></dd>
+          <dt>Duración</dt><dd id="detailDuracion"></dd>
+          <dt>Géneros</dt><dd id="detailGeneros"></dd>
+          <dt>Director</dt><dd id="detailDirector"></dd>
+          <dt>Actores</dt><dd id="detailActores"></dd>
+          <dt>Sinopsis</dt><dd id="detailSinopsis"></dd>
+        </dl>
+        <div class="row" style="margin-top:12px">
+          <button class="button" id="copyMagisId" type="button">Copiar id Magis</button>
+          <button class="button" id="addCatalogLine" type="button">Copiar línea de catálogo</button>
         </div>
-        <textarea id="playlist" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Contenido de argentina.txt"></textarea>
+        <div class="row" style="margin-top:10px">
+          <div><label for="okruLink">Link de OK.ru (para 4K/2K)</label><input id="okruLink" placeholder="https://ok.ru/video/…"></div>
+          <div><label for="okruQuality">Calidad</label><select id="okruQuality"><option>4K</option><option>2K</option><option>1080p</option></select></div>
+          <div><label>&nbsp;</label><button class="button primary" id="add4kLine" type="button">Agregar línea 4K</button></div>
+        </div>
       </div>
-      <p id="editorStatus" class="status" role="status" aria-live="polite"></p>
-      <div class="endpoint">
-        <div><strong>ENLACE DE LA APP</strong><code id="endpointText">https://listadeapp.ifree.page/argentina.txt</code></div>
-        <button id="copyButton" class="button" type="button">Copiar enlace</button>
-      </div>
-      <p class="hint">Cada entrada empieza con <code>#EXTINF</code> y debajo lleva su enlace. Los canales marcados <code>#XUPER-PENDING</code> todavía no tienen stream; reemplazá esa marca por la URL del canal.</p>
-    </section>
-  </main>
+    </div>
 
-  <script>
-    const api = './guardar.php';
-    const playlist = document.querySelector('#playlist');
-    const loginPanel = document.querySelector('#loginPanel');
-    const editorPanel = document.querySelector('#editorPanel');
-    const loginStatus = document.querySelector('#loginStatus');
-    const editorStatus = document.querySelector('#editorStatus');
-    const dirtyState = document.querySelector('#dirtyState');
-    let originalText = '';
+    <div id="portalGroups" style="margin-top:14px"></div>
 
-    function status(element, text, kind = '') {
-      element.textContent = text;
-      element.className = `status ${kind}`.trim();
+    <h2 style="margin-top:22px">Salida para tus JSON</h2>
+    <textarea id="portalOut" class="out" spellcheck="false" placeholder="Acá van saliendo las líneas copiadas…"></textarea>
+    <div class="row" style="margin-top:10px">
+      <button class="button" id="copyOut" type="button">Copiar todo</button>
+      <button class="button" id="clearOut" type="button">Limpiar</button>
+    </div>
+
+    <h2 style="margin-top:22px">Cliente Magis (rotación / semillas / DNS)</h2>
+    <p class="hint" style="margin-top:0">El editor revisa solo el repo del creador al abrir y baja la versión nueva si hay. Las semillas del pool las publica el creador cada 30 minutos y el cliente las vuelve a bajar solo.</p>
+    <p><span class="pill" id="magisVersion">Versiones: …</span></p>
+    <button class="button" id="magisUpdate" type="button">Actualizar cliente Magis ahora</button>
+    <p class="status" id="magisUpdateStatus" role="status"></p>
+  </div>
+</section>
+</main>
+
+<script>
+const FILES = ["argentina.txt", "catalogo.json", "4k.json"];
+const originals = {};
+const dirtyPills = {"argentina.txt":"argDirty","catalogo.json":"catDirty","4k.json":"kDirty"};
+
+function setStatus(id, text, kind) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  el.textContent = text || "";
+  el.className = "status" + (kind ? " " + kind : "");
+}
+function normalizeText(s) {
+  return String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+}
+async function requestJson(url, options) {
+  const resp = await fetch(url, Object.assign({cache: "no-store"}, options || {}));
+  const data = await resp.json().catch(() => ({}));
+  if (!resp.ok) throw new Error(data.error || ("Error HTTP " + resp.status));
+  return data;
+}
+function updateCounts(name) {
+  const value = document.getElementById("text-" + name).value;
+  const dirty = value !== (originals[name] || "");
+  const pill = document.getElementById(dirtyPills[name]);
+  if (pill) {
+    pill.textContent = dirty ? "Cambios sin guardar" : "Sin cambios";
+    pill.style.color = dirty ? "#f4cf55" : "";
+  }
+  if (name === "argentina.txt") {
+    const entries = (value.match(/^#EXTINF:/gm) || []).length;
+    const pending = (value.match(/^#XUPER-PENDING\s*$/gm) || []).length;
+    document.getElementById("argCount").textContent = entries + " canales · " + pending + " pendientes";
+  } else if (name === "catalogo.json") {
+    try {
+      const j = JSON.parse(value || "{}");
+      const rows = (j.inicio || []);
+      const items = rows.reduce((a, r) => a + ((r.items || []).length), 0);
+      document.getElementById("catCount").textContent = rows.length + " filas · " + items + " ítems · " + ((j.peliculas || []).length) + " pelis · " + ((j.series || []).length) + " series";
+    } catch (e) {
+      document.getElementById("catCount").textContent = "JSON todavía inválido";
     }
-
-    function updateCounts() {
-      const entries = (playlist.value.match(/^#EXTINF:/gm) || []).length;
-      const pending = (playlist.value.match(/^#XUPER-PENDING\s*$/gm) || []).length;
-      document.querySelector('#channelCount').textContent = `${entries} canales · ${pending} pendientes`;
-      const dirty = playlist.value !== originalText;
-      dirtyState.textContent = dirty ? 'Cambios sin guardar' : 'Sin cambios';
-      dirtyState.style.color = dirty ? '#f4cf55' : '';
+  } else if (name === "4k.json") {
+    try {
+      const j = JSON.parse(value || "{}");
+      document.getElementById("kCount").textContent = ((j.peliculas || []).length) + " películas 4K/2K";
+    } catch (e) {
+      document.getElementById("kCount").textContent = "JSON todavía inválido";
     }
+  }
+}
+async function loadFile(name, silent) {
+  const area = document.getElementById("text-" + name);
+  try {
+    const data = await requestJson("./api/read?file=" + encodeURIComponent(name));
+    area.value = data.content;
+    originals[name] = data.content;
+    updateCounts(name);
+    if (!silent) setStatus("status-" + name, "Cargado.", "ok");
+  } catch (e) {
+    setStatus("status-" + name, e.message, "error");
+  }
+}
+async function saveFile(name) {
+  const area = document.getElementById("text-" + name);
+  setStatus("status-" + name, "Guardando…");
+  try {
+    await requestJson("./api/save?file=" + encodeURIComponent(name), {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({content: area.value}),
+    });
+    originals[name] = area.value.endsWith("\n") ? area.value : area.value + "\n";
+    updateCounts(name);
+    setStatus("status-" + name, "Guardado en " + name + ".", "ok");
+  } catch (e) {
+    setStatus("status-" + name, e.message, "error");
+  }
+}
+FILES.forEach((name) => {
+  const area = document.getElementById("text-" + name);
+  area.addEventListener("input", () => updateCounts(name));
+});
+document.querySelectorAll(".file-reload").forEach((b) => b.addEventListener("click", async () => {
+  const name = b.dataset.file;
+  const area = document.getElementById("text-" + name);
+  if (area.value !== (originals[name] || "") && !confirm("Hay cambios sin guardar. ¿Recargar y descartarlos?")) return;
+  await loadFile(name);
+}));
+document.querySelectorAll(".file-save").forEach((b) => b.addEventListener("click", () => saveFile(b.dataset.file)));
 
-    async function request(action, options = {}) {
-      const response = await fetch(`${api}?action=${encodeURIComponent(action)}`, {
-        credentials: 'same-origin',
-        cache: 'no-store',
-        ...options,
-      });
-      const data = await response.json().catch(() => ({}));
-      if (!response.ok) throw new Error(data.error || `Error HTTP ${response.status}`);
-      return data;
-    }
+// Pestañas
+document.querySelectorAll(".tab").forEach((tab) => {
+  tab.addEventListener("click", () => {
+    document.querySelectorAll(".tab").forEach(t => t.classList.toggle("active", t === tab));
+    ["argentina", "catalogo", "4k", "portal"].forEach(id => {
+      document.getElementById("tab-" + id).hidden = id !== tab.dataset.tab;
+    });
+    if (tab.dataset.tab === "portal" && !portalLoaded) loadPortalSource();
+  });
+});
 
-    async function loadPlaylist() {
-      status(editorStatus, 'Leyendo argentina.txt…');
-      const data = await request('read');
-      playlist.value = data.content;
-      originalText = data.content;
-      updateCounts();
-      status(editorStatus, 'Lista cargada.', 'ok');
-    }
+// Portal Magis
+let portalItems = [];
+let portalLoaded = false;
+let selectedItem = null;
 
-    async function checkSession() {
-      try {
-        await loadPlaylist();
-        loginPanel.hidden = true;
-        editorPanel.hidden = false;
-      } catch {
-        editorPanel.hidden = true;
-        loginPanel.hidden = false;
+function portalStatus(text, kind) { setStatus("portalStatus", text, kind); }
+function entryLineCatalog(it) {
+  const magisId = it.magis || (String(it.id || "").startsWith("portal-") ? it.id : "");
+  if (magisId) {
+    const o = {magis: magisId, titulo: it.titulo || "", tipo: it.tipo || "pelicula"};
+    if (it.anio) o.anio = String(it.anio);
+    return JSON.stringify(o);
+  }
+  // Sin id Magis (resultado TMDB): sale por nombre + poster y la app lo resuelve/busca.
+  const o = {nombre: it.titulo || "", titulo: it.titulo || "", tipo: it.tipo || "pelicula"};
+  if (it.anio) o.anio = String(it.anio);
+  if (it.poster) o.poster = it.poster;
+  return JSON.stringify(o);
+}
+function entryLine4k(it, okru, calidad) {
+  const o = {okru: okru, magis: it.magis || it.id || "", calidad: calidad, titulo: it.titulo || ""};
+  if (it.anio) o.anio = String(it.anio);
+  return JSON.stringify(o);
+}
+function appendOut(line) {
+  const out = document.getElementById("portalOut");
+  const needsComma = out.value.trim().length > 0 && !out.value.trimEnd().endsWith(",") && !out.value.trimEnd().endsWith("[") && !out.value.trimEnd().endsWith("{");
+  out.value += (out.value && !out.value.endsWith("\n") ? "\n" : "") + (needsComma ? "," : "") + (needsComma && !out.value.endsWith("\n") ? "" : "") + line + "\n";
+  out.scrollTop = out.scrollHeight;
+}
+async function copyText(text, okMsg) {
+  try {
+    await navigator.clipboard.writeText(text);
+    portalStatus(okMsg || "Copiado.", "ok");
+  } catch (e) {
+    portalStatus("No se pudo copiar solo; seleccioná el texto y copialo a mano.", "error");
+  }
+}
+function flattenGroups(groups) {
+  const out = [];
+  for (const g of groups) for (const it of g.items || []) out.push(it);
+  return out;
+}
+async function loadPortalSource() {
+  const source = document.getElementById("portalSource").value;
+  const isLive = source === "live";
+  document.getElementById("liveControls").hidden = !isLive;
+  document.getElementById("livePageWrap").hidden = !isLive;
+  document.getElementById("liveLoadWrap").hidden = !isLive;
+  document.getElementById("liveSearchWrap").hidden = !isLive;
+  document.getElementById("liveSearchBtnWrap").hidden = !isLive;
+  if (isLive) {
+    portalStatus("Tocá «Cargar desde Magis»: puede tardar 1-2 minutos si está rotando semillas.");
+    return;
+  }
+  portalStatus("Cargando…");
+  try {
+    if (source === "magis") {
+      const data = await requestJson("./portal-magis.json");
+      const groups = [];
+      for (const root of data.raices || []) {
+        for (const row of root.filas || []) {
+          groups.push({title: root.etiqueta + " · " + row.titulo, items: row.items || []});
+        }
       }
+      portalItems = flattenGroups(groups);
+      portalItems._groups = groups;
+    } else {
+      const data = await requestJson("./inicio-app.json");
+      const groups = (data.filas || []).map(f => ({
+        title: f.titulo,
+        items: (f.items || []).map(it => ({
+          id: it.id, magis: String(it.id || "").startsWith("portal-") ? it.id : "", titulo: it.titulo,
+          tipo: it.tipo, anio: it.anio, sinopsis: it.sinopsis, poster: it.poster, fondo: it.fondo,
+          puntuacion: it.puntuacion, fila: f.titulo, raiz: "Inicio",
+        })),
+      }));
+      portalItems = flattenGroups(groups);
+      portalItems._groups = groups;
     }
+    portalLoaded = true;
+    renderPortal();
+    portalStatus("Listo: " + portalItems.length + " títulos. Tocá una tarjeta para ver sus datos.", "ok");
+  } catch (e) {
+    portalStatus("No se pudo cargar la lista: " + e.message, "error");
+  }
+}
+async function loadLive() {
+  const btn = document.getElementById("liveLoad");
+  const root = document.getElementById("liveRoot").value;
+  const page = Math.max(1, parseInt(document.getElementById("livePage").value || "1", 10) || 1);
+  btn.disabled = true;
+  portalStatus("Consultando a Magis (" + root + " pág. " + page + ")… puede tardar si está rotando semillas.");
+  try {
+    const data = await requestJson("./api/magis-home?root=" + encodeURIComponent(root) + "&page=" + page);
+    if (!data.ok) {
+      portalStatus("Magis en vivo no respondió ahora (" + (data.error || "error") + "). Seguí con la Captura Magis.", "error");
+      return;
+    }
+    const groups = [{title: "Magis en vivo · " + root + " pág. " + page, items: data.items || []}];
+    portalItems = flattenGroups(groups);
+    portalItems._groups = groups;
+    portalLoaded = true;
+    renderPortal();
+    portalStatus("Magis en vivo: " + portalItems.length + " títulos.", "ok");
+  } catch (e) {
+    portalStatus("No se pudo consultar a Magis: " + e.message, "error");
+  } finally {
+    btn.disabled = false;
+  }
+}
+async function loadLiveSearch() {
+  const btn = document.getElementById("liveSearchBtn");
+  const q = document.getElementById("liveQuery").value.trim();
+  if (!q) { portalStatus("Escribí un título para buscar (ej. Avenida Brasil).", "error"); return; }
+  btn.disabled = true;
+  portalStatus("Buscando «" + q + "» en Magis… puede tardar si está rotando semillas.");
+  try {
+    const data = await requestJson("./api/magis-search?q=" + encodeURIComponent(q) + "&page=1");
+    let items = data.items || [];
+    let fromTmdb = false;
+    if (!data.ok || !items.length) {
+      portalStatus("Magis en vivo no devolvió resultados ahora; probando TMDB…");
+      const tmdb = await requestJson("./api/tmdb-search?q=" + encodeURIComponent(q) + "&page=1");
+      if (tmdb.ok && (tmdb.items || []).length) { items = tmdb.items; fromTmdb = true; }
+    }
+    if (!items.length) {
+      portalStatus("Sin resultados para «" + q + "» en Magis ni en TMDB. Revisá la ortografía o probá con el título original.", "error");
+      return;
+    }
+    const groups = [{title: (fromTmdb ? "Resultados TMDB (sin id Magis) para «" : "Magis en vivo · búsqueda «") + q + "»", items: items}];
+    portalItems = flattenGroups(groups);
+    portalItems._groups = groups;
+    portalLoaded = true;
+    selectedItem = null;
+    document.getElementById("portalDetail").hidden = true;
+    renderPortal();
+    portalStatus(items.length + " resultados para «" + q + "»." + (fromTmdb ? " Ojo: son de TMDB, sin id Magis; la línea de catálogo sale por nombre + póster." : " Tocá un título para copiar su id Magis."), "ok");
+  } catch (e) {
+    portalStatus("No se pudo buscar: " + e.message, "error");
+  } finally {
+    btn.disabled = false;
+  }
+}
+function renderPortal() {
+  const q = normalizeText(document.getElementById("portalSearch").value);
+  const kind = document.getElementById("portalKind").value;
+  const groups = portalItems._groups || [];
+  let total = 0;
+  let html = "";
+  const shown = {n: 0};
+  for (const g of groups) {
+    const list = (g.items || []).filter(it => (!kind || it.tipo === kind) && (!q || normalizeText(it.titulo).includes(q)));
+    if (!list.length) continue;
+    total += list.length;
+    html += "<h3 class=\"group-title\">" + escapeHtml(g.title) + " <span>(" + list.length + ")</span></h3><div class=\"grid\">";
+    for (const it of list) {
+      if (shown.n >= 600) break;
+      shown.n++;
+      const idx = portalItems.indexOf(it);
+      html += "<button type=\"button\" class=\"card" + (selectedItem && selectedItem.__idx === idx ? " selected" : "") + "\" data-idx=\"" + idx + "\">"
+        + (it.poster ? "<img loading=\"lazy\" alt=\"\" src=\"" + escapeAttr(it.poster) + "\" onerror=\"this.remove()\">" : "")
+        + "<h4>" + escapeHtml(it.titulo || "") + "</h4>"
+        + "<div class=\"meta\">" + escapeHtml(it.tipo === "serie" ? "Serie" : "Película") + (it.anio ? " · " + escapeHtml(it.anio) : "") + "<br><span class=\"mono\">" + escapeHtml(it.magis || it.id || "") + "</span></div>"
+        + "</button>";
+    }
+    html += "</div>";
+    if (shown.n >= 600) break;
+  }
+  document.getElementById("portalGroups").innerHTML = html || "<p class=\"hint\">Sin resultados en esta lista. Si es un título que no está en el Inicio, elegí «Magis en vivo» y usá «Buscar» para buscarlo en todo el portal.</p>";
+  document.getElementById("portalCount").textContent = total + " títulos" + (shown.n >= 600 ? " (se muestran los primeros 600; afiná la búsqueda)" : "");
+  document.querySelectorAll("#portalGroups .card").forEach(card => {
+    card.addEventListener("click", () => selectItem(portalItems[parseInt(card.dataset.idx, 10)], parseInt(card.dataset.idx, 10)));
+  });
+}
+function escapeHtml(s) {
+  return String(s || "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+}
+function escapeAttr(s) { return escapeHtml(s).replace(/"/g, "&quot;"); }
+function selectItem(it, idx) {
+  if (!it) return;
+  selectedItem = Object.assign({}, it, {__idx: idx});
+  document.getElementById("portalDetail").hidden = false;
+  const poster = document.getElementById("detailPoster");
+  poster.src = it.poster || it.fondo || "";
+  poster.style.display = (it.poster || it.fondo) ? "" : "none";
+  document.getElementById("detailTitulo").textContent = it.titulo || "";
+  document.getElementById("detailMagis").textContent = it.magis || it.id || "";
+  document.getElementById("detailTipo").textContent = it.tipo === "serie" ? "Serie" : "Película";
+  document.getElementById("detailAnio").textContent = it.anio || "—";
+  document.getElementById("detailFila").textContent = [it.raiz, it.fila].filter(Boolean).join(" · ") || "—";
+  document.getElementById("detailPuntuacion").textContent = it.puntuacion || "—";
+  document.getElementById("detailDuracion").textContent = it.duracion || "—";
+  document.getElementById("detailGeneros").textContent = Array.isArray(it.generos) ? (it.generos.join(", ") || "—") : (it.generos || "—");
+  document.getElementById("detailDirector").textContent = it.director || "—";
+  document.getElementById("detailActores").textContent = it.actores || "—";
+  document.getElementById("detailSinopsis").textContent = it.sinopsis || "—";
+  renderPortal();
+  document.getElementById("portalDetail").scrollIntoView({behavior: "smooth", block: "nearest"});
+}
+document.getElementById("portalSource").addEventListener("change", () => { portalLoaded = false; selectedItem = null; document.getElementById("portalDetail").hidden = true; loadPortalSource(); });
+document.getElementById("portalSearch").addEventListener("input", renderPortal);
+document.getElementById("portalKind").addEventListener("change", renderPortal);
+document.getElementById("liveLoad").addEventListener("click", loadLive);
+document.getElementById("liveSearchBtn").addEventListener("click", loadLiveSearch);
+document.getElementById("liveQuery").addEventListener("keydown", (ev) => { if (ev.key === "Enter") loadLiveSearch(); });
+document.getElementById("copyMagisId").addEventListener("click", () => { if (selectedItem) copyText(selectedItem.magis || selectedItem.id || "", "Id Magis copiado."); });
+document.getElementById("addCatalogLine").addEventListener("click", async () => {
+  if (!selectedItem) return;
+  const line = entryLineCatalog(selectedItem);
+  appendOut(line);
+  await copyText(line, "Línea de catálogo copiada y agregada abajo.");
+});
+document.getElementById("add4kLine").addEventListener("click", async () => {
+  if (!selectedItem) { portalStatus("Elegí primero una película de la lista.", "error"); return; }
+  if (!selectedItem.magis && !String(selectedItem.id || "").startsWith("portal-")) { portalStatus("Este resultado no tiene id Magis (viene de TMDB): para 4K necesitás el id de Magis; la línea de catálogo sí podés copiarla por nombre.", "error"); return; }
+  const okru = document.getElementById("okruLink").value.trim();
+  if (!okru) { portalStatus("Pegá el link de OK.ru arriba.", "error"); return; }
+  const line = entryLine4k(selectedItem, okru, document.getElementById("okruQuality").value);
+  appendOut(line);
+  await copyText(line, "Línea 4K copiada y agregada abajo.");
+});
+document.getElementById("copyOut").addEventListener("click", () => copyText(document.getElementById("portalOut").value, "Salida copiada."));
+document.getElementById("clearOut").addEventListener("click", () => { document.getElementById("portalOut").value = ""; });
 
-    document.querySelector('#loginForm').addEventListener('submit', async event => {
-      event.preventDefault();
-      const button = event.currentTarget.querySelector('button');
-      button.disabled = true;
-      status(loginStatus, 'Verificando…');
-      try {
-        await request('login', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ password: document.querySelector('#password').value }),
-        });
-        document.querySelector('#password').value = '';
-        await loadPlaylist();
-        loginPanel.hidden = true;
-        editorPanel.hidden = false;
-      } catch (error) {
-        status(loginStatus, error.message || 'No se pudo iniciar sesión.', 'error');
-      } finally {
-        button.disabled = false;
-      }
-    });
+// Cliente Magis: versión y actualización manual (la automática corre al abrir el editor)
+async function refreshMagisVersion() {
+  try {
+    const v = await requestJson("./api/magis-version");
+    document.getElementById("magisVersion").textContent = "Cliente Magis en esta PC: " + (v.current || "?") + " · En el repo del creador: " + (v.latest || (v.error ? "sin conexión" : "?"));
+  } catch (e) {
+    document.getElementById("magisVersion").textContent = "No se pudo revisar la versión del cliente Magis.";
+  }
+}
+document.getElementById("magisUpdate").addEventListener("click", async () => {
+  setStatus("magisUpdateStatus", "Buscando actualizaciones en el repo del creador…");
+  try {
+    const r = await requestJson("./api/magis-update", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({force: false})});
+    if (r.ok && r.updated) setStatus("magisUpdateStatus", "Cliente Magis actualizado: " + (r.from || "—") + " → " + r.to, "ok");
+    else if (r.ok) setStatus("magisUpdateStatus", "Ya está en la última versión.", "ok");
+    else setStatus("magisUpdateStatus", r.error || "No se pudo actualizar.", "error");
+  } catch (e) {
+    setStatus("magisUpdateStatus", e.message, "error");
+  }
+  refreshMagisVersion();
+});
 
-    playlist.addEventListener('input', updateCounts);
-    document.querySelector('#reloadButton').addEventListener('click', async () => {
-      if (playlist.value !== originalText && !confirm('Hay cambios sin guardar. ¿Recargar y descartarlos?')) return;
-      try { await loadPlaylist(); }
-      catch (error) { status(editorStatus, error.message, 'error'); }
-    });
-    document.querySelector('#saveButton').addEventListener('click', async event => {
-      const button = event.currentTarget;
-      button.disabled = true;
-      status(editorStatus, 'Guardando…');
-      try {
-        const data = await request('save', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ content: playlist.value }),
-        });
-        originalText = playlist.value;
-        updateCounts();
-        status(editorStatus, `Guardado. ${data.channels} canales en la lista.`, 'ok');
-      } catch (error) {
-        status(editorStatus, error.message || 'No se pudo guardar.', 'error');
-      } finally {
-        button.disabled = false;
-      }
-    });
-    document.querySelector('#logoutButton').addEventListener('click', async () => {
-      if (playlist.value !== originalText && !confirm('Hay cambios sin guardar. ¿Salir sin guardarlos?')) return;
-      try { await request('logout', { method: 'POST' }); } catch {}
-      editorPanel.hidden = true;
-      loginPanel.hidden = false;
-      status(loginStatus, 'Sesión cerrada.');
-    });
-    document.querySelector('#copyButton').addEventListener('click', async () => {
-      try {
-        await navigator.clipboard.writeText(document.querySelector('#endpointText').textContent);
-        status(editorStatus, 'Enlace copiado.', 'ok');
-      } catch {
-        status(editorStatus, 'No se pudo copiar el enlace en este navegador.', 'error');
-      }
-    });
-
-    checkSession();
-  </script>
+// Arranque
+FILES.forEach((name) => loadFile(name, true));
+refreshMagisVersion();
+</script>
 </body>
 </html>
