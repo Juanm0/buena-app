@@ -49,6 +49,18 @@ http://138.59.227.20:8000/play/a05s/index.m3u8
 https://op-group1-swiftservehd-1.dens.tv/h/h12/index.m3u8
 #EXTINF:-1 tvg-id="argentina-argentinisima" tvg-name="Argentinisima" tvg-logo="https://i.imgur.com/xFgJawa.png" group-title="Argentina",Argentinisima
 https://stream1.sersat.com/hls/argentinisima.m3u8
+#EXTINF:-1 tvg-id="argentina-river" tvg-name="River" tvg-logo="https://imgs.search.brave.com/dFp9YCdjL3XYARs8EqDOdrwlB_m2sJ_8J8i58SGzTK4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/b2xlLmNvbS5hci9p/bWFnZXMvMjAyNi8w/NS8xNS9iZHJTRXVx/Q29fNDAweDQwMF9f/MS5qcGc" group-title="Deportes",Rosario Central vs River Plate
+https://streamxhd.click/channel/?id=como1
+#EXTINF:-1 tvg-id="argentina-river-op2" tvg-name="River" tvg-logo="https://imgs.search.brave.com/dFp9YCdjL3XYARs8EqDOdrwlB_m2sJ_8J8i58SGzTK4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/b2xlLmNvbS5hci9p/bWFnZXMvMjAyNi8w/NS8xNS9iZHJTRXVx/Q29fNDAweDQwMF9f/MS5qcGc" group-title="Deportes",Rosario Central vs River Plate
+https://streamxhd1.com/live2.php?stream=disney23
+#EXTINF:-1 tvg-id="argentina-river-op3" tvg-name="River" tvg-logo="https://imgs.search.brave.com/dFp9YCdjL3XYARs8EqDOdrwlB_m2sJ_8J8i58SGzTK4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/b2xlLmNvbS5hci9p/bWFnZXMvMjAyNi8w/NS8xNS9iZHJTRXVx/Q29fNDAweDQwMF9f/MS5qcGc" group-title="Deportes",Rosario Central vs River Plate
+https://streamxhd1.com/live2.php?stream=espnpremium
+#EXTINF:-1 tvg-id="argentina-river-op4" tvg-name="River" tvg-logo="https://imgs.search.brave.com/dFp9YCdjL3XYARs8EqDOdrwlB_m2sJ_8J8i58SGzTK4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/b2xlLmNvbS5hci9p/bWFnZXMvMjAyNi8w/NS8xNS9iZHJTRXVx/Q29fNDAweDQwMF9f/MS5qcGc" group-title="Deportes",Rosario Central vs River Plate
+https://streamxhd1.com/live2.php?stream=tntsports
+#EXTINF:-1 tvg-id="argentina-river-op5" tvg-name="River" tvg-logo="https://imgs.search.brave.com/dFp9YCdjL3XYARs8EqDOdrwlB_m2sJ_8J8i58SGzTK4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/b2xlLmNvbS5hci9p/bWFnZXMvMjAyNi8w/NS8xNS9iZHJTRXVx/Q29fNDAweDQwMF9f/MS5qcGc" group-title="Deportes",Rosario Central vs River Plate
+https://streamxhd1.com/live2.php?stream=espn
+#EXTINF:-1 tvg-id="argentina-river-op6" tvg-name="River" tvg-logo="https://imgs.search.brave.com/dFp9YCdjL3XYARs8EqDOdrwlB_m2sJ_8J8i58SGzTK4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/b2xlLmNvbS5hci9p/bWFnZXMvMjAyNi8w/NS8xNS9iZHJTRXVx/Q29fNDAweDQwMF9f/MS5qcGc" group-title="Deportes",Rosario Central vs River Plate
+https://streamxhd1.com/live2.php?stream=fanatiz1
 #EXTINF:-1 tvg-id="argentina-tyc-sports" tvg-name="TyC Sports" tvg-logo="https://bestleague.pl/img/tyc.webp" group-title="Deportes",TyC Sports
 https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8
 #EXTINF:-1 tvg-id="argentina-tnt-sports-premium" tvg-name="TNT Sports Premium" tvg-logo="https://imgs.search.brave.com/yO04VeOajcInfN9sfqMp8w2JPj9p4Yu5HRCIrawxU0o/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90ZWxl/Y2VudHJvLmNvbS5h/ci9pbWcvY20vY2hh/bm5lbHMvdG50LXNw/b3J0cy1wcmVtaXVt/LWxvZ28ucG5n" group-title="Deportes",TNT Sports Premium
