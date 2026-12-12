@@ -3,6 +3,7 @@
 # Fila:        #FILA: Nombre de la fila
 # Item:        portal-<id> | Titulo | pelicula/serie | anio
 # Sin id:      nombre:<texto a buscar> | Titulo | tipo | anio | poster(opcional)
+# Directo:     direct:<url .m3u8> | Titulo | pelicula/serie | anio | poster (reproduce esa URL tal cual; las URL firmadas vencen)
 # 4K:          ver la seccion #4K al final.
 # Destacado no se dibuja como fila: su primer item es el heroe grande de arriba. Top 10 y TOP15 van numerados.
 
@@ -124,6 +125,7 @@ portal-93383E12D93E462E9382199998F7B22C | La cortesana | pelicula
 portal-A00ED6DD976949EF87EE0ADAB43E32F3 | El Milagro de la Ruta 34 | pelicula
 
 #FILA: Apple TV+
+direct:https://HGc0USwxhNN8.acek-cdn.com/hls2/01/08820/5c2x66h62mlg_n/master.m3u8?t=Ao07WEXbhp9Us2mDXFdkv_pUe49k3cdmMJgRrsrz5EE&s=1797055528&e=129600&f=44102431&srv=pmjx9cjae94d&i=0.4&sp=500&p1=pmjx9cjae94d&p2=pmjx9cjae94d&asn=7303 | Puedes verlo todo | pelicula | 2026 | https://image.tmdb.org/t/p/w500/hcuFuAlGeQy1yKhd3I0hZ5sgCzl.jpg
 portal-82D88A229339486D91D062DB8EB06453 | La Canción que me Salvó | pelicula
 portal-B703118B7D3D4365B202ADACCBDF3878 | NCIS: Origins T1 | serie
 portal-18F7B2D278A44921BFAED209F154308D | Nieve de verano | pelicula
