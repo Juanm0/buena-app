@@ -48,8 +48,8 @@ portal-8F11977367E04B0DBFD9EE924BF2F0C1 | Avengers: Infinity War | pelicula | 20
 portal-6950D4D3267A495FA2490CB37AB01759 | Spider-Man: Un nuevo día | pelicula
 portal-4251622E244544CFA1CF3AA2E98D24D9 | La Odisea | pelicula
 portal-FAC6DBFCBC854C9B89A9FDCC5930316D | Avengers: Era de Ultrón | pelicula | 2015
-portal-9EA07E828016408BA7D8CF0293B417F0 | Avatar Aang: el último maestro del aire | pelicula | 2026
-portal-32394C6BA39F4A72A24016CE20AB9458 | Super Mario Galaxy: La película | pelicula | 2026
+portal-9EA07E828016408BA7D8CF0293B417F0 | Avatar Aang: el último maestro del aire | pelicula | 2026 | https://image.tmdb.org/t/p/w500/ewGENT9DOkCk6ZqQxh2AZV1nviL.jpg
+portal-32394C6BA39F4A72A24016CE20AB9458 | Super Mario Galaxy: La película | pelicula | 2026 | https://image.tmdb.org/t/p/w500/79EVB4qhyfrdlMgT8GIRAikdzsQ.jpg
 
 #FILA: Disney +
 portal-7226D70AB25E11EBAB11002590A77DC0 | Vingadores: Ultimato | pelicula
