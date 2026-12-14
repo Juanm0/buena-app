@@ -1,7 +1,7 @@
 # Xuper TV - Catalogo editable (txt, igual que argentina.txt)
 # El orden de este archivo ES el orden en la app: las filas salen en orden y los titulos dentro de cada fila tambien.
 # Fila:        #FILA: Nombre de la fila
-# Item:        portal-<id> | Titulo | pelicula/serie | anio
+# Item:        portal-<id> | Titulo | pelicula/serie | anio | poster(opcional, ej. TMDB: manda sobre el de Magis si esta rota)
 # Sin id:      nombre:<texto a buscar> | Titulo | tipo | anio | poster(opcional)
 # Directo:     direct:<url .m3u8> | Titulo | pelicula/serie | anio | poster (reproduce esa URL tal cual; las URL firmadas vencen)
 # 4K:          ver la seccion #4K al final.
