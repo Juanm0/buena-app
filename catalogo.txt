@@ -20,7 +20,7 @@ nombre:The Boys | The Boys | serie | 2019 | https://image.tmdb.org/t/p/w500/5kgY
 nombre:It: bienvenidos a Derry | It: bienvenidos a Derry | serie | 2025 | https://image.tmdb.org/t/p/w500/2titW404dPYOzK5NElQoAJ2ivK5.jpg
 nombre:Stranger Things | Stranger Things | serie | 2016 | https://image.tmdb.org/t/p/w500/AsPD90QEQsIAtSxfSjV3fN7XFpt.jpg
 nombre:From | From | serie | 2022 | https://image.tmdb.org/t/p/w500/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg
-portal-7CE83F59C51B4F2E80EC9ECBE49EADC0 | Juego de tronos T5 | serie
+portal-7CE83F59C51B4F2E80EC9ECBE49EADC0 | Juego de tronos T5 | serie |  | https://image.tmdb.org/t/p/w500/3hDtRuwTfQQYRst3kjhvp4Cogjw.jpg
 
 #FILA: Últimos estrenos
 portal-4251622E244544CFA1CF3AA2E98D24D9 | La Odisea | pelicula
@@ -28,8 +28,8 @@ portal-89B1BF09F89C2471E7CE424415C600BD | Avengers: Endgame | pelicula | 2019
 portal-7189D21B106C4192AE63CEA41DEC8EAB | Madre siniestra | pelicula
 portal-41602E18302A4599AD9A63A120B01296 | El corazón de la bestia | pelicula
 portal-920E8FB6028B44BFB93D922F17E9ABC6 | Resident Evil: Noche Cero | pelicula
-portal-C8A45106146B4E79B680F12735A2EC9A | Coyote vs. Acme | pelicula | 2026
-portal-E141095B3CA4434EA64F76064FA88EEF | Zona Cero | pelicula | 2026
+portal-C8A45106146B4E79B680F12735A2EC9A | Coyote vs. Acme | pelicula | 2026 | https://image.tmdb.org/t/p/w500/vWFz9spZFBkJvForuYrKK2ntOLB.jpg
+portal-E141095B3CA4434EA64F76064FA88EEF | Zona Cero | pelicula | 2026 | https://image.tmdb.org/t/p/w500/xGgRmpAVe1jmkZp5Z3SS4cKeMvp.jpg
 portal-BFBC05597DDD4E77B77915BC3F324365 | Verity: la sombra de un engaño | pelicula | 2026
 portal-6950D4D3267A495FA2490CB37AB01759 | Spider-Man: Un nuevo día | pelicula
 portal-0E59E1FDB47E4D8682F87A5FDE974C6A | La Noche Del Demonio: Están Entre Nosotros | pelicula | 2026
@@ -94,7 +94,7 @@ portal-9A6CC7D2006B9135A92C3DF142A1DE9A | Bingo: O Rei das Manhãs | pelicula
 portal-6C11989BFF344158A69B88246C9C5390 | Lego Ninjago: El Ascenso de los Dragones T3 | serie
 
 #FILA: Netflix
-portal-D168D4B199444E9F9079D27E53C36466 | The Body T1 | serie | 2026
+portal-D168D4B199444E9F9079D27E53C36466 | The Body T1 | serie | 2026 | https://image.tmdb.org/t/p/w500/gmuXlkAxFTgy3TpWFf5cJ7Xw05c.jpg
 portal-808999540BA911ECAD3F001E6748F743 | Cowboy Bebop: O Filme | pelicula
 portal-2CE9BFFEDB3211EB90FCE03F497BB53A | Lutando Contra Fantasmas Temp.1 | serie
 portal-D85AF52564B811ECB456001E6748F743 | Don't Look Up | pelicula
@@ -521,3 +521,7 @@ okru:https://ok.ru/video/17433428036158 | portal-4251622E244544CFA1CF3AA2E98D24D
 okru:okru:https://ok.ru/video/16413741615854 | portal-FAC6DBFCBC854C9B89A9FDCC5930316D | 4K | Avengers: Era de Ultrón | 2015
 okru:https://ok.ru/video/15103519689454 | portal-9EA07E828016408BA7D8CF0293B417F0 | 4K | Avatar Aang: el último maestro del aire | 2026
 okru:https://ok.ru/video/13991914769134 | portal-32394C6BA39F4A72A24016CE20AB9458 | 4K | Super Mario Galaxy: La película | 2026
+
+
+
+
