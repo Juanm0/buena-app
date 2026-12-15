@@ -10,7 +10,7 @@ https://livetrx01.vodgc.net/eltrecetv/index.m3u8
 #EXTINF:-1 tvg-id="argentina-el-nueve" tvg-name="El Nueve" tvg-logo="https://i.imgur.com/cJHP7bU.png" group-title="Argentina",El Nueve
 https://unlimited1-cl-isp.dps.live/c9/c9.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="argentina-tv-publica" tvg-name="TV Pública" tvg-logo="https://i.imgur.com/XGrkzN3.png" group-title="Argentina",TV Pública
-http://190.128.214.97:64333/play/a008/index.m3u8
+#XUPER-PENDING
 #EXTINF:-1 tvg-id="argentina-america-tv" tvg-name="América TV" tvg-logo="https://bestleague.pl/img/america.webp" group-title="Argentina",América TV
 https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 #EXTINF:-1 tvg-id="argentina-cronica-tv" tvg-name="Crónica TV" tvg-logo="https://bestleague.pl/img/cronica.png" group-title="Argentina",Crónica TV
