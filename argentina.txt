@@ -14,11 +14,11 @@ http://190.128.214.97:64333/play/a008/index.m3u8
 #EXTINF:-1 tvg-id="argentina-america-tv" tvg-name="América TV" tvg-logo="https://bestleague.pl/img/america.webp" group-title="Argentina",América TV
 https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 #EXTINF:-1 tvg-id="argentina-cronica-tv" tvg-name="Crónica TV" tvg-logo="https://bestleague.pl/img/cronica.png" group-title="Argentina",Crónica TV
-https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8
+#XUPER-PENDING
 #EXTINF:-1 tvg-id="argentina-c5n" tvg-name="C5N" tvg-logo="https://play-lh.googleusercontent.com/D6sItkIFTpq5Y8qN3XfEJDIxhImSnjRdfPPPJ40COjAcvSSiwwQI_YLvr3AL4qUhBwTwwR27OKt6FlTqh7mboQ=w240-h480-rw" group-title="Argentina",C5N
 #XUPER-PENDING
 #EXTINF:-1 tvg-id="argentina-tn" tvg-name="TN" tvg-logo="https://i.imgur.com/vFwPhPS.png" group-title="Argentina",TN
-http://158.172.155.130:8000/play/a0dp/index.m3u8
+https://dai.google.com/linear/hls/event/5OEEtA9FR-yrvhNE5K8PQQ/master.m3u8
 #EXTINF:-1 tvg-id="argentina-a24" tvg-name="A24" tvg-logo="https://i.imgur.com/LnXQkIU.png" group-title="Argentina",A24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://vmf.edge-apps.net/
