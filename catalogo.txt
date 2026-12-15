@@ -53,7 +53,7 @@ portal-32394C6BA39F4A72A24016CE20AB9458 | Super Mario Galaxy: La película | pel
 
 #FILA: Disney +
 portal-7226D70AB25E11EBAB11002590A77DC0 | Vingadores: Ultimato | pelicula
-portal-43BF984079A311ECBAA100259097DE70 | Tangled Ever After | pelicula
+portal-11A43548F9CC4E39A342CABD7D673AD9 | Star Wars: The Mandalorian and Grogu | pelicula | 2026 | https://image.tmdb.org/t/p/w500/sWitU9IjgFwf6y1OrI0zUaL3GNa.jpg
 portal-8C3B0D3EB2D911EB93BD002590A77DC0 | Quarteto Fantástico e o Surfista Prateado | pelicula
 portal-69380DA8E5E411EB9633E4115BAEF989 | Star vs. the Forces of Evil Temp.1 | serie
 portal-395EE806BDCE11EBA014002590A77DC0 | Nem que a Vaca Tussa | pelicula
@@ -521,6 +521,7 @@ okru:https://ok.ru/video/17433428036158 | portal-4251622E244544CFA1CF3AA2E98D24D
 okru:okru:https://ok.ru/video/16413741615854 | portal-FAC6DBFCBC854C9B89A9FDCC5930316D | 4K | Avengers: Era de Ultrón | 2015
 okru:https://ok.ru/video/15103519689454 | portal-9EA07E828016408BA7D8CF0293B417F0 | 4K | Avatar Aang: el último maestro del aire | 2026
 okru:https://ok.ru/video/13991914769134 | portal-32394C6BA39F4A72A24016CE20AB9458 | 4K | Super Mario Galaxy: La película | 2026
+
 
 
 
