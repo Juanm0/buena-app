@@ -16,7 +16,7 @@ nombre:Spider-Man: Brand New Day | Spider-Man: Brand New Day | pelicula | 2026 |
 nombre:Super Mario Galaxy la película | Super Mario Galaxy la película | pelicula | 2026 | https://image.tmdb.org/t/p/w500/79EVB4qhyfrdlMgT8GIRAikdzsQ.jpg
 nombre:Proyecto Salvación | Proyecto Salvación | pelicula | 2026 | https://image.tmdb.org/t/p/w500/7lwOTxajURKEWO6gI370NTrVdBO.jpg
 nombre:Spider-Man: No Way Home | Spider-Man: No Way Home | pelicula | 2021 | https://image.tmdb.org/t/p/w500/wngeV2SQk9UllOqZLaBbq16wpy5.jpg
-nombre:The Boys | The Boys | serie | 2019 | https://image.tmdb.org/t/p/w500/5kgY14oisiHcJ4zq0Xgq1e97PHm.jpg
+portal-7840B78535104B128825CBBA85A366D4 | Clayface | pelicula | 2026
 nombre:It: bienvenidos a Derry | It: bienvenidos a Derry | serie | 2025 | https://image.tmdb.org/t/p/w500/2titW404dPYOzK5NElQoAJ2ivK5.jpg
 nombre:Stranger Things | Stranger Things | serie | 2016 | https://image.tmdb.org/t/p/w500/AsPD90QEQsIAtSxfSjV3fN7XFpt.jpg
 nombre:From | From | serie | 2022 | https://image.tmdb.org/t/p/w500/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg
