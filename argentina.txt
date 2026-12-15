@@ -8,13 +8,13 @@ http://190.108.83.69:8000/play/a01d/index.m3u8
 #EXTINF:-1 tvg-id="argentina-el-trece" tvg-name="El Trece" tvg-logo="https://i.imgur.com/TrgBAdA.png" group-title="Argentina",El Trece
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8
 #EXTINF:-1 tvg-id="argentina-el-nueve" tvg-name="El Nueve" tvg-logo="https://i.imgur.com/cJHP7bU.png" group-title="Argentina",El Nueve
-http://15.204.246.24:8080/elnueveHD/index.m3u8
+https://unlimited1-cl-isp.dps.live/c9/c9.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="argentina-tv-publica" tvg-name="TV Pública" tvg-logo="https://i.imgur.com/XGrkzN3.png" group-title="Argentina",TV Pública
 http://190.128.214.97:64333/play/a008/index.m3u8
 #EXTINF:-1 tvg-id="argentina-america-tv" tvg-name="América TV" tvg-logo="https://bestleague.pl/img/america.webp" group-title="Argentina",América TV
 https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 #EXTINF:-1 tvg-id="argentina-cronica-tv" tvg-name="Crónica TV" tvg-logo="https://bestleague.pl/img/cronica.png" group-title="Argentina",Crónica TV
-#XUPER-PENDING
+https://617c5175c970b.streamlock.net:4444/tvcinco/live1/playlist.m3u8
 #EXTINF:-1 tvg-id="argentina-c5n" tvg-name="C5N" tvg-logo="https://play-lh.googleusercontent.com/D6sItkIFTpq5Y8qN3XfEJDIxhImSnjRdfPPPJ40COjAcvSSiwwQI_YLvr3AL4qUhBwTwwR27OKt6FlTqh7mboQ=w240-h480-rw" group-title="Argentina",C5N
 #XUPER-PENDING
 #EXTINF:-1 tvg-id="argentina-tn" tvg-name="TN" tvg-logo="https://i.imgur.com/vFwPhPS.png" group-title="Argentina",TN
@@ -24,7 +24,7 @@ http://158.172.155.130:8000/play/a0dp/index.m3u8
 #EXTVLCOPT:http-referrer=https://vmf.edge-apps.net/
 https://g1.proy-hor.transport.edge-access.net/a15/ngrp:a24-100056_all/Playlist.m3u8
 #EXTINF:-1 tvg-id="argentina-canal-26" tvg-name="Canal 26" tvg-logo="https://bestleague.pl/img/canal26.webp" group-title="Argentina",Canal 26
-https://stream-gtlc.telecentro.net.ar/hls/canal26hls/0/playlist.m3u8
+https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 #EXTINF:-1 tvg-id="argentina-la-nacion" tvg-name="La Nación" tvg-logo="https://bestleague.pl/img/ln.webp" group-title="Argentina",La Nación
 #XUPER-PENDING
 #EXTINF:-1 tvg-id="argentina-diputados-tv" tvg-name="Diputados TV" tvg-logo="https://bestleague.pl/img/dtv.webp" group-title="Argentina",Diputados TV
@@ -36,7 +36,7 @@ http://138.121.113.175:8000/play/a04r/index.m3u8
 #EXTINF:-1 tvg-id="argentina-bravo-tv" tvg-name="Bravo TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5e/Bravotv.png" group-title="Argentina",Bravo TV
 https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/bravo/bravo.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="argentina-net-tv" tvg-name="Net TV" tvg-logo="https://i.imgur.com/IhJ0BjF.png" group-title="Argentina",Net TV
-http://45.134.141.161:2200/ARG/Net_TV/index.m3u8
+https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="argentina-ip-noticias" tvg-name="Ip Noticias" tvg-logo="" group-title="Argentina",Ip Noticias
 #XUPER-PENDING
 #EXTINF:-1 tvg-id="argentina-encuentro" tvg-name="Encuentro" tvg-logo="https://i.imgur.com/uBBZR1X.png" group-title="Argentina",Encuentro
@@ -44,9 +44,9 @@ http://138.59.227.20:8000/play/a05s/index.m3u8
 #EXTINF:-1 tvg-id="argentina-canal-de-la-ciudad" tvg-name="Canal de la Ciudad" tvg-logo="" group-title="Argentina",Canal de la Ciudad
 #XUPER-PENDING
 #EXTINF:-1 tvg-id="argentina-televida" tvg-name="Televida" tvg-logo="" group-title="Argentina",Televida
-#XUPER-PENDING
+https://unlimited1-saopaulo.dps.live/televidaar/televidaar.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="argentina-metro-nos-vemos" tvg-name="Metro Nos Vemos" tvg-logo="https://i.imgur.com/7f7M7zl.png" group-title="Argentina",Metro Nos Vemos
-https://op-group1-swiftservehd-1.dens.tv/h/h12/index.m3u8
+https://streamtv12.ddns.net:5443/LiveApp/streams/193945633734205616732920.m3u8
 #EXTINF:-1 tvg-id="argentina-argentinisima" tvg-name="Argentinisima" tvg-logo="https://i.imgur.com/xFgJawa.png" group-title="Argentina",Argentinisima
 https://stream1.sersat.com/hls/argentinisima.m3u8
 #EXTINF:-1 tvg-id="argentina-tyc-sports" tvg-name="TyC Sports" tvg-logo="https://bestleague.pl/img/tyc.webp" group-title="Deportes",TyC Sports
