@@ -65,9 +65,7 @@ portal-7FB80002C1C611EB8D21E4115BAEF989 | X-Men Temp.1 | serie
 portal-39FFFB28B80C11EB9E93002590A77DC0 | O Galinho Chicken Little | pelicula
 portal-89087E2E59BA11EDAB52002590A77DC0 | The Walking Dead Temp.1 | serie
 portal-CCC2C7A6BF7D11EBA014002590A77DC0 | O Aprendiz de Feiticeiro | pelicula
-portal-5D04BC5A5A2511EDA8FE002590A77DC0 | The Walking Dead Temp.6 | serie
 portal-9882BE4E74FC11EC95B2002590A77DC0 | Encanto | pelicula
-portal-7A144A6059F611EDA8FE002590A77DC0 | The Walking Dead Temp.4 | serie
 portal-85B5B1C278FD11ECAD8C00259097DE70 | Becoming Cousteau | pelicula
 portal-53C7EAD45AB811EDA8FE002590A77DC0 | The Walking Dead Temp.11 | serie
 
