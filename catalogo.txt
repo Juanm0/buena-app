@@ -38,7 +38,7 @@ portal-A839BAADC5954663B02A2B449D76B60E | Demon Slayer: Kimetsu no Yaiba - Casti
 portal-002E227E3AC04D099F68B599D0788809 | PAW Patrol: La dino película | pelicula | 2026
 portal-BA1E2C8A63DF4DD58DB1989DB2BDC0F9 | El final de la Calle Oak | pelicula | 2026
 portal-0A3DAA38EF7E4065BAE5C33D16CC0E22 | Moana | pelicula | 2026
-portal-8044B5991072408182262B280A658754 | The Runner | pelicula | 2026 | https://image.tmdb.org/t/p/w500/bQWHN1vHGhLJSKeHoPUXRqxbCOr.jpg
+portal-8044B5991072408182262B280A658754 | The Runner | pelicula | 2026 | https://image.tmdb.org/t/p/w500/aBzKyfruwaUgU2qYYtMO7vC1Pv2.jpg
 portal-78A7553D11A0DBEE3A09371A69FF982D | Toy Story | pelicula
 portal-F940596AB2B441A188C5750590BCAAD1 | Minions & Monstruos | pelicula | 2026
 
@@ -521,6 +521,7 @@ okru:https://ok.ru/video/17433428036158 | portal-4251622E244544CFA1CF3AA2E98D24D
 okru:okru:https://ok.ru/video/16413741615854 | portal-FAC6DBFCBC854C9B89A9FDCC5930316D | 4K | Avengers: Era de Ultrón | 2015
 okru:https://ok.ru/video/15103519689454 | portal-9EA07E828016408BA7D8CF0293B417F0 | 4K | Avatar Aang: el último maestro del aire | 2026
 okru:https://ok.ru/video/13991914769134 | portal-32394C6BA39F4A72A24016CE20AB9458 | 4K | Super Mario Galaxy: La película | 2026
+
 
 
 
