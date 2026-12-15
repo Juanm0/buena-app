@@ -52,10 +52,10 @@ portal-9EA07E828016408BA7D8CF0293B417F0 | Avatar Aang: el último maestro del ai
 portal-32394C6BA39F4A72A24016CE20AB9458 | Super Mario Galaxy: La película | pelicula | 2026 | https://image.tmdb.org/t/p/w500/79EVB4qhyfrdlMgT8GIRAikdzsQ.jpg
 
 #FILA: Disney +
-portal-7226D70AB25E11EBAB11002590A77DC0 | Vingadores: Ultimato | pelicula
+portal-7226D70AB25E11EBAB11002590A77DC0 | Vengadores: Endgame | pelicula
 portal-11A43548F9CC4E39A342CABD7D673AD9 | Star Wars: The Mandalorian and Grogu | pelicula | 2026 | https://image.tmdb.org/t/p/w500/sWitU9IjgFwf6y1OrI0zUaL3GNa.jpg
-portal-8C3B0D3EB2D911EB93BD002590A77DC0 | Quarteto Fantástico e o Surfista Prateado | pelicula
-portal-69380DA8E5E411EB9633E4115BAEF989 | Star vs. the Forces of Evil Temp.1 | serie
+portal-8C3B0D3EB2D911EB93BD002590A77DC0 | Los Cuatro Fantásticos y Silver Surfer | pelicula
+portal-07C6CAEBC87F4A9EA4B762E2006DD198 | Somos Así T1 | serie | 2026
 portal-395EE806BDCE11EBA014002590A77DC0 | Nem que a Vaca Tussa | pelicula
 portal-12E524B2D4FB11EBB147002590A77DC0 | Star vs. the Forces of Evil Temp.2 | serie
 portal-AEC763DCB8E411EB9475002590A77DC0 | 22 Contra a Terra | pelicula
