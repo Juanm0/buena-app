@@ -100,7 +100,7 @@ portal-2CE9BFFEDB3211EB90FCE03F497BB53A | Lutando Contra Fantasmas Temp.1 | seri
 portal-D85AF52564B811ECB456001E6748F743 | Don't Look Up | pelicula
 portal-50F4C2CC35DF11EC812100E053440A03 | Doctor Foster Temp.1 | serie
 portal-EE90A3B70C7C11ECB12F001E6748F743 | Perigo Real e Imediato | pelicula
-portal-5C6F04E690EE11EB8A9AE03F497BB53A | Shin seiki evangerion Temp.1 | serie
+portal-DBC41625C8674E26B89E3FAB615364CD | Evangelion | serie | 1997
 portal-E284D5DC7E4711EA9720002590E815C3 | Circle | pelicula
 portal-85AFAE782E3211ECB865E03F497BB53A | Quantico Temp.1 | serie
 portal-2E345B200BE24DCF804D05580EF1B298 | Best. Christmas. Ever! | pelicula
