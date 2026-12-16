@@ -115,6 +115,48 @@ http://158.172.155.130:8000/play/a09y/index.m3u8
 #XUPER-PENDING
 #EXTINF:-1 tvg-id="argentina-liga1-max" tvg-name="Liga1 MAX" tvg-logo="" group-title="Deportes",Liga1 MAX
 #XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-cartoon-network" tvg-name="Cartoon Network" tvg-logo="https://imgs.search.brave.com/rJYWuYjX_UJ92NKtzHiT-ivtH_elWgA1qgpfSj3N2SM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/cy13b3JsZC5uZXQv/d3AtY29udGVudC91/cGxvYWRzLzIwMjEv/MDkvQ2FydG9vbi1O/ZXR3b3JrLVN5bWJv/bC01MDB4MjgxLnBu/Zw" group-title="Infantiles",Cartoon Network
+http://177.234.218.66:8084/play/a08p/index.m3u8
+#EXTINF:-1 tvg-id="argentina-cartoonito" tvg-name="Cartoonito" tvg-logo="https://imgs.search.brave.com/VlxdSCgUf7FOXQIOjWzPlc4eE8MkGaOIFeuNZ-yZe2M/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wbGF5/LWxoLmdvb2dsZXVz/ZXJjb250ZW50LmNv/bS9PRERjXzlmT2pT/VEhjcnJrWGk4Vlk3/M1VNQnJ5dnJuY1VR/MFZnUXp3SjhfNnV0/Y2NNUnVLNC1LT1Z5/Z0lMMHpsejBNU0k4/NzgtZ3RLcnBLd2RM/ZUZNUT13MjQwLWg0/ODA" group-title="Infantiles",Cartoonito
+http://177.234.218.66:8084/play/a08h/index.m3u8
+#EXTINF:-1 tvg-id="argentina-disney-channel" tvg-name="Disney Channel" tvg-logo="https://imgs.search.brave.com/QmT85bAYGmO7DJn52xhJJntY4Gq5aWHZVHaZ5YyyURE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/aG9sbHl3b29kcmVw/b3J0ZXIuY29tL3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDE0LzA1/L2Rpc25leV9jaGFu/bmVsX2xvZ29fYV9s/LmpwZz93PTIwMDAm/aD0xMTI2JmNyb3A9/MQ" group-title="Infantiles",Disney Channel
+http://190.14.10.19:16000/play/a06z/index.m3u8
+#EXTINF:-1 tvg-id="argentina-disney-junior" tvg-name="Disney Junior" tvg-logo="https://imgs.search.brave.com/ZFnClY5JmMoNGrD2sztEd_yoBsKCoA3-b8oTqA4kNtI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/cy13b3JsZC5uZXQv/d3AtY29udGVudC91/cGxvYWRzLzIwMjIv/MDIvRGlzbmV5LUp1/bmlvci1Mb2dvLTUw/MHgyODEuanBn" group-title="Infantiles",Disney Junior
+http://190.108.83.69:8000/play/a025/index.m3u8
+#EXTINF:-1 tvg-id="argentina-discovery-kids" tvg-name="Discovery Kids" tvg-logo="https://imgs.search.brave.com/GjgpWxvPMb2Nx1mSGVBZbJH15KNppJzZcOKGk1ogDLc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90aHVt/Yi53aWtpbWVkaWEu/b3JnL3dpa2lwZWRp/YS9jb21tb25zL3Ro/dW1iL2IvYjgvRGlz/Y292ZXJ5X0tpZHNf/TEFfMjAyMV93b3Jk/bWFyay5wbmcvMjUw/cHgtRGlzY292ZXJ5/X0tpZHNfTEFfMjAy/MV93b3JkbWFyay5w/bmc_dXRtX3NvdXJj/ZT1wdC53aWtpcGVk/aWEub3JnJnV0bV9j/YW1wYWlnbj1wYXJz/ZXImdXRtX2NvbnRl/bnQ9dGh1bWJuYWls" group-title="Infantiles",Discovery Kids
+http://181.224.200.5:2277/play/a00o/index.m3u8
+#EXTINF:-1 tvg-id="argentina-nickelodeon" tvg-name="Nickelodeon" tvg-logo="https://imgs.search.brave.com/TQ49PcS4LO0nZHiagQeACTrDemHLyGqmcL83hEPGxwY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90aHVt/Yi53aWtpbWVkaWEu/b3JnL3dpa2lwZWRp/YS9jb21tb25zL3Ro/dW1iLzcvNzEvTmlj/a2Vsb2Rlb25fMjAy/M19sb2dvLnN2Zy85/NjBweC1OaWNrZWxv/ZGVvbl8yMDIzX2xv/Z28uc3ZnLnBuZz91/dG1fc291cmNlPWVz/Lndpa2lwZWRpYS5v/cmcmdXRtX2NhbXBh/aWduPWluZGV4JnV0/bV9jb250ZW50PXRo/dW1ibmFpbA" group-title="Infantiles",Nickelodeon
+http://190.108.91.206:9050/play/a0a5/index.m3u8
+#EXTINF:-1 tvg-id="argentina-nick-jr" tvg-name="Nick Jr." tvg-logo="https://imgs.search.brave.com/V4uineqS1d89pCfjntdH4ga4MV9--tOpZ_EHlT-nKTU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/YnJhbmRmZXRjaC5p/by9pZFAweGRMSXZ0/L3RoZW1lL2Rhcmsv/bG9nby5zdmc_Yz0x/YnhpZDY0TXVwN2Fj/emV3U0FZTVgmdD0x/NzkzNzMxMzcxMDI5" group-title="Infantiles",Nick Jr.
+https://streaming.onnethn.com/NICK_JR/playlist.m3u8
+#EXTINF:-1 tvg-id="argentina-ztv-kids" tvg-name="ZTV Kids" tvg-logo="https://imgs.search.brave.com/QhOaAfrkkXRj_KFT1C_Kbs18_djONPwjNujFawV8omA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9taXIt/czMtY2RuLWNmLmJl/aGFuY2UubmV0L3By/b2plY3RzLzQwNC84/Nzk1ODUzLjU0Nzk0/MThkNzAxNWUucG5n" group-title="Infantiles",ZTV Kids
+http://181.78.121.15:8000/play/a00a/index.m3u8
+#EXTINF:-1 tvg-id="xpc-discovery-kids" tvg-name="Discovery Kids" tvg-logo="https://i.imgur.com/0iNQvoL.png" group-title="Infantiles",Discovery Kids
+http://179.1.199.50:9000/play/a00s/index.m3u8
+#EXTINF:-1 tvg-id="xpc-cartoonito" tvg-name="Cartoonito" tvg-logo="https://imgs.search.brave.com/VlxdSCgUf7FOXQIOjWzPlc4eE8MkGaOIFeuNZ-yZe2M/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wbGF5/LWxoLmdvb2dsZXVz/ZXJjb250ZW50LmNv/bS9PRERjXzlmT2pT/VEhjcnJrWGk4Vlk3/M1VNQnJ5dnJuY1VR/MFZnUXp3SjhfNnV0/Y2NNUnVLNC1LT1Z5/Z0lMMHpsejBNU0k4/NzgtZ3RLcnBLd2RM/ZUZNUT13MjQwLWg0/ODA" group-title="Infantiles",Cartoonito
+http://179.1.199.50:9000/play/a05r/index.m3u8
+#EXTINF:-1 tvg-id="xpc-3abn-kids" tvg-name="3ABN Kids" tvg-logo="https://i.imgur.com/z3npqO1.png" group-title="Infantiles",3ABN Kids
+https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="xpc-detective-conan" tvg-name="Detective Conan" tvg-logo="https://imgs.search.brave.com/J1a1aAC-hghFkXgCHp2a_1jUR9_a_h54frQ38Obyxxk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy9h/L2E0L0RldGVjdGl2/ZV9jb25hbl9sb2dv/X2ludGVybmF6aW9u/YWxlLnBuZw" group-title="Infantiles",Detective Conan
+https://jmp2.uk/plu-629a066860ef810008267b70.m3u8
+#EXTINF:-1 tvg-id="xpc-disney-jr-latin-america" tvg-name="Disney Jr. Latin America" tvg-logo="https://imgs.search.brave.com/ZFnClY5JmMoNGrD2sztEd_yoBsKCoA3-b8oTqA4kNtI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/cy13b3JsZC5uZXQv/d3AtY29udGVudC91/cGxvYWRzLzIwMjIv/MDIvRGlzbmV5LUp1/bmlvci1Mb2dvLTUw/MHgyODEuanBn" group-title="Infantiles",Disney Jr. Latin America
+http://190.14.10.19:16000/play/a02d/index.m3u8
+#EXTINF:-1 tvg-id="xpc-extrema-kids-tv" tvg-name="Extrema Kids TV" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3027-294x165-FFFFFF.jpg" group-title="Infantiles",Extrema Kids TV
+https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8
+#EXTINF:-1 tvg-id="xpc-metv-toons" tvg-name="MeTV Toons" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/MeTV_Toons.png/250px-MeTV_Toons.png" group-title="Infantiles",MeTV Toons
+https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8
+#EXTINF:-1 tvg-id="xpc-mr-bean-animated-es" tvg-name="Mr Bean Animated ES" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" group-title="Infantiles",Mr Bean Animated ES
+https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8
+#EXTINF:-1 tvg-id="xpc-plim-plim" tvg-name="Plim Plim" tvg-logo="https://i.imgur.com/MYc8srh.png" group-title="Infantiles",Plim Plim
+http://45.70.168.162:1503/play/a02a/index.m3u8
+#EXTINF:-1 tvg-id="xpc-tooncast" tvg-name="Tooncast" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="Infantiles",Tooncast
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
+#EXTINF:-1 tvg-id="xpc-xtrema-cartoons" tvg-name="Xtrema Cartoons" tvg-logo="https://i.imgur.com/X2d8y4e.png" group-title="Infantiles",Xtrema Cartoons
+https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
+#EXTINF:-1 tvg-id="argentina-pakapaka" tvg-name="Pakapaka" tvg-logo="https://imgs.search.brave.com/a4mlpMIIh4QYq6k5wyW96M9FKnY6f959zHe3JCJUYeE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/d2lrLmNvbS9jb250/ZW50L3VwbG9hZHMv/aW1hZ2VzL3Bha2Et/cGFrYTEyNzIubG9n/b3dpay5jb20ud2Vi/cA" group-title="Infantiles",Pakapaka
+http://138.59.227.20:8000/play/a05t/index.m3u8
+#EXTINF:-1 tvg-id="xpc-adult-swim" tvg-name="Adult Swim" tvg-logo="https://imgs.search.brave.com/vcvvWGqT2ZUCpUQBB1wFMoj6PZ3JvONk7-DEB8YwSWQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvaGQvYWR1/bHQtc3dpbS0zOGFo/aWY3aTZhcW4xcGJn/LmpwZw" group-title="Infantiles",Adult Swim
+http://177.234.218.66:8084/play/a09g/index.m3u8
 #EXTINF:-1 tvg-id="argentina-discovery-channel" tvg-name="Discovery Channel" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/catalogue/discoverychannellatinamerica-us.png" group-title="Documentales",Discovery Channel
 http://138.59.177.78:9999/play/a09p/index.m3u8
 #EXTINF:-1 tvg-id="argentina-discovery-world" tvg-name="Discovery World" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/739683f8f16d.png" group-title="Documentales",Discovery World
@@ -246,48 +288,6 @@ https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
 #EXTINF:-1 tvg-id="argentina-univision" tvg-name="UnivisiÃ³n" tvg-logo="" group-title="Estados Unidos",UnivisiÃ³n
 #XUPER-PENDING
 #EXTINF:-1 tvg-id="argentina-adult-swim" tvg-name="Adult Swim" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/5054e465a674.png" group-title="Entretenimiento",Adult Swim
-http://177.234.218.66:8084/play/a09g/index.m3u8
-#EXTINF:-1 tvg-id="argentina-cartoon-network" tvg-name="Cartoon Network" tvg-logo="https://imgs.search.brave.com/rJYWuYjX_UJ92NKtzHiT-ivtH_elWgA1qgpfSj3N2SM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/cy13b3JsZC5uZXQv/d3AtY29udGVudC91/cGxvYWRzLzIwMjEv/MDkvQ2FydG9vbi1O/ZXR3b3JrLVN5bWJv/bC01MDB4MjgxLnBu/Zw" group-title="Infantiles",Cartoon Network
-http://177.234.218.66:8084/play/a08p/index.m3u8
-#EXTINF:-1 tvg-id="argentina-cartoonito" tvg-name="Cartoonito" tvg-logo="https://imgs.search.brave.com/VlxdSCgUf7FOXQIOjWzPlc4eE8MkGaOIFeuNZ-yZe2M/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wbGF5/LWxoLmdvb2dsZXVz/ZXJjb250ZW50LmNv/bS9PRERjXzlmT2pT/VEhjcnJrWGk4Vlk3/M1VNQnJ5dnJuY1VR/MFZnUXp3SjhfNnV0/Y2NNUnVLNC1LT1Z5/Z0lMMHpsejBNU0k4/NzgtZ3RLcnBLd2RM/ZUZNUT13MjQwLWg0/ODA" group-title="Infantiles",Cartoonito
-http://177.234.218.66:8084/play/a08h/index.m3u8
-#EXTINF:-1 tvg-id="argentina-disney-channel" tvg-name="Disney Channel" tvg-logo="https://imgs.search.brave.com/QmT85bAYGmO7DJn52xhJJntY4Gq5aWHZVHaZ5YyyURE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/aG9sbHl3b29kcmVw/b3J0ZXIuY29tL3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDE0LzA1/L2Rpc25leV9jaGFu/bmVsX2xvZ29fYV9s/LmpwZz93PTIwMDAm/aD0xMTI2JmNyb3A9/MQ" group-title="Infantiles",Disney Channel
-http://190.14.10.19:16000/play/a06z/index.m3u8
-#EXTINF:-1 tvg-id="argentina-disney-junior" tvg-name="Disney Junior" tvg-logo="https://imgs.search.brave.com/ZFnClY5JmMoNGrD2sztEd_yoBsKCoA3-b8oTqA4kNtI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/cy13b3JsZC5uZXQv/d3AtY29udGVudC91/cGxvYWRzLzIwMjIv/MDIvRGlzbmV5LUp1/bmlvci1Mb2dvLTUw/MHgyODEuanBn" group-title="Infantiles",Disney Junior
-http://190.108.83.69:8000/play/a025/index.m3u8
-#EXTINF:-1 tvg-id="argentina-discovery-kids" tvg-name="Discovery Kids" tvg-logo="https://imgs.search.brave.com/GjgpWxvPMb2Nx1mSGVBZbJH15KNppJzZcOKGk1ogDLc/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90aHVt/Yi53aWtpbWVkaWEu/b3JnL3dpa2lwZWRp/YS9jb21tb25zL3Ro/dW1iL2IvYjgvRGlz/Y292ZXJ5X0tpZHNf/TEFfMjAyMV93b3Jk/bWFyay5wbmcvMjUw/cHgtRGlzY292ZXJ5/X0tpZHNfTEFfMjAy/MV93b3JkbWFyay5w/bmc_dXRtX3NvdXJj/ZT1wdC53aWtpcGVk/aWEub3JnJnV0bV9j/YW1wYWlnbj1wYXJz/ZXImdXRtX2NvbnRl/bnQ9dGh1bWJuYWls" group-title="Infantiles",Discovery Kids
-http://181.224.200.5:2277/play/a00o/index.m3u8
-#EXTINF:-1 tvg-id="argentina-nickelodeon" tvg-name="Nickelodeon" tvg-logo="https://imgs.search.brave.com/TQ49PcS4LO0nZHiagQeACTrDemHLyGqmcL83hEPGxwY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90aHVt/Yi53aWtpbWVkaWEu/b3JnL3dpa2lwZWRp/YS9jb21tb25zL3Ro/dW1iLzcvNzEvTmlj/a2Vsb2Rlb25fMjAy/M19sb2dvLnN2Zy85/NjBweC1OaWNrZWxv/ZGVvbl8yMDIzX2xv/Z28uc3ZnLnBuZz91/dG1fc291cmNlPWVz/Lndpa2lwZWRpYS5v/cmcmdXRtX2NhbXBh/aWduPWluZGV4JnV0/bV9jb250ZW50PXRo/dW1ibmFpbA" group-title="Infantiles",Nickelodeon
-http://190.108.91.206:9050/play/a0a5/index.m3u8
-#EXTINF:-1 tvg-id="argentina-nick-jr" tvg-name="Nick Jr." tvg-logo="https://imgs.search.brave.com/V4uineqS1d89pCfjntdH4ga4MV9--tOpZ_EHlT-nKTU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/YnJhbmRmZXRjaC5p/by9pZFAweGRMSXZ0/L3RoZW1lL2Rhcmsv/bG9nby5zdmc_Yz0x/YnhpZDY0TXVwN2Fj/emV3U0FZTVgmdD0x/NzkzNzMxMzcxMDI5" group-title="Infantiles",Nick Jr.
-https://streaming.onnethn.com/NICK_JR/playlist.m3u8
-#EXTINF:-1 tvg-id="argentina-ztv-kids" tvg-name="ZTV Kids" tvg-logo="https://imgs.search.brave.com/QhOaAfrkkXRj_KFT1C_Kbs18_djONPwjNujFawV8omA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9taXIt/czMtY2RuLWNmLmJl/aGFuY2UubmV0L3By/b2plY3RzLzQwNC84/Nzk1ODUzLjU0Nzk0/MThkNzAxNWUucG5n" group-title="Infantiles",ZTV Kids
-http://181.78.121.15:8000/play/a00a/index.m3u8
-#EXTINF:-1 tvg-id="xpc-discovery-kids" tvg-name="Discovery Kids" tvg-logo="https://i.imgur.com/0iNQvoL.png" group-title="Infantiles",Discovery Kids
-http://179.1.199.50:9000/play/a00s/index.m3u8
-#EXTINF:-1 tvg-id="xpc-cartoonito" tvg-name="Cartoonito" tvg-logo="https://imgs.search.brave.com/VlxdSCgUf7FOXQIOjWzPlc4eE8MkGaOIFeuNZ-yZe2M/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wbGF5/LWxoLmdvb2dsZXVz/ZXJjb250ZW50LmNv/bS9PRERjXzlmT2pT/VEhjcnJrWGk4Vlk3/M1VNQnJ5dnJuY1VR/MFZnUXp3SjhfNnV0/Y2NNUnVLNC1LT1Z5/Z0lMMHpsejBNU0k4/NzgtZ3RLcnBLd2RM/ZUZNUT13MjQwLWg0/ODA" group-title="Infantiles",Cartoonito
-http://179.1.199.50:9000/play/a05r/index.m3u8
-#EXTINF:-1 tvg-id="xpc-3abn-kids" tvg-name="3ABN Kids" tvg-logo="https://i.imgur.com/z3npqO1.png" group-title="Infantiles",3ABN Kids
-https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="xpc-detective-conan" tvg-name="Detective Conan" tvg-logo="https://imgs.search.brave.com/J1a1aAC-hghFkXgCHp2a_1jUR9_a_h54frQ38Obyxxk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy9h/L2E0L0RldGVjdGl2/ZV9jb25hbl9sb2dv/X2ludGVybmF6aW9u/YWxlLnBuZw" group-title="Infantiles",Detective Conan
-https://jmp2.uk/plu-629a066860ef810008267b70.m3u8
-#EXTINF:-1 tvg-id="xpc-disney-jr-latin-america" tvg-name="Disney Jr. Latin America" tvg-logo="https://imgs.search.brave.com/ZFnClY5JmMoNGrD2sztEd_yoBsKCoA3-b8oTqA4kNtI/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/cy13b3JsZC5uZXQv/d3AtY29udGVudC91/cGxvYWRzLzIwMjIv/MDIvRGlzbmV5LUp1/bmlvci1Mb2dvLTUw/MHgyODEuanBn" group-title="Infantiles",Disney Jr. Latin America
-http://190.14.10.19:16000/play/a02d/index.m3u8
-#EXTINF:-1 tvg-id="xpc-extrema-kids-tv" tvg-name="Extrema Kids TV" tvg-logo="https://www.vivalivetv.com/public/files/shows/0/1/3027-294x165-FFFFFF.jpg" group-title="Infantiles",Extrema Kids TV
-https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8
-#EXTINF:-1 tvg-id="xpc-metv-toons" tvg-name="MeTV Toons" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/MeTV_Toons.png/250px-MeTV_Toons.png" group-title="Infantiles",MeTV Toons
-https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8
-#EXTINF:-1 tvg-id="xpc-mr-bean-animated-es" tvg-name="Mr Bean Animated ES" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png" group-title="Infantiles",Mr Bean Animated ES
-https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8
-#EXTINF:-1 tvg-id="xpc-plim-plim" tvg-name="Plim Plim" tvg-logo="https://i.imgur.com/MYc8srh.png" group-title="Infantiles",Plim Plim
-http://45.70.168.162:1503/play/a02a/index.m3u8
-#EXTINF:-1 tvg-id="xpc-tooncast" tvg-name="Tooncast" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="Infantiles",Tooncast
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
-#EXTINF:-1 tvg-id="xpc-xtrema-cartoons" tvg-name="Xtrema Cartoons" tvg-logo="https://i.imgur.com/X2d8y4e.png" group-title="Infantiles",Xtrema Cartoons
-https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
-#EXTINF:-1 tvg-id="argentina-pakapaka" tvg-name="Pakapaka" tvg-logo="https://imgs.search.brave.com/a4mlpMIIh4QYq6k5wyW96M9FKnY6f959zHe3JCJUYeE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/d2lrLmNvbS9jb250/ZW50L3VwbG9hZHMv/aW1hZ2VzL3Bha2Et/cGFrYTEyNzIubG9n/b3dpay5jb20ud2Vi/cA" group-title="Infantiles",Pakapaka
-http://138.59.227.20:8000/play/a05t/index.m3u8
-#EXTINF:-1 tvg-id="xpc-adult-swim" tvg-name="Adult Swim" tvg-logo="https://imgs.search.brave.com/vcvvWGqT2ZUCpUQBB1wFMoj6PZ3JvONk7-DEB8YwSWQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvaGQvYWR1/bHQtc3dpbS0zOGFo/aWY3aTZhcW4xcGJn/LmpwZw" group-title="Infantiles",Adult Swim
 http://177.234.218.66:8084/play/a09g/index.m3u8
 #EXTINF:-1 tvg-id="argentina-quiero-musica" tvg-name="Quiero MÃºsica" tvg-logo="" group-title="MÃºsica",Quiero MÃºsica
 #XUPER-PENDING
