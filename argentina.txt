@@ -261,7 +261,7 @@ http://181.224.200.5:2277/play/a00o/index.m3u8
 http://190.108.91.206:9050/play/a0a5/index.m3u8
 #EXTINF:-1 tvg-id="argentina-nick-jr" tvg-name="Nick Jr." tvg-logo="https://imgs.search.brave.com/V4uineqS1d89pCfjntdH4ga4MV9--tOpZ_EHlT-nKTU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/YnJhbmRmZXRjaC5p/by9pZFAweGRMSXZ0/L3RoZW1lL2Rhcmsv/bG9nby5zdmc_Yz0x/YnhpZDY0TXVwN2Fj/emV3U0FZTVgmdD0x/NzkzNzMxMzcxMDI5" group-title="Infantiles",Nick Jr.
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
-#EXTINF:-1 tvg-id="argentina-pakapaka" tvg-name="Pakapaka" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Paka-Paka-2025.svg/1920px-Paka-Paka-2025.svg.png" group-title="Infantiles",Pakapaka
+#EXTINF:-1 tvg-id="argentina-pakapaka" tvg-name="Pakapaka" tvg-logo="https://imgs.search.brave.com/a4mlpMIIh4QYq6k5wyW96M9FKnY6f959zHe3JCJUYeE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/d2lrLmNvbS9jb250/ZW50L3VwbG9hZHMv/aW1hZ2VzL3Bha2Et/cGFrYTEyNzIubG9n/b3dpay5jb20ud2Vi/cA" group-title="Infantiles",Pakapaka
 https://contar1.c.s73cdn.net/fac2e653-.../master_1280x720_2200k.m3u8
 #EXTINF:-1 tvg-id="argentina-ztv-kids" tvg-name="ZTV Kids" tvg-logo="https://imgs.search.brave.com/QhOaAfrkkXRj_KFT1C_Kbs18_djONPwjNujFawV8omA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9taXIt/czMtY2RuLWNmLmJl/aGFuY2UubmV0L3By/b2plY3RzLzQwNC84/Nzk1ODUzLjU0Nzk0/MThkNzAxNWUucG5n" group-title="Infantiles",ZTV Kids
 http://181.78.121.15:8000/play/a00a/index.m3u8
