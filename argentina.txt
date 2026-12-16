@@ -285,8 +285,6 @@ http://45.70.168.162:1503/play/a02a/index.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
 #EXTINF:-1 tvg-id="xpc-xtrema-cartoons" tvg-name="Xtrema Cartoons" tvg-logo="https://i.imgur.com/X2d8y4e.png" group-title="Infantiles",Xtrema Cartoons
 https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
-#EXTINF:-1 tvg-id="xpc-you-man-cartoon-channel" tvg-name="You Man Cartoon Channel" tvg-logo="https://i.imgur.com/GZInf2W.png" group-title="Infantiles",You Man Cartoon Channel
-http://183.207.249.15/PLTV/4/224/3221225933/index.m3u8
 #EXTINF:-1 tvg-id="argentina-pakapaka" tvg-name="Pakapaka" tvg-logo="https://imgs.search.brave.com/a4mlpMIIh4QYq6k5wyW96M9FKnY6f959zHe3JCJUYeE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/d2lrLmNvbS9jb250/ZW50L3VwbG9hZHMv/aW1hZ2VzL3Bha2Et/cGFrYTEyNzIubG9n/b3dpay5jb20ud2Vi/cA" group-title="Infantiles",Pakapaka
 http://138.59.227.20:8000/play/a05t/index.m3u8
 #EXTINF:-1 tvg-id="xpc-adult-swim" tvg-name="Adult Swim" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/5054e465a674.png" group-title="Infantiles",Adult Swim
