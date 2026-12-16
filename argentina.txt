@@ -263,7 +263,7 @@ http://190.108.91.206:9050/play/a0a5/index.m3u8
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
 #EXTINF:-1 tvg-id="argentina-pakapaka" tvg-name="Pakapaka" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Paka-Paka-2025.svg/1920px-Paka-Paka-2025.svg.png" group-title="Infantiles",Pakapaka
 http://138.59.227.20:8000/play/a05t/index.m3u8
-#EXTINF:-1 tvg-id="argentina-ztv-kids" tvg-name="ZTV Kids" tvg-logo="" group-title="Infantiles",ZTV Kids
+#EXTINF:-1 tvg-id="argentina-ztv-kids" tvg-name="ZTV Kids" tvg-logo="https://imgs.search.brave.com/QhOaAfrkkXRj_KFT1C_Kbs18_djONPwjNujFawV8omA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9taXIt/czMtY2RuLWNmLmJl/aGFuY2UubmV0L3By/b2plY3RzLzQwNC84/Nzk1ODUzLjU0Nzk0/MThkNzAxNWUucG5n" group-title="Infantiles",ZTV Kids
 http://181.78.121.15:8000/play/a00a/index.m3u8
 #EXTINF:-1 tvg-id="argentina-max-anime" tvg-name="MAX Anime" tvg-logo="" group-title="Infantiles",MAX Anime
 https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8
