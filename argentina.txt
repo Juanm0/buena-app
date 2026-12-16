@@ -261,8 +261,6 @@ http://181.224.200.5:2277/play/a00o/index.m3u8
 http://190.108.91.206:9050/play/a0a5/index.m3u8
 #EXTINF:-1 tvg-id="argentina-nick-jr" tvg-name="Nick Jr." tvg-logo="https://imgs.search.brave.com/V4uineqS1d89pCfjntdH4ga4MV9--tOpZ_EHlT-nKTU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/YnJhbmRmZXRjaC5p/by9pZFAweGRMSXZ0/L3RoZW1lL2Rhcmsv/bG9nby5zdmc_Yz0x/YnhpZDY0TXVwN2Fj/emV3U0FZTVgmdD0x/NzkzNzMxMzcxMDI5" group-title="Infantiles",Nick Jr.
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
-#EXTINF:-1 tvg-id="argentina-dreamworks" tvg-name="DreamWorks" tvg-logo="" group-title="Infantiles",DreamWorks
-http://181.78.14.26:4000/play/a047/index.m3u8
 #EXTINF:-1 tvg-id="argentina-pakapaka" tvg-name="Pakapaka" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Paka-Paka-2025.svg/1920px-Paka-Paka-2025.svg.png" group-title="Infantiles",Pakapaka
 http://138.59.227.20:8000/play/a05t/index.m3u8
 #EXTINF:-1 tvg-id="argentina-ztv-kids" tvg-name="ZTV Kids" tvg-logo="" group-title="Infantiles",ZTV Kids
