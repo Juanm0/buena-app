@@ -199,8 +199,8 @@ http://srv3.zcast.com.br/sim1al5/sim1al5/playlist.m3u8
 http://srv3.zcast.com.br/sim6al10/sim6al10/playlist.m3u8
 #EXTINF:-1 tvg-id="argentina-comedy-central" tvg-name="Comedy Central" tvg-logo="" group-title="Entretenimiento",Comedy Central
 #XUPER-PENDING
-#EXTINF:-1 tvg-id="argentina-telemundo-internacional" tvg-name="Telemundo Internacional" tvg-logo="" group-title="Entretenimiento",Telemundo Internacional
-#XUPER-PENDING
+#EXTINF:-1 tvg-id="Primired" tvg-name="Primired" tvg-logo="" group-title="Entretenimiento",Primired
+https://cdn.global.elektamedia.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-id="argentina-ae" tvg-name="AE" tvg-logo="" group-title="Entretenimiento",AE
 #XUPER-PENDING
 #EXTINF:-1 tvg-id="argentina-cinecanal" tvg-name="Cinecanal" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/c8528fe169b9.png" group-title="Entretenimiento",Cinecanal
