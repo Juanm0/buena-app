@@ -287,7 +287,7 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
 https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
 #EXTINF:-1 tvg-id="argentina-pakapaka" tvg-name="Pakapaka" tvg-logo="https://imgs.search.brave.com/a4mlpMIIh4QYq6k5wyW96M9FKnY6f959zHe3JCJUYeE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/d2lrLmNvbS9jb250/ZW50L3VwbG9hZHMv/aW1hZ2VzL3Bha2Et/cGFrYTEyNzIubG9n/b3dpay5jb20ud2Vi/cA" group-title="Infantiles",Pakapaka
 http://138.59.227.20:8000/play/a05t/index.m3u8
-#EXTINF:-1 tvg-id="xpc-adult-swim" tvg-name="Adult Swim" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/5054e465a674.png" group-title="Infantiles",Adult Swim
+#EXTINF:-1 tvg-id="xpc-adult-swim" tvg-name="Adult Swim" tvg-logo="https://imgs.search.brave.com/vcvvWGqT2ZUCpUQBB1wFMoj6PZ3JvONk7-DEB8YwSWQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvaGQvYWR1/bHQtc3dpbS0zOGFo/aWY3aTZhcW4xcGJn/LmpwZw" group-title="Infantiles",Adult Swim
 http://177.234.218.66:8084/play/a09g/index.m3u8
 #EXTINF:-1 tvg-id="argentina-quiero-musica" tvg-name="Quiero MÃºsica" tvg-logo="" group-title="MÃºsica",Quiero MÃºsica
 #XUPER-PENDING
