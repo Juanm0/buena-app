@@ -261,8 +261,6 @@ http://181.224.200.5:2277/play/a00o/index.m3u8
 http://190.108.91.206:9050/play/a0a5/index.m3u8
 #EXTINF:-1 tvg-id="argentina-nick-jr" tvg-name="Nick Jr." tvg-logo="https://imgs.search.brave.com/V4uineqS1d89pCfjntdH4ga4MV9--tOpZ_EHlT-nKTU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/YnJhbmRmZXRjaC5p/by9pZFAweGRMSXZ0/L3RoZW1lL2Rhcmsv/bG9nby5zdmc_Yz0x/YnhpZDY0TXVwN2Fj/emV3U0FZTVgmdD0x/NzkzNzMxMzcxMDI5" group-title="Infantiles",Nick Jr.
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
-#EXTINF:-1 tvg-id="argentina-pakapaka" tvg-name="Pakapaka" tvg-logo="https://imgs.search.brave.com/a4mlpMIIh4QYq6k5wyW96M9FKnY6f959zHe3JCJUYeE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/d2lrLmNvbS9jb250/ZW50L3VwbG9hZHMv/aW1hZ2VzL3Bha2Et/cGFrYTEyNzIubG9n/b3dpay5jb20ud2Vi/cA" group-title="Infantiles",Pakapaka
-https://contar1.c.s73cdn.net/fac2e653-.../master_1280x720_2200k.m3u8
 #EXTINF:-1 tvg-id="argentina-ztv-kids" tvg-name="ZTV Kids" tvg-logo="https://imgs.search.brave.com/QhOaAfrkkXRj_KFT1C_Kbs18_djONPwjNujFawV8omA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9taXIt/czMtY2RuLWNmLmJl/aGFuY2UubmV0L3By/b2plY3RzLzQwNC84/Nzk1ODUzLjU0Nzk0/MThkNzAxNWUucG5n" group-title="Infantiles",ZTV Kids
 http://181.78.121.15:8000/play/a00a/index.m3u8
 #EXTINF:-1 tvg-id="xpc-discovery-kids" tvg-name="Discovery Kids" tvg-logo="https://i.imgur.com/0iNQvoL.png" group-title="Infantiles",Discovery Kids
@@ -327,8 +325,6 @@ https://jmp2.uk/plu-5c5c2b9d8002db3c3e0b1c6d.m3u8
 https://live20.bozztv.com/giatvplayout7/giatv-210780/index.m3u8
 #EXTINF:-1 tvg-id="xpc-solnce" tvg-name="Solnce" tvg-logo="https://i.imgur.com/HCefxaK.png" group-title="Infantiles",Solnce
 http://31.148.48.15/Solnce/index.m3u8
-#EXTINF:-1 tvg-id="xpc-spacetoon-arabic" tvg-name="Spacetoon Arabic" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/2b/Spacetoon_logo.png" group-title="Infantiles",Spacetoon Arabic
-https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
 #EXTINF:-1 tvg-id="xpc-spacetoon-turkey" tvg-name="Spacetoon Turkey" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/2/2b/Spacetoon_logo.png" group-title="Infantiles",Spacetoon Turkey
 https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8
 #EXTINF:-1 tvg-id="xpc-sx3" tvg-name="SX3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/SX3_logo.svg/960px-SX3_logo.svg.png" group-title="Infantiles",SX3
@@ -343,8 +339,6 @@ https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8
 http://live-saha.cdnvideo.ru/saha/tooky/playlist.m3u8
 #EXTINF:-1 tvg-id="xpc-tooncast" tvg-name="Tooncast" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="Infantiles",Tooncast
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
-#EXTINF:-1 tvg-id="xpc-tooncast-brazil" tvg-name="Tooncast Brazil" tvg-logo="https://i.imgur.com/3yXRbQy.png" group-title="Infantiles",Tooncast Brazil
-http://170.83.16.50/TOONCAST/index.m3u8
 #EXTINF:-1 tvg-id="xpc-wow-kidz" tvg-name="WOW Kidz" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/mjvezt.png" group-title="Infantiles",WOW Kidz
 https://yuppparoriglin.akamaized.net/181224/smil:wowkidzhindi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 #EXTINF:-1 tvg-id="xpc-wow-kidz-tamil" tvg-name="WOW Kidz Tamil" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/mjvezt.png" group-title="Infantiles",WOW Kidz Tamil
@@ -355,6 +349,8 @@ https://yuppparoriglin.akamaized.net/181224/smil:wowkidztelgu.smil/playlist.m3u8
 https://stmv6.voxtvhd.com.br/xtremacartoons/xtremacartoons/playlist.m3u8
 #EXTINF:-1 tvg-id="xpc-you-man-cartoon-channel" tvg-name="You Man Cartoon Channel" tvg-logo="https://i.imgur.com/GZInf2W.png" group-title="Infantiles",You Man Cartoon Channel
 http://183.207.249.15/PLTV/4/224/3221225933/index.m3u8
+#EXTINF:-1 tvg-id="argentina-pakapaka" tvg-name="Pakapaka" tvg-logo="https://imgs.search.brave.com/a4mlpMIIh4QYq6k5wyW96M9FKnY6f959zHe3JCJUYeE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/d2lrLmNvbS9jb250/ZW50L3VwbG9hZHMv/aW1hZ2VzL3Bha2Et/cGFrYTEyNzIubG9n/b3dpay5jb20ud2Vi/cA" group-title="Infantiles",Pakapaka
+http://138.59.227.20:8000/play/a05t/index.m3u8
 #EXTINF:-1 tvg-id="xpc-adult-swim" tvg-name="Adult Swim" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/5054e465a674.png" group-title="Infantiles",Adult Swim
 http://177.234.218.66:8084/play/a09g/index.m3u8
 #EXTINF:-1 tvg-id="argentina-quiero-musica" tvg-name="Quiero MÃºsica" tvg-logo="" group-title="MÃºsica",Quiero MÃºsica
