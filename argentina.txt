@@ -259,7 +259,7 @@ http://190.108.83.69:8000/play/a025/index.m3u8
 http://181.224.200.5:2277/play/a00o/index.m3u8
 #EXTINF:-1 tvg-id="argentina-nickelodeon" tvg-name="Nickelodeon" tvg-logo="https://imgs.search.brave.com/TQ49PcS4LO0nZHiagQeACTrDemHLyGqmcL83hEPGxwY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90aHVt/Yi53aWtpbWVkaWEu/b3JnL3dpa2lwZWRp/YS9jb21tb25zL3Ro/dW1iLzcvNzEvTmlj/a2Vsb2Rlb25fMjAy/M19sb2dvLnN2Zy85/NjBweC1OaWNrZWxv/ZGVvbl8yMDIzX2xv/Z28uc3ZnLnBuZz91/dG1fc291cmNlPWVz/Lndpa2lwZWRpYS5v/cmcmdXRtX2NhbXBh/aWduPWluZGV4JnV0/bV9jb250ZW50PXRo/dW1ibmFpbA" group-title="Infantiles",Nickelodeon
 http://190.108.91.206:9050/play/a0a5/index.m3u8
-#EXTINF:-1 tvg-id="argentina-nick-jr" tvg-name="Nick Jr." tvg-logo="" group-title="Infantiles",Nick Jr.
+#EXTINF:-1 tvg-id="argentina-nick-jr" tvg-name="Nick Jr." tvg-logo="https://imgs.search.brave.com/V4uineqS1d89pCfjntdH4ga4MV9--tOpZ_EHlT-nKTU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jZG4u/YnJhbmRmZXRjaC5p/by9pZFAweGRMSXZ0/L3RoZW1lL2Rhcmsv/bG9nby5zdmc_Yz0x/YnhpZDY0TXVwN2Fj/emV3U0FZTVgmdD0x/NzkzNzMxMzcxMDI5" group-title="Infantiles",Nick Jr.
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
 #EXTINF:-1 tvg-id="argentina-dreamworks" tvg-name="DreamWorks" tvg-logo="" group-title="Infantiles",DreamWorks
 http://181.78.14.26:4000/play/a047/index.m3u8
