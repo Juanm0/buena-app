@@ -287,7 +287,7 @@ https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
 #XUPER-PENDING
 #EXTINF:-1 tvg-id="argentina-univision" tvg-name="UnivisiÃ³n" tvg-logo="" group-title="Estados Unidos",UnivisiÃ³n
 #XUPER-PENDING
-#EXTINF:-1 tvg-id="argentina-adult-swim" tvg-name="Adult Swim" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/5054e465a674.png" group-title="Entretenimiento",Adult Swim
+#EXTINF:-1 tvg-id="argentina-adult-swim2" tvg-name="Adult Swim" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/5054e465a674.png" group-title="Entretenimiento",Adult Swim
 http://177.234.218.66:8084/play/a09g/index.m3u8
 #EXTINF:-1 tvg-id="argentina-quiero-musica" tvg-name="Quiero MÃºsica" tvg-logo="" group-title="MÃºsica",Quiero MÃºsica
 #XUPER-PENDING
