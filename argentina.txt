@@ -267,7 +267,7 @@ http://138.59.227.20:8000/play/a05t/index.m3u8
 http://181.78.121.15:8000/play/a00a/index.m3u8
 #EXTINF:-1 tvg-id="xpc-discovery-kids" tvg-name="Discovery Kids" tvg-logo="https://i.imgur.com/0iNQvoL.png" group-title="Infantiles",Discovery Kids
 http://179.1.199.50:9000/play/a00s/index.m3u8
-#EXTINF:-1 tvg-id="xpc-cartoonito" tvg-name="Cartoonito" tvg-logo="" group-title="Infantiles",Cartoonito
+#EXTINF:-1 tvg-id="xpc-cartoonito" tvg-name="Cartoonito" tvg-logo="https://imgs.search.brave.com/VlxdSCgUf7FOXQIOjWzPlc4eE8MkGaOIFeuNZ-yZe2M/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9wbGF5/LWxoLmdvb2dsZXVz/ZXJjb250ZW50LmNv/bS9PRERjXzlmT2pT/VEhjcnJrWGk4Vlk3/M1VNQnJ5dnJuY1VR/MFZnUXp3SjhfNnV0/Y2NNUnVLNC1LT1Z5/Z0lMMHpsejBNU0k4/NzgtZ3RLcnBLd2RM/ZUZNUT13MjQwLWg0/ODA" group-title="Infantiles",Cartoonito
 http://179.1.199.50:9000/play/a05r/index.m3u8
 #EXTINF:-1 tvg-id="xpc-nick-jr" tvg-name="Nick Jr" tvg-logo="" group-title="Infantiles",Nick Jr
 http://45.170.130.224:8000/play/a03p/index.m3u8
