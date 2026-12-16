@@ -191,6 +191,12 @@ http://45.228.234.9:8000/play/a06g/index.m3u8
 http://15.204.246.24:8080/ElGourmetHD/index.m3u8
 #EXTINF:-1 tvg-id="xpc-adult-swim" tvg-name="Adult Swim" tvg-logo="https://imgs.search.brave.com/vcvvWGqT2ZUCpUQBB1wFMoj6PZ3JvONk7-DEB8YwSWQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvaGQvYWR1/bHQtc3dpbS0zOGFo/aWY3aTZhcW4xcGJn/LmpwZw" group-title="Entretenimiento",Adult Swim
 http://177.234.218.66:8084/play/a09g/index.m3u8
+#EXTINF:-1 tvg-id="simpson-24-7" tvg-name="Los Simpson" tvg-logo="https://imgs.search.brave.com/vcvvWGqT2ZUCpUQBB1wFMoj6PZ3JvONk7-DEB8YwSWQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvaGQvYWR1/bHQtc3dpbS0zOGFo/aWY3aTZhcW4xcGJn/LmpwZw" group-title="Entretenimiento",Los Simpson
+https://183.giatvcdn.com/ssh101/ssh101/simptestnews/playlist.m3u8
+#EXTINF:-1 tvg-id="simpson-24-7-op2" tvg-name="Los Simpson" tvg-logo="https://imgs.search.brave.com/vcvvWGqT2ZUCpUQBB1wFMoj6PZ3JvONk7-DEB8YwSWQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvaGQvYWR1/bHQtc3dpbS0zOGFo/aWY3aTZhcW4xcGJn/LmpwZw" group-title="Entretenimiento",Los Simpson
+http://srv3.zcast.com.br/sim1al5/sim1al5/playlist.m3u8
+#EXTINF:-1 tvg-id="simpson-24-7-op3" tvg-name="Los Simpson" tvg-logo="https://imgs.search.brave.com/vcvvWGqT2ZUCpUQBB1wFMoj6PZ3JvONk7-DEB8YwSWQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93YWxs/cGFwZXJzLmNvbS9p/bWFnZXMvaGQvYWR1/bHQtc3dpbS0zOGFo/aWY3aTZhcW4xcGJn/LmpwZw" group-title="Entretenimiento",Los Simpson
+http://srv3.zcast.com.br/sim6al10/sim6al10/playlist.m3u8
 #EXTINF:-1 tvg-id="argentina-comedy-central" tvg-name="Comedy Central" tvg-logo="" group-title="Entretenimiento",Comedy Central
 #XUPER-PENDING
 #EXTINF:-1 tvg-id="argentina-telemundo-internacional" tvg-name="Telemundo Internacional" tvg-logo="" group-title="Entretenimiento",Telemundo Internacional
