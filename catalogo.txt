@@ -126,6 +126,7 @@ portal-A00ED6DD976949EF87EE0ADAB43E32F3 | El Milagro de la Ruta 34 | pelicula
 #FILA: Apple TV+
 nombre:Pluribus | Pluribus | serie | 2025 | https://image.tmdb.org/t/p/w500/stkYbERuo2YYuay37rYaE41Izyu.jpg
 nombre:Truth Be Told | Truth Be Told | serie | 2019 | https://image.tmdb.org/t/p/w500/3T2TJ61ems7ArVGwb6kiVuKcdUk.jpg
+portal-156EB566466C49FFB16A7850522B7D82 | Way of the Warrior Kid | pelicula | 2026
 nombre:Separación | Separación | serie | 2022 | https://image.tmdb.org/t/p/w500/wrZjYKxObEaWZmjB7scQMYo40o8.jpg
 nombre:Nocturno | Nocturno | serie | 2026 | https://image.tmdb.org/t/p/w500/hLjJbSkmEVXeEjwncDRShZOR4ok.jpg
 nombre:Ted Lasso | Ted Lasso | serie | 2020 | https://image.tmdb.org/t/p/w500/6YUzArR2TElmGMj1HmnnfVlgunL.jpg
