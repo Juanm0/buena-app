@@ -217,8 +217,8 @@ http://srv3.zcast.com.br/sim1al5/sim1al5/playlist.m3u8
 http://srv3.zcast.com.br/sim6al10/sim6al10/playlist.m3u8
 #EXTINF:-1 tvg-id="Primired" tvg-name="Primired" tvg-logo="https://imgs.search.brave.com/fPRyG3h11jjWzSGtxfhthyNdFCxjrHiA7u3ozFkDHqs/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9ibG9n/Z2VyLmdvb2dsZXVz/ZXJjb250ZW50LmNv/bS9pbWcvYi9SMjl2/WjJ4bC9BVnZYc0Vo/RlFkb1BRSGY0VFBG/V3pmcG1zc0t4eDZR/Yk11eUNIT2ZCdEpr/RW00SXJ5Ym5SMVEy/c0ZNS29rc1dyNXVx/N2VSc0xNdFZSSU9p/T2ZYWnQ2T0ZWeHlN/WFViWXRJaV84TUhi/U3drNkhhZVBnWGtQ/R3hjWm9QTXMtMU92/WVdUanJUTm9UVzRD/bEg4VHFNLUxremRY/N212TWllTG41elds/ZFpEbTlPWkd6Tmk0/TUdrby1rNkFqcWMw/UU93anN1alkvczE2/MDAvcHJpbWlyZWRs/Zy5wbmc" group-title="Entretenimiento",Primired
 https://cdn.global.elektamedia.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-id="argentina-comedy-central" tvg-name="Comedy Central" tvg-logo="" group-title="Entretenimiento",Comedy Central
-#XUPER-PENDING
+#EXTINF:-1 tvg-id="argentina-comedy-central" tvg-name="Comedy Central" tvg-logo="https://imgs.search.brave.com/XsoKPUoNmDNcDYDgZ-sCV6BkxDWg12iPcM-ZnOASovA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly8xMDAw/bG9nb3MubmV0L3dw/LWNvbnRlbnQvdXBs/b2Fkcy8yMDIwLzA5/L0NvbWVkeS1DZW50/cmFsLUxvZ28tNTAw/eDMxMy5qcGc" group-title="Entretenimiento",Comedy Central
+http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
 #EXTINF:-1 tvg-id="argentina-ae" tvg-name="AE" tvg-logo="" group-title="Entretenimiento",AE
 #XUPER-PENDING
 #EXTINF:-1 tvg-id="argentina-cinecanal" tvg-name="Cinecanal" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/c8528fe169b9.png" group-title="Entretenimiento",Cinecanal
