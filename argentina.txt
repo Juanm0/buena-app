@@ -76,7 +76,7 @@ http://190.108.91.206:9050/play/a03s/index.m3u8
 #EXTINF:-1 tvg-id="argentina-dsports" tvg-name="DSports" tvg-logo="https://bestleague.pl/img/dsports.webp" group-title="Deportes",DSports
 http://181.78.82.130:8000/play/a0r5/index.m3u8
 #EXTINF:-1 tvg-id="argentina-dsports-2" tvg-name="DSports 2" tvg-logo="https://bestleague.pl/img/dsports.webp" group-title="Deportes",DSports 2
-https://streamxhd1.com/live1.php?stream=dsports2
+http://186.33.57.100:8000/play/a2o3/index.m3u8
 #EXTINF:-1 tvg-id="argentina-dsports-plus" tvg-name="DSports Plus" tvg-logo="https://bestleague.pl/img/dsports.webp" group-title="Deportes",DSports Plus
 https://streamxhd1.com/live1.php?stream=dsportsplus
 #EXTINF:-1 tvg-id="argentina-espn-1" tvg-name="ESPN 1" tvg-logo="https://imgs.search.brave.com/JXTG1VR0MZ0R3QU4evUkSOTeHGnpCck81rnpUuC-Yeg/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4u/c2hvcGlmeS5jb20v/cy9maWxlcy8xLzA1/NTgvNjQxMy8xNzY0/L2ZpbGVzL0VTUE5f/TG9nb19EZXNpZ25f/SGlzdG9yeV9Fdm9s/dXRpb25fMl8xMDI0/eDEwMjQuanBnP3Y9/MTY5NDA5ODg1NQ" group-title="Deportes",ESPN 1
