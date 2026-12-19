@@ -62,7 +62,7 @@ https://stream04.xyz/libre/live1.php?stream=disney21
 #EXTINF:-1 tvg-id="riverhoy-op5" tvg-name="River vs Belgrano (Opción 5)" tvg-logo="https://imgs.search.brave.com/fqbwbj0yM6gRMue6P4-oOBYsMEX-V3tn3MDZUY7li6M/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/b2xlLmNvbS5hci9p/bWFnZXMvMjAyNi8x/MC8xNi9vRktvNm00/OGpfNzIweDBfXzEu/anBn" group-title="Deportes",River vs Belgrano (Opción 5)
 https://stream04.xyz/libre/live1.php?stream=vix1
 #EXTINF:-1 tvg-id="riverhoy-op6" tvg-name="River vs Belgrano (Opción 6)" tvg-logo="https://imgs.search.brave.com/fqbwbj0yM6gRMue6P4-oOBYsMEX-V3tn3MDZUY7li6M/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/b2xlLmNvbS5hci9p/bWFnZXMvMjAyNi8x/MC8xNi9vRktvNm00/OGpfNzIweDBfXzEu/anBn" group-title="Deportes",River vs Belgrano (Opción 6)
-http://190.108.91.206:9050/play/a03w/index.m3u8
+http://181.78.197.59:8000/play/a09l/index.m3u8
 #EXTINF:-1 tvg-id="riverhoy-op7" tvg-name="River vs Belgrano (Opción 7)" tvg-logo="https://imgs.search.brave.com/fqbwbj0yM6gRMue6P4-oOBYsMEX-V3tn3MDZUY7li6M/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/b2xlLmNvbS5hci9p/bWFnZXMvMjAyNi8x/MC8xNi9vRktvNm00/OGpfNzIweDBfXzEu/anBn" group-title="Deportes",River vs Belgrano (Opción 7)
 http://181.78.79.131:8000/play/a0q9
 #EXTINF:-1 tvg-id="argentina-tyc-sports" tvg-name="TyC Sports" tvg-logo="https://bestleague.pl/img/tyc.webp" group-title="Deportes",TyC Sports
