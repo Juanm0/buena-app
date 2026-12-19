@@ -66,7 +66,7 @@ https://stream04.xyz/libre/live1.php?stream=vix1
 #EXTINF:-1 tvg-id="riverhoy-op6" tvg-name="River vs Belgrano (Opción 6)" tvg-logo="https://imgs.search.brave.com/fqbwbj0yM6gRMue6P4-oOBYsMEX-V3tn3MDZUY7li6M/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/b2xlLmNvbS5hci9p/bWFnZXMvMjAyNi8x/MC8xNi9vRktvNm00/OGpfNzIweDBfXzEu/anBn" group-title="Deportes",River vs Belgrano (Opción 6)
 http://108.175.13.7/live/c71cbb32-44a4-40eb-a402-0a6c9b1a4cb2/5abefe66e80584e3/index.m3u8
 #EXTINF:-1 tvg-id="riverhoy-op7" tvg-name="River vs Belgrano (Opción 7)" tvg-logo="https://imgs.search.brave.com/fqbwbj0yM6gRMue6P4-oOBYsMEX-V3tn3MDZUY7li6M/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/b2xlLmNvbS5hci9p/bWFnZXMvMjAyNi8x/MC8xNi9vRktvNm00/OGpfNzIweDBfXzEu/anBn" group-title="Deportes",River vs Belgrano (Opción 7)
-http://181.79.87.130:8000/play/a0cl/index.m3u8
+http://190.108.91.206:9050/play/a03s/index.m3u8
 #EXTINF:-1 tvg-id="argentina-tyc-sports" tvg-name="TyC Sports" tvg-logo="https://bestleague.pl/img/tyc.webp" group-title="Deportes",TyC Sports
 http://138.59.177.78:9999/play/a0g1/index.m3u8
 #EXTINF:-1 tvg-id="argentina-tnt-sports-premium" tvg-name="TNT Sports Premium" tvg-logo="https://imgs.search.brave.com/yO04VeOajcInfN9sfqMp8w2JPj9p4Yu5HRCIrawxU0o/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90ZWxl/Y2VudHJvLmNvbS5h/ci9pbWcvY20vY2hh/bm5lbHMvdG50LXNw/b3J0cy1wcmVtaXVt/LWxvZ28ucG5n" group-title="Deportes",TNT Sports Premium
