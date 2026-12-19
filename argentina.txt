@@ -221,6 +221,8 @@ https://cdn.global.elektamedia.com/live/c7eds/Primired/SA_LIVE_hls_enc/master.m3
 http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
 #EXTINF:-1 tvg-id="argentina-comedy-central-sp" tvg-name="Comedy Central South Park" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQELYxYtqwe7-ZWp8Ks9vivSNggjwOpKeZ8XC7DCxefcTYacOMwK--4HLw&s=10" group-title="Entretenimiento",Comedy Central South Park
 https://jmp2.uk/plu-609ae5cd48d3200007b0a98e.m3u8
+#EXTINF:-1 tvg-id="argentina-sp-og" tvg-name="South Park Original" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQELYxYtqwe7-ZWp8Ks9vivSNggjwOpKeZ8XC7DCxefcTYacOMwK--4HLw&s=10" group-title="Entretenimiento",South Park Original
+https://jmp2.uk/plu-63d7a8e5a9957100086bfc23.m3u8
 #EXTINF:-1 tvg-id="argentina-ae" tvg-name="AE" tvg-logo="" group-title="Entretenimiento",AE
 #XUPER-PENDING
 #EXTINF:-1 tvg-id="argentina-cinecanal" tvg-name="Cinecanal" tvg-logo="https://raw.githubusercontent.com/SPxMM3R1/lista-m3u/main/logos/lista2/c8528fe169b9.png" group-title="Entretenimiento",Cinecanal
