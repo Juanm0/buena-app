@@ -11,6 +11,7 @@
 nombre:Avengers: Doomsday [CAM] | Avengers: Doomsday [CAM] | pelicula | 2026 | https://image.tmdb.org/t/p/w500/bxTNYdKlyTjSQRByQDprkOvlouN.jpg
 
 #FILA: Top 10 de películas y series
+nombre:Avengers: Doomsday [CAM] | Avengers: Doomsday [CAM] | pelicula | 2026 | https://image.tmdb.org/t/p/w500/bxTNYdKlyTjSQRByQDprkOvlouN.jpg
 nombre:Obsession | Obsession | pelicula | 2026 | https://image.tmdb.org/t/p/w500/p1QFjQ8wwlXXlxwaWlehJ37uXVj.jpg
 nombre:Spider-Man: Brand New Day | Spider-Man: Brand New Day | pelicula | 2026 | https://image.tmdb.org/t/p/w500/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg
 nombre:Super Mario Galaxy la película | Super Mario Galaxy la película | pelicula | 2026 | https://image.tmdb.org/t/p/w500/79EVB4qhyfrdlMgT8GIRAikdzsQ.jpg
@@ -19,7 +20,6 @@ nombre:Spider-Man: No Way Home | Spider-Man: No Way Home | pelicula | 2021 | htt
 portal-7840B78535104B128825CBBA85A366D4 | Clayface | pelicula | 2026
 nombre:It: bienvenidos a Derry | It: bienvenidos a Derry | serie | 2025 | https://image.tmdb.org/t/p/w500/2titW404dPYOzK5NElQoAJ2ivK5.jpg
 nombre:Stranger Things | Stranger Things | serie | 2016 | https://image.tmdb.org/t/p/w500/AsPD90QEQsIAtSxfSjV3fN7XFpt.jpg
-nombre:From | From | serie | 2022 | https://image.tmdb.org/t/p/w500/7pHMZ6EsZfs2qZu0Lv2UGtTo5MU.jpg
 portal-7CE83F59C51B4F2E80EC9ECBE49EADC0 | Juego de tronos T5 | serie |  | https://image.tmdb.org/t/p/w500/3hDtRuwTfQQYRst3kjhvp4Cogjw.jpg
 
 #FILA: Últimos estrenos
