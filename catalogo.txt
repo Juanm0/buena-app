@@ -8,7 +8,7 @@
 # Destacado no se dibuja como fila: su primer item es el heroe grande de arriba. Top 10 y TOP15 van numerados.
 
 #FILA: Destacado
-nombre:Obsession | Obsession | pelicula | 2026 | https://image.tmdb.org/t/p/w500/p1QFjQ8wwlXXlxwaWlehJ37uXVj.jpg
+nombre:Avengers: Doomsday [CAM] | Avengers: Doomsday [CAM] | pelicula | 2026 | https://image.tmdb.org/t/p/w500/bxTNYdKlyTjSQRByQDprkOvlouN.jpg
 
 #FILA: Top 10 de películas y series
 nombre:Obsession | Obsession | pelicula | 2026 | https://image.tmdb.org/t/p/w500/p1QFjQ8wwlXXlxwaWlehJ37uXVj.jpg
@@ -527,6 +527,7 @@ okru:https://ok.ru/video/17433428036158 | portal-4251622E244544CFA1CF3AA2E98D24D
 okru:okru:https://ok.ru/video/16413741615854 | portal-FAC6DBFCBC854C9B89A9FDCC5930316D | 4K | Avengers: Era de Ultrón | 2015
 okru:https://ok.ru/video/15103519689454 | portal-9EA07E828016408BA7D8CF0293B417F0 | 4K | Avatar Aang: el último maestro del aire | 2026
 okru:https://ok.ru/video/13991914769134 | portal-32394C6BA39F4A72A24016CE20AB9458 | 4K | Super Mario Galaxy: La película | 2026
+
 
 
 
