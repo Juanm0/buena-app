@@ -5,6 +5,8 @@
 http://181.224.255.210:8001/play/a0q5
 #EXTINF:-1 tvg-id="argentina-telefe-2" tvg-name="Telefe" tvg-logo="https://bestleague.pl/img/telefe.png" group-title="Argentina",Telefe
 http://200.115.120.1:8000/play/ca016/index.m3u8
+#EXTINF:-1 tvg-id="argentina-elonce" tvg-name="elonce" tvg-logo="https://imgs.search.brave.com/xKn1aBdwKj1oPmeJ5vEv7-l_CZJv_Lgqk7u0HtWdj1A/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jYW5h/bG9uY2UubXgvUkVT/VC9kYXRhL2ltYWdl/cy9sb2dvX2ludGVy/bmFjaW9uYWxfbmV3/LnBuZw" group-title="Argentina",El Once
+https://canal11saltatv.unpocodeawita.workers.dev/
 #EXTINF:-1 tvg-id="argentina-el-trece-latin" tvg-name="El Trece Latino America" tvg-logo="https://i.imgur.com/TrgBAdA.png" group-title="Argentina",El Trece Latino America
 http://190.108.83.69:8000/play/a01d/index.m3u8
 #EXTINF:-1 tvg-id="argentina-el-trece" tvg-name="El Trece" tvg-logo="https://i.imgur.com/TrgBAdA.png" group-title="Argentina",El Trece
