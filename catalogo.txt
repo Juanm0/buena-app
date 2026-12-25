@@ -70,7 +70,8 @@ portal-85B5B1C278FD11ECAD8C00259097DE70 | Becoming Cousteau | pelicula
 portal-53C7EAD45AB811EDA8FE002590A77DC0 | The Walking Dead Temp.11 | serie
 
 #FILA: HBO
-portal-396B39DB40650EC8095BE66A942B7F74 | Green Lantern: Emerald Knights | pelicula
+portal-4D5F0A76DA6F3C7809AD16D8C4BA6D63 | Dune | pelicula | 2021 | https://image.tmdb.org/t/p/w500/v1UxeZJhhAK3Ual6IU4qU73t1hA.jpg
+portal-E1BEC1FFFF4B48D1B3197A73F12965E1 | Dune: Parte dos | pelicula | 2024
 portal-21EC192E31F604E1FA2A00DF7C4D150A | One Piece T1 | serie
 portal-2DE5927FBB22443D8BCD62E641F7B234 | Tom and Jerry Meet Sherlock Holmes | pelicula
 portal-E5F02E3E881CA683BBAD7ACE367A0D69 | The Office T8 | serie
@@ -92,6 +93,7 @@ portal-9A6CC7D2006B9135A92C3DF142A1DE9A | Bingo: O Rei das Manhãs | pelicula
 portal-6C11989BFF344158A69B88246C9C5390 | Lego Ninjago: El Ascenso de los Dragones T3 | serie
 
 #FILA: Netflix
+portal-E22AAED559954A25A82F31D2BD080889 | Las nuevas desventuras de Cliff Booth | pelicula | 2026
 portal-D168D4B199444E9F9079D27E53C36466 | The Body T1 | serie | 2026 | https://image.tmdb.org/t/p/w500/gmuXlkAxFTgy3TpWFf5cJ7Xw05c.jpg
 portal-808999540BA911ECAD3F001E6748F743 | Cowboy Bebop: O Filme | pelicula
 portal-2CE9BFFEDB3211EB90FCE03F497BB53A | Lutando Contra Fantasmas Temp.1 | serie
@@ -528,6 +530,7 @@ okru:https://ok.ru/video/17433428036158 | portal-4251622E244544CFA1CF3AA2E98D24D
 okru:okru:https://ok.ru/video/16413741615854 | portal-FAC6DBFCBC854C9B89A9FDCC5930316D | 4K | Avengers: Era de Ultrón | 2015
 okru:https://ok.ru/video/15103519689454 | portal-9EA07E828016408BA7D8CF0293B417F0 | 4K | Avatar Aang: el último maestro del aire | 2026
 okru:https://ok.ru/video/13991914769134 | portal-32394C6BA39F4A72A24016CE20AB9458 | 4K | Super Mario Galaxy: La película | 2026
+
 
 
 
