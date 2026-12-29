@@ -95,7 +95,7 @@ portal-6C11989BFF344158A69B88246C9C5390 | Lego Ninjago: El Ascenso de los Dragon
 #FILA: Netflix
 portal-E22AAED559954A25A82F31D2BD080889 | Las nuevas desventuras de Cliff Booth | pelicula | 2026
 portal-D168D4B199444E9F9079D27E53C36466 | The Body T1 | serie | 2026 | https://image.tmdb.org/t/p/w500/gmuXlkAxFTgy3TpWFf5cJ7Xw05c.jpg
-portal-808999540BA911ECAD3F001E6748F743 | Cowboy Bebop: O Filme | pelicula
+portal-290FEFEDC29F41EDAEB006874DCBF1D9 | Ray Gunn | pelicula | 2026
 portal-2CE9BFFEDB3211EB90FCE03F497BB53A | Lutando Contra Fantasmas Temp.1 | serie
 portal-D85AF52564B811ECB456001E6748F743 | Don't Look Up | pelicula
 portal-50F4C2CC35DF11EC812100E053440A03 | Doctor Foster Temp.1 | serie
