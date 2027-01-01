@@ -8,11 +8,11 @@
 # Destacado no se dibuja como fila: su primer item es el heroe grande de arriba. Top 10 y TOP15 van numerados.
 
 #FILA: Destacado
-nombre:Avengers: Doomsday [CAM] | Avengers: Doomsday [CAM] | pelicula | 2026 | https://image.tmdb.org/t/p/w500/bxTNYdKlyTjSQRByQDprkOvlouN.jpg
+nombre:Avengers: Doomsday | Avengers: Doomsday | pelicula | 2026 | https://image.tmdb.org/t/p/w500/bxTNYdKlyTjSQRByQDprkOvlouN.jpg
 
 #FILA: Top 10 de películas y series
-nombre:Avengers: Doomsday [CAM] | Avengers: Doomsday [CAM] | pelicula | 2026 | https://image.tmdb.org/t/p/w500/bxTNYdKlyTjSQRByQDprkOvlouN.jpg
-nombre:Obsession | Obsession | pelicula | 2026 | https://image.tmdb.org/t/p/w500/p1QFjQ8wwlXXlxwaWlehJ37uXVj.jpg
+nombre:Avengers: Doomsday | Avengers: Doomsday | pelicula | 2026 | https://image.tmdb.org/t/p/w500/bxTNYdKlyTjSQRByQDprkOvlouN.jpg
+portal-E6ADA52E6ED043D88CDB0D1A03A70B00 | Obsesión | pelicula | 2026
 nombre:Spider-Man: Brand New Day | Spider-Man: Brand New Day | pelicula | 2026 | https://image.tmdb.org/t/p/w500/tluwRNA7k0XfTtDkdLYKX1KOSCJ.jpg
 nombre:Super Mario Galaxy la película | Super Mario Galaxy la película | pelicula | 2026 | https://image.tmdb.org/t/p/w500/79EVB4qhyfrdlMgT8GIRAikdzsQ.jpg
 nombre:Proyecto Salvación | Proyecto Salvación | pelicula | 2026 | https://image.tmdb.org/t/p/w500/7lwOTxajURKEWO6gI370NTrVdBO.jpg
